@@ -1,6 +1,107 @@
 {
- "updated": "2026-11-27T19:21:40+00:00",
+ "updated": "2026-11-28T17:58:01+00:00",
  "days": [
+  {
+   "date": "2026-11-28",
+   "capstone": {
+    "listenOld": {
+     "id": "e-99c1c83d00",
+     "kind": "episode",
+     "title": "Climate change’s impact on health",
+     "date": "2021-08-24",
+     "summary": "From a global challenge to the Maasai steppe of Tanzania Most climate change predictions show an upward trend in temperature for at least the next nine decades. Rural communities whose health and livelihoods depend on the environment are…",
+     "tags": [
+      "aid-dependency"
+     ],
+     "tracks": [
+      "capstone"
+     ],
+     "show": "Global Health Matters",
+     "minutes": 50
+    },
+    "read": [
+     {
+      "id": "a-bfd22d2e7b",
+      "kind": "article",
+      "title": "When Boreholes Fail: The Accountability Gaps Threatening Clean Water Access in Nigeria and Zimbabwe",
+      "url": "https://nigeriahealthwatch.com/articles/collaborative-africa-stories/when-boreholes-fail-the-accountability-gaps-threatening-clean-water-access-in-nigeria-and-zimbabwe/",
+      "date": "2026-11-28",
+      "summary": "Jonathan Iwunze and Linda Mujuru (Lead writers) Whenever the manual borehole at Abinsi Primary Healthcare Centre (PHC) in Benue State breaks down, Aloma Ashever must find an alternative source of water to keep essential health services…",
+      "tags": [
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Nigeria Health Watch"
+     },
+     {
+      "id": "a-cf11acb778",
+      "kind": "article",
+      "title": "2027: Lawal Prioritises Health, Vows To Complete Shinkafi Referral Hospital, Lists Rehabilitated PHCs",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN1U2NkhuNDlYNmM5aDFoYVVqc3U0QmxWZ2pXYk82dnI1RkM1TkVNTXhXR044Nks0NVRVdG9PYjhUcjA1bkp1RnltU1otYUZLOEtXbi1MbEJsNFlBRFljcEZFQThmbV9hMXhCX2Vhajd2UFJxOF9rVWFqeWRWLWVTVExGRVBFOS1MRlUzWHU1bTV3VXNteHNjSEFJdFV6N1k5eDNyUkJSY3JsTFdIaGdmRDdqclUxMkpZMm5JRkZR?oc=5",
+      "date": "2026-11-28",
+      "tags": [
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Leadership.ng"
+     },
+     {
+      "id": "a-faaab6a78f",
+      "kind": "article",
+      "title": "Devex Career Hub: How former USAID staff are rebuilding their careers",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcHpCeGktOTdHYzhoWHEtbEhFTXVRNFZtWlVpNGZNUlNvQU5vZWs5bzh0RHZJWlRLZ2dIb2E2X1pEamlfWUZCWXkxcGtYUDNZWjQ4aUhDTmVMV3REM3BFakg4N0FqQ0VYTkt4WjU4RUYwYkNFTzhnTEFGdlZOekgyYnFuZnV6QWZsRkdfa1BWN1ZjQVhjcXh1VXJuYlkxdHpnVWJXcnBxRmhpdw?oc=5",
+      "date": "2026-11-27",
+      "tags": [
+       "aid-dependency"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Devex"
+     }
+    ]
+   },
+   "career": {
+    "listenOld": {
+     "id": "e-c570f0c07e",
+     "kind": "episode",
+     "title": "ENCORE! EP263: The Start-up Who Won Medicare's AI Contest, Beating Out IBM, Deloitte, and Mayo—A Conversation With Andrew Eye",
+     "url": "https://healthvalue.libsyn.com/encore-ep263-how-population-health-leaders-use-artificial-intelligence-right-now-with-andrew-eye-from-closedloop",
+     "date": "2021-07-01",
+     "summary": "In this Encore episode, Stacey Richter talks with Andrew Eye, CEO and founder of ClosedLoop.ai, about how his start-up beat out IBM, Deloitte, and Mayo to win Medicare's AI contest — and what predictive analytics and machine learning can…",
+     "tags": [
+      "us-health-care",
+      "consulting-craft"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Relentless Health Value",
+     "minutes": 32
+    },
+    "read": [
+     {
+      "id": "a-b17e5cf987",
+      "kind": "article",
+      "title": "The (Many) Problems With ‘Alternative’ Standards Of Care",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaXlWd0FiQTlCblpnM0NiQ21yNkNDY1ZWbzdxXzc2Y0tDd0t6U3BsamJPc0ZGX0p5RkxwcVQwNHlhcEdYc0hIUDY1cWtYSzhjdlRrV0JjcGJxUlFsMzlFTlU0Y05RamU3MlpXZ3o3UmE0ZG5JTmh1OEQzeGFZOURuNTM5bGRIcWNNMFNiX0ZVVEhrQWpMejIzd0UtNXF4UzNHOVVEZTVpUFB2ektJWExTMktEOUZJamxVRHl1UnVueG0wWTB2UmNkTXJmU0JoRHNjOEJqdEZzR21QM25kUDVkRHZfVQ?oc=5",
+      "date": "2026-11-25",
+      "tags": [
+       "us-health-care",
+       "health-systems"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "Health Affairs Forefront"
+     }
+    ]
+   }
+  },
   {
    "date": "2026-11-27",
    "capstone": {
@@ -8653,168 +8754,6 @@
      }
     ]
    }
-  },
-  {
-   "date": "2026-09-29",
-   "capstone": {
-    "listenNew": {
-     "id": "e-63bfefb349",
-     "kind": "episode",
-     "title": "The Inside Track: Paywalls, Diamonds and Summer Tans",
-     "date": "2026-09-29",
-     "summary": "Who gets to read the science, and who pays for it? Fresh back from summer (tans included), Garry Aslanyan and co-hosts Catherine Kyobutungi and Ricardo Baptista Leite return for the fifth installment of The Inside Track . This time they're…",
-     "tags": [
-      "aid-dependency"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "Global Health Matters",
-     "minutes": 52
-    },
-    "listenOld": {
-     "id": "e-bd948380d6",
-     "kind": "episode",
-     "title": "What's on the World Economic Forum's agenda for Africa?",
-     "url": "https://www.brookings.edu/tags/foresight-africa-podcast/",
-     "date": "2024-08-21",
-     "summary": "The African Union's Agenda 2063 and the African Free Continental Trade Agreement (AfCFTA) are two examples of landmark efforts to positively transform the continent. Host Landry Signé is joined by Chido Munyati, the head of Africa at the…",
-     "tags": [
-      "investment"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "Foresight Africa",
-     "minutes": 21
-    },
-    "read": [
-     {
-      "id": "a-0e226ecf5d",
-      "kind": "article",
-      "title": "Firm Chief Applauds Shettima’s Openness To Diaspora Investors At UNGA",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVHdHcG1xQ095NlVJS1ZIcDVhdWdFcU5UeFg2bzYwNDE2QklTRU82MlAzZTZkMW5oSVNTYk1XWll0c3RReXM0OS1YSEQ3aDl1V2VZNi1SOGp4d3RhQ0RGZlQ5VF9tckpwTUN0LWl3WUxIRzFjbmhMQzh5M1E0b3JtYnYyemVSWXk2TkZLWnJmb0dSRC1pRXc?oc=5",
-      "date": "2026-09-29",
-      "tags": [
-       "investment"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Leadership.ng"
-     },
-     {
-      "id": "a-a733109ef2",
-      "kind": "article",
-      "title": "Remittances & Migration",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBCVXFfbWNJTmFtdEdpTWNRMVdhay1PYllod1NjcW9rcGdORmYzNU1EdHpQY0x3RW01QTRN?oc=5",
-      "date": "2026-09-29",
-      "tags": [
-       "remittances"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "World Bank People Move"
-     },
-     {
-      "id": "a-78957d61c0",
-      "kind": "article",
-      "title": "Financial Boost for Global Health on Sidelines of UN General Assembly",
-      "url": "https://healthpolicy-watch.news/financial-boost-for-global-health-on-sidelines-of-un-general-assembly/",
-      "date": "2026-09-28",
-      "summary": "Several significant pledges for global health – covering reproductive health, ‘transition’ and Ebola – were made on the fringes of last week’s United Nations General Assembly amid massive donor withdrawal from the sector. Reproductive…",
-      "tags": [
-       "aid-dependency"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Health Policy Watch"
-     }
-    ]
-   },
-   "career": {
-    "listenNew": {
-     "id": "e-92336a89bb",
-     "kind": "episode",
-     "title": "Why two promising heart drugs flopped and what's next",
-     "date": "2026-09-10",
-     "summary": "On this week’s episode of “The Readout LOUD”: The pharma industry invested billions of dollars to develop drugs heralded as the next era in the treatment of heart disease — but why did they fail? And what does this mean for the development…",
-     "tags": [
-      "life-sciences"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "The Readout LOUD",
-     "minutes": 31
-    },
-    "listenOld": {
-     "id": "e-41003b518f",
-     "kind": "episode",
-     "title": "EP407: Considering Comprehensive Primary Care at Humana, With Vivek Garg, MD, MBA",
-     "url": "https://healthvalue.libsyn.com/ep407",
-     "date": "2023-06-08",
-     "summary": "Humana is a payer with its own PBM and a financial incentive to deny care — and it also now owns CenterWell and Conviva, primary care organizations serving roughly 250,000 seniors. In this episode, Stacey Richter presses Vivek Garg, MD,…",
-     "tags": [
-      "us-health-care",
-      "health-systems"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Relentless Health Value",
-     "minutes": 35
-    },
-    "read": [
-     {
-      "id": "a-48ef6a1349",
-      "kind": "article",
-      "title": "Why MAHA wants to make health data much more accessible",
-      "url": "https://www.statnews.com/2026/09/29/why-maha-wants-to-make-health-data-much-more-accessible/?utm_campaign=rss",
-      "date": "2026-09-29",
-      "summary": "At a MAHA Institute event, Kennedy and others argued that health data should be more accessible to researchers can study vaccines, chronic diseases, and autism",
-      "tags": [
-       "us-health-care",
-       "life-sciences"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     },
-     {
-      "id": "a-4f3f9896bb",
-      "kind": "article",
-      "title": "Buy Right: Key Choices To Getting Value-Based Payment Right",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZE5DLWNYMWN0TmVWbnZCcHVJVExKWWZZREM1c2cxU1RXN3lBVURtU3BiZ09RaHJqeE1iN1M0UlUxVDdvTHVoRl9IdDAyeDJkNl9udmgyOEVTcXJLM0szZVhzcDVDWVJ4VGFtd0RwZGJSMTNqaUItT3p0NWozb1lWb2dzTzkzU2NnMllHSmM3dTVhS29PTXAxc2ROTGhTNHBUNWdBOVZn?oc=5",
-      "date": "2026-09-28",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     },
-     {
-      "id": "a-2d67e3b3a3",
-      "kind": "article",
-      "title": "She’s spent two decades talking to parents who don’t vaccinate their children. Here’s what she’s learned",
-      "url": "https://www.statnews.com/2026/09/29/understanding-vaccine-skepticism-in-parents/?utm_campaign=rss",
-      "date": "2026-09-29",
-      "summary": "Jennifer Reich has spent two decades speaking to families about their immunization decisions. In an interview, she unpacks what she's learned.",
-      "tags": [
-       "life-sciences"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     }
-    ]
-   }
   }
  ],
  "radar": {
@@ -8972,7 +8911,7 @@
    "id": "devex",
    "name": "Devex",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "brookings-agi",
@@ -8990,7 +8929,7 @@
    "id": "giin",
    "name": "GIIN",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "ifc",
@@ -9014,7 +8953,7 @@
    "id": "leadership",
    "name": "Leadership.ng",
    "ok": true,
-   "count": 12
+   "count": 16
   },
   {
    "id": "nairametrics",
@@ -9044,7 +8983,7 @@
    "id": "haf",
    "name": "Health Affairs Forefront",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "cure",
