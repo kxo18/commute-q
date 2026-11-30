@@ -1,6 +1,156 @@
 {
- "updated": "2026-11-29T18:32:12+00:00",
+ "updated": "2026-11-30T23:08:32+00:00",
  "days": [
+  {
+   "date": "2026-11-30",
+   "capstone": {
+    "listenNew": {
+     "id": "e-d3cb372ebe",
+     "kind": "episode",
+     "title": "The Inside Track: airports, grounding and dangers",
+     "date": "2026-11-30",
+     "summary": "The Inside Track pundits are back for one last episode of 2026. Garry Aslanyan , Catherine Kyobutungi and Ricardo Baptista Leite take on a sticky question: amid the current funding crisis, what should global health do less of? They then…",
+     "tags": [
+      "aid-dependency"
+     ],
+     "tracks": [
+      "capstone"
+     ],
+     "show": "Global Health Matters",
+     "minutes": 54
+    },
+    "listenOld": {
+     "id": "e-687705b576",
+     "kind": "episode",
+     "title": "Strengthening Nigeria’s Health Security",
+     "date": "2026-06-17",
+     "summary": "What does it take to protect a nation from the next outbreak? We sat down with Dr. Jide Idris, Director General of the Nigerian Centre for Disease Control and Prevention (NCDC), live at WHX Lagos 2026. From lessons learned during Ebola and…",
+     "tags": [
+      "nigeria-system"
+     ],
+     "tracks": [
+      "capstone"
+     ],
+     "show": "The Cure",
+     "minutes": 20
+    },
+    "read": [
+     {
+      "id": "a-23b043eb39",
+      "kind": "article",
+      "title": "#NCH67: Protecting Health Workers is as Essential as Protecting Patients",
+      "url": "https://nigeriahealthwatch.com/articles/thought-leadership/nch67-protecting-health-workers-is-as-essential-as-protecting-patients/",
+      "date": "2026-11-30",
+      "summary": "In May 2026, operatives of the Economic and Financial Crimes Commission (EFCC) allegedlyassaulted a senior doctor and other health workers, while the doctor was performing surgery at the University of Uyo Teaching Hospital, sparking…",
+      "tags": [
+       "workforce",
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Nigeria Health Watch"
+     },
+     {
+      "id": "a-06e16ef729",
+      "kind": "article",
+      "title": "Can expertise fill the gap left by Britain’s aid cuts?",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ21sc01uYWZBX19FMEpzd3dUZWtsbFB1T0FfMS1UMExuOEpLdGpOU2liOExoM0pqYTNQZk9Qb29rVXBBRFN5dFJyeW54LWt0cFVhNnBTbkxSZkplNHUyX296eWFSc2dvWnJnU3JER1Z1ZWpKU2Q1SVE0NHE3SUQ5Xzk4SVJZWXEzTmwzUjF5SzY?oc=5",
+      "date": "2026-11-30",
+      "tags": [
+       "aid-dependency"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Devex"
+     },
+     {
+      "id": "a-910f3b10f0",
+      "kind": "article",
+      "title": "Spain’s Rightward Shift Tests New Legal Safeguards for Undocumented Migrant Healthcare",
+      "url": "https://healthpolicy-watch.news/spain-safeguards-migrant-healthcare/",
+      "date": "2026-11-30",
+      "summary": "Spain’s incoming conservative-far-right majority could dismantle universal migrant healthcare access for undocumented residents. The political transition directly tests regulatory safeguards presented by Spanish health officials at the…",
+      "tags": [
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Health Policy Watch"
+     }
+    ]
+   },
+   "career": {
+    "listenOld": {
+     "id": "e-34604a9639",
+     "kind": "episode",
+     "title": "Cognitive Atrophy and Referral Incentives Breaking Primary Care, With Lisa Rosenbaum, MD (EP519)",
+     "url": "https://cc-lnk.com/EP519",
+     "date": "2026-07-08",
+     "summary": "Cognitive Atrophy and Referral Incentives Breaking Primary Care, With Lisa Rosenbaum, MD (EP519) Primary care physicians are leaving traditional practice for concierge medicine in visible numbers—and the question is whether that exodus is…",
+     "tags": [
+      "us-health-care",
+      "health-systems"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Relentless Health Value",
+     "minutes": 40
+    },
+    "read": [
+     {
+      "id": "a-273263377f",
+      "kind": "article",
+      "title": "Why it’s harder than ever to see a primary care doctor",
+      "url": "https://www.statnews.com/2026/11/30/health-news-why-its-so-hard-to-see-a-primary-care-doctor/?utm_campaign=rss",
+      "date": "2026-11-30",
+      "summary": "Why primary care is such a mess in the United States, even when \"everything is on your side\":",
+      "tags": [
+       "us-health-care",
+       "life-sciences",
+       "health-systems"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     },
+     {
+      "id": "a-58d48a9a4e",
+      "kind": "article",
+      "title": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
+      "url": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
+      "date": "2026-11-30",
+      "summary": "FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya.",
+      "tags": [
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     },
+     {
+      "id": "a-a9d0c800c2",
+      "kind": "article",
+      "title": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead",
+      "url": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/?utm_campaign=rss",
+      "date": "2026-11-30",
+      "summary": "“In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman.",
+      "tags": [
+       "us-health-care"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     }
+    ]
+   }
+  },
   {
    "date": "2026-11-29",
    "capstone": {
@@ -8515,169 +8665,6 @@
      }
     ]
    }
-  },
-  {
-   "date": "2026-10-01",
-   "capstone": {
-    "listenNew": {
-     "id": "e-ebf79e094e",
-     "kind": "episode",
-     "title": "Who Shows Up When It All Goes Wrong, The Tech-Enabled System Behind Emergency Response in Africa- Part 2",
-     "date": "2026-08-21",
-     "summary": "When emergencies happen, who actually shows up? In this episode, Folake Owodunni (Emergency Response Africa) breaks down why emergency response is one of the biggest gaps in African healthcare and what it takes to fix it. Because in those…",
-     "tags": [
-      "investment"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "The Cure",
-     "minutes": 74
-    },
-    "listenOld": {
-     "id": "e-821c5ddc92",
-     "kind": "episode",
-     "title": "Following the Money: What Capital Flows Reveal About African Healthcare - Part 1",
-     "date": "2026-02-03",
-     "summary": "Healthcare doesn’t exist in isolation. It moves with capital, data, and economics. On this episode of The Cure, we follow the money to understand what capital flows reveal about the future of African healthcare. Temitope Coker, host of The…",
-     "tags": [
-      "aid-dependency"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "The Cure",
-     "minutes": 84
-    },
-    "read": [
-     {
-      "id": "a-a3881ce77f",
-      "kind": "article",
-      "title": "Here are the contenders fighting to lead the Global Fund",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZXR1WFlHRUVpRjdPTkRVN2s5eDFJeW9UTE92S2U2eE1OV0RqOS1FQVp5SHdmYXBwLTh2T0g5N203V3BlWEp3WGtGekh3THMySGFrU2hBRWEwQVFIUG5DeDRNOU92QU45REdHUjBIRm1QUXBCSEtpYzJzVEhrV0V1TTVyREJNdVRTcUFwZ1otWDVsaHE5?oc=5",
-      "date": "2026-09-30",
-      "tags": [
-       "aid-dependency"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Devex"
-     },
-     {
-      "id": "a-f3fab33746",
-      "kind": "article",
-      "title": "We Don’t Know the Impact of Humanitarian Aid Cuts. We Should Fix That.",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT2VUWHoxdE9jZmNKQXhHMjRYRmpPWThUa0treEwtTFdzOHZtUDRhSGhScFo0QmxtSmdkNmgwQ09TeWJTc0NrWHUyVGFVU1R3Zy1lNTBWekR5VTV1c0YxeHlOcDgyejNwRzJtVXRKZ2NSVzJjU3hMR0gwS1VhZWh1cTBrQnRLT25WOEE?oc=5",
-      "date": "2026-09-30",
-      "tags": [
-       "aid-dependency"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "CGD"
-     },
-     {
-      "id": "a-43af43368e",
-      "kind": "article",
-      "title": "World Heart Day: Nigeria can bring sickle cell care closer to children",
-      "url": "https://nigeriahealthwatch.com/articles/thought-leadership/onescd-the-first-global-partnership-dedicated-to-sickle-cell-disease-scd/",
-      "date": "2026-09-30",
-      "summary": "Jagat Narula and Bente Mikkelsen (Guest writers) Last week at the United Nations, the Governments of Nigeria and Uganda, with the World Health Organization (WHO), UNICEF, Africa CDC, St. Jude Children’s Research Hospital, and the World…",
-      "tags": [
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Nigeria Health Watch"
-     }
-    ]
-   },
-   "career": {
-    "listenNew": {
-     "id": "e-d5072c1c0a",
-     "kind": "episode",
-     "title": "EP531: Slaying the Three-Headed Monster of Health Plan Networks, With Evan Anderson",
-     "url": "https://cc-lnk.com/EP531",
-     "date": "2026-09-30",
-     "summary": "Discount Illusions, Billing Errors, and Site-of-Care Markups: A Carrier Network Primer for Employers with Evan Anderson of Handl Health. Episode 531. Whatever the plan was at the very beginning, the big status quo carrier networks have…",
-     "tags": [
-      "us-health-care",
-      "life-sciences",
-      "health-systems"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Relentless Health Value",
-     "minutes": 38
-    },
-    "listenOld": {
-     "id": "e-a85b79b6fb",
-     "kind": "episode",
-     "title": "EP433: The Mystery of the Weekly Claims Wire: What Are Plan Sponsors Actually Paying For Each Week? With Justin Leader",
-     "url": "https://cc-lnk.com/EP433",
-     "date": "2024-04-18",
-     "summary": "Every week, self-funded employers get hit with a claims wire — a charge from their TPA or ASO vendor to cover plan expenses in weekly increments — and depending on how sophisticated the plan or its advisor is, that invoice might be a…",
-     "tags": [
-      "us-health-care"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Relentless Health Value",
-     "minutes": 40
-    },
-    "read": [
-     {
-      "id": "a-d7c6bf2f13",
-      "kind": "article",
-      "title": "More Industry Losses In Medicare Drug Prices Litigation",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZDFGeHNYSHZGSUpSSTQxRktPV2M5VlZUVEptX3ktVHdfaDFwYnlRdnpNdlZkWmhSZlVpQUlBSkhLb1dMcnhQS3B6b2Nta3hFbzQ3MjN3V19OR3hLSXV3NWg0NGtXQlBPVWpxUmJRY1U1VlRfMkxtR2ptUUdPX0RQS1BXdHZTVUJuaHlyWTZ1U2hqT1BwakQtajBjY0szWGpnTEE?oc=5",
-      "date": "2026-09-29",
-      "tags": [
-       "us-health-care",
-       "life-sciences"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     },
-     {
-      "id": "a-e3797cb57c",
-      "kind": "article",
-      "title": "Opinion: I studied GLP-1 use in children. The results are reassuring",
-      "url": "https://www.statnews.com/2026/10/01/glp-1-weight-loss-drugs-children-research-obesity-disease/?utm_campaign=rss",
-      "date": "2026-10-01",
-      "summary": "“Intervening in childhood could save children from decades of irreversible damage,” a transplant surgeon writes of GLP-1 weight loss drugs.",
-      "tags": [
-       "life-sciences"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     },
-     {
-      "id": "a-09655ada6c",
-      "kind": "article",
-      "title": "U.S. poised to boot legal immigrants from Medicaid, including refugees and sex-trafficking victims",
-      "url": "https://www.statnews.com/2026/09/30/legal-immigrants-risk-losing-medicaid-coverage-trump/?utm_campaign=rss",
-      "date": "2026-09-30",
-      "summary": "Hundreds of thousands of immigrants with legal status, including refugees and sex-trafficking victims, are at risk of losing government health coverage starting Oct. 1.",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     }
-    ]
-   }
   }
  ],
  "radar": {
@@ -8835,7 +8822,7 @@
    "id": "devex",
    "name": "Devex",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "brookings-agi",
@@ -8871,19 +8858,19 @@
    "id": "nhw",
    "name": "Nigeria Health Watch",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "leadership",
    "name": "Leadership.ng",
    "ok": true,
-   "count": 15
+   "count": 20
   },
   {
    "id": "nairametrics",
    "name": "Nairametrics",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "eudif",
@@ -8907,7 +8894,7 @@
    "id": "haf",
    "name": "Health Affairs Forefront",
    "ok": true,
-   "count": 4
+   "count": 7
   },
   {
    "id": "cure",
@@ -8925,7 +8912,7 @@
    "id": "ghm",
    "name": "Global Health Matters",
    "ok": true,
-   "count": 96
+   "count": 97
   },
   {
    "id": "rhv",
