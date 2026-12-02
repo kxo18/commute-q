@@ -1,6 +1,137 @@
 {
- "updated": "2026-11-30T23:08:32+00:00",
+ "updated": "2026-12-02T11:54:14+00:00",
  "days": [
+  {
+   "date": "2026-12-02",
+   "capstone": {
+    "listenOld": {
+     "id": "e-cbc0f7c24c",
+     "kind": "episode",
+     "title": "Dialogues: a conversation with Peter Hotez",
+     "date": "2024-08-13",
+     "summary": "“Dialogues” is a series from the Global Health Matters podcast where we bring you interviews featuring fresh perspectives on global health issues. The goal of each Dialogues episode is to break through the echo chambers that exist in…",
+     "tags": [
+      "aid-dependency"
+     ],
+     "tracks": [
+      "capstone"
+     ],
+     "show": "Global Health Matters",
+     "minutes": 34
+    },
+    "read": [
+     {
+      "id": "a-91e2debf4a",
+      "kind": "article",
+      "title": "World Bank Group Convenes National Care Forum to Position Childcare as Economic Infrastructure for Jobs, Growth and Productivity in Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLWxaTl9nRFpEYlR4UktwQVNwX0pHS3JZSGUtY2xXaVFlUVExdTVvbklIMHhwR01KbkI0QVNsMDM2T1ZTeHZFa3U3aXZtUW1SSzRyT053WG1KdXAzLWhvTjMxVzhTbmo0MDZvZnl6R05pdDdiQ3V4RlVhaDAzM0cweTZVOG1NNjV6SVV0OUo2emlGWTlfOUk3T1BtSmZZLUhOcTlIa3h2bEIyVmRDbHhaaUlCQmVwRVd4NmZVSg?oc=5",
+      "date": "2026-12-01",
+      "tags": [
+       "nigeria-system",
+       "development-finance"
+      ],
+      "tracks": [
+       "capstone",
+       "career"
+      ],
+      "source": "IFC"
+     },
+     {
+      "id": "a-1afe34b795",
+      "kind": "article",
+      "title": "'USAID files' release prompts FBI visit",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1yVE1GSkRvd0swc0lPWjhxeG02N0M0a2huQUJHVnc2TFBQNk41eWJPYWlEdE91SFJMcnFHaDVMa1ZKS1NJZWZNQm1UYldiTjRxN2NwbkFkUUhPSFlxTVdfa3Q2eGxQd0pEZXdDMXBsMWdtX3p6TnExTml0WQ?oc=5",
+      "date": "2026-12-01",
+      "tags": [
+       "aid-dependency"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Devex"
+     },
+     {
+      "id": "a-04dfecf51f",
+      "kind": "article",
+      "title": "JOHESU Strike: Healthcare Services Continue At Edo Specialist Hospital",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYmRuZGxnN3c3RVVROXFyRkxBUGhnRTJJLUVTVlh3X0RseFVwUmQ0RmMwRExKTldZTVo3dVJlbnZJNkE4OTVqUFNaQUZWRDZnMkYyRjVnMkw0cE5NclBmdDZ6LVhmTVFlR3gxMzNQZk4xWUd2Y1ZnSHlXcGRzblQwMUdUR19ZMEctM1VxMkJlTG94aURuNjlz?oc=5",
+      "date": "2026-12-01",
+      "tags": [
+       "investment"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Leadership.ng"
+     }
+    ]
+   },
+   "career": {
+    "listenOld": {
+     "id": "e-79a5ddd26f",
+     "kind": "episode",
+     "title": "A New Kind of Primary Care Comes to America",
+     "url": "https://tradeoffs.org/2024/06/06/neighborhood-nursing-costa-rica-primary-care",
+     "date": "2025-12-04",
+     "summary": "A group of nurses in Baltimore wants to bring basic care to every person in a neighborhood regardless of age, health, income or insurance. Can this idea from abroad take root in the United States? Guests: Dawn Alley , PhD, Head of Scale,…",
+     "tags": [
+      "health-systems"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Tradeoffs",
+     "minutes": 26
+    },
+    "read": [
+     {
+      "id": "a-1c6170a77e",
+      "kind": "article",
+      "title": "Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?",
+      "url": "https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/?utm_campaign=rss",
+      "date": "2026-12-02",
+      "summary": "Pushing tighter vaccine mandates could further sow distrust and serve as a recruiting tool for the anti-vaccine movement.",
+      "tags": [
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     },
+     {
+      "id": "a-b188714713",
+      "kind": "article",
+      "title": "Healthcare x Real Estate: What’s happening in between them?",
+      "url": "https://www.outofpocket.health/p/healthcare-x-real-estate",
+      "date": "2026-11-30",
+      "summary": "Can two clunky industries find something interesting in the middle?",
+      "tags": [
+       "us-health-care"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "Out-Of-Pocket"
+     },
+     {
+      "id": "a-c893a0ae52",
+      "kind": "article",
+      "title": "Dengue fever infections have jumped since 2000, new report shows",
+      "url": "https://www.statnews.com/2026/12/01/dengue-fever-infections-increase-climate-change-urbanization-lancet/?utm_campaign=rss",
+      "date": "2026-12-01",
+      "summary": "The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend.",
+      "tags": [
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     }
+    ]
+   }
+  },
   {
    "date": "2026-11-30",
    "capstone": {
@@ -8501,170 +8632,6 @@
      }
     ]
    }
-  },
-  {
-   "date": "2026-10-02",
-   "capstone": {
-    "listenNew": {
-     "id": "e-cac6a6b2f8",
-     "kind": "episode",
-     "title": "Encore - Dialogues: A conversation with Daisy Hernández",
-     "date": "2026-09-01",
-     "summary": "Dialogues is a series from the Global Health Matters podcast that includes interviews with some of the world’s sharpest global health minds and brightest thinkers. The goal of each Dialogue is to go beyond the echo chambers that exist in…",
-     "tags": [
-      "aid-dependency"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "Global Health Matters",
-     "minutes": 32
-    },
-    "listenOld": {
-     "id": "e-b8d69a95a1",
-     "kind": "episode",
-     "title": "Measuring African perspectives on democracy and governance",
-     "url": "https://www.brookings.edu/tags/foresight-africa-podcast/",
-     "date": "2024-05-15",
-     "summary": "Africa experienced a wave of democratic unrest from 2020-23, with seven countries—Mali, Chad, Guinea, Sudan, Burkina Faso, Niger, and Gabon—falling to military coups during this time. Why? Host Landry Signé and his guest Joseph Asunka. CEO…",
-     "tags": [
-      "investment"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "Foresight Africa",
-     "minutes": 39
-    },
-    "read": [
-     {
-      "id": "a-05f07e09ce",
-      "kind": "article",
-      "title": "Lagos LG, Group Offer Free Medical Services",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IcUY0Zm1hRmdoM1VHUEJuWDNqSzBLeHMxSmllRGVEZi1HdkRMTGhiS1BkQ09JUktRU1hMQjlzZkxYcGVVamFpN3V2dGxrbFl6djU0TnVHTGZvNzY5NURUZG5TeXpOMERoQWsxdGRwYVBCVVU?oc=5",
-      "date": "2026-10-02",
-      "tags": [
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Leadership.ng"
-     },
-     {
-      "id": "a-fbb148cb49",
-      "kind": "article",
-      "title": "Watchdog finds holes in the US foreign aid review story",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc0xNdmgtNDZqNUpTR19Fd3FIY2lfdHFqRDhLZU4zTU9yWnE2V1BRVmZrWU94SFhNeU52Y0ZOSDc5M1hQbnJwcURkVjZvUE5ucnVtQTlwS29LcHFhNTZrMXdHa0V0UXljUWZKYUNfSTBsUVR2aVVTa1FtaGVxMC1IcmQ0clF5QXk5Rl81Uld1MFNWSWc?oc=5",
-      "date": "2026-10-01",
-      "tags": [
-       "aid-dependency"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Devex"
-     },
-     {
-      "id": "a-8d6af81fca",
-      "kind": "article",
-      "title": "Global Fund Leadership Shortlist Unveiled Amid Donor Friction and Push for Reform",
-      "url": "https://healthpolicy-watch.news/global-fund-shortlist-unveiled/",
-      "date": "2026-10-01",
-      "summary": "The shortlist of five finalists to serve as the next Executive Director of the Global Fund to Fight AIDS, Tuberculosis and Malaria was published on Wednesday (30 September), launching the final phase of its leadership search. By narrowing…",
-      "tags": [
-       "aid-dependency"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Health Policy Watch"
-     }
-    ]
-   },
-   "career": {
-    "listenNew": {
-     "id": "e-857761d98e",
-     "kind": "episode",
-     "title": "The MAHA Metamorphosis",
-     "url": "https://play.prx.org/listen?ge=prx_14448_d770aac3-b647-4e2c-bcc9-589130a2c414&uf=https%3A%2F%2Fwhatthehealth.feeds.wamu.org",
-     "date": "2026-10-01",
-     "summary": "The “Make America Healthy Again” movement held a big shindig in Washington, D.C., this week. But rather than moms arguing to get pesticides and processing chemicals out of their kids’ food, the room was full of Trump administration…",
-     "tags": [
-      "us-health-care",
-      "life-sciences"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "KFF Health News: What the Health?",
-     "minutes": 43
-    },
-    "listenOld": {
-     "id": "e-004e6b51be",
-     "kind": "episode",
-     "title": "3 Health Care Decisions Awaiting the Next President",
-     "url": "https://tradeoffs.org/2024/10/24/health-policy-decisions-next-president",
-     "date": "2024-10-24",
-     "summary": "The next U.S. president will have to make consequential choices about the Affordable Care Act, prescription drug prices and abortion. We compare the positions of candidates Kamala Harris and Donald Trump on these major health policy…",
-     "tags": [
-      "us-health-care",
-      "life-sciences"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Tradeoffs",
-     "minutes": 26
-    },
-    "read": [
-     {
-      "id": "a-de35b124c5",
-      "kind": "article",
-      "title": "Opinion: The law has to catch up on orphan-designated drugs with multiple uses",
-      "url": "https://www.statnews.com/2026/10/02/340b-policy-orphan-designated-drugs-pharmacy-losses-hrsa-congress/?utm_campaign=rss",
-      "date": "2026-10-02",
-      "summary": "The law has to catch up on the 340B drug discount program, writes a pharmacist.",
-      "tags": [
-       "us-health-care",
-       "life-sciences"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     },
-     {
-      "id": "a-ee87250882",
-      "kind": "article",
-      "title": "Experts: Hospital Price Caps Could Improve Affordability But Might Bring Unintended Consequences",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOakstYzF0a1kyamVkaWp4N0JXVkktWnpBYUhuakVzTXlYYjFFQTJhQml0TkRNczF6N1JwY3JSd0RDanN6MXUwV3FfVGZSSWxCMU9DeVF4QV9hM2NNc1BqVmdkQnhORjE4eEhyaENhbnFXbXJuX3FwdHlpZDBlX1p0ZGxoSU9GSThLb0d2cU5hV3AxckVyVVZwckQ1c3ZCa3RxdUVzZ3dsVEwyZkZIWXhlc1ZBb3pOcF9WSC1JaWQ5Q0pZR3IzenRES2lR?oc=5",
-      "date": "2026-09-30",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     },
-     {
-      "id": "a-8c87eb6423",
-      "kind": "article",
-      "title": "Mistrust in science and a juicy gene-editing lawsuit",
-      "url": "https://www.statnews.com/2026/10/01/readout-loud-podcast-trust-in-science-gene-editing-lawsuit/?utm_campaign=rss",
-      "date": "2026-10-01",
-      "summary": "Why have so many Americans lost trust in science? And what's the deal with a new gene-editing lawsuit? Find out on this week's episode of \"The Readout LOUD\" podcast.",
-      "tags": [
-       "life-sciences"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     }
-    ]
-   }
   }
  ],
  "radar": {
@@ -8816,13 +8783,13 @@
    "id": "cgd",
    "name": "CGD",
    "ok": true,
-   "count": 4
+   "count": 2
   },
   {
    "id": "devex",
    "name": "Devex",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "brookings-agi",
@@ -8846,7 +8813,7 @@
    "id": "ifc",
    "name": "IFC",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "peoplemove",
@@ -8857,14 +8824,15 @@
   {
    "id": "nhw",
    "name": "Nigeria Health Watch",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "id": "leadership",
    "name": "Leadership.ng",
    "ok": true,
-   "count": 20
+   "count": 24
   },
   {
    "id": "nairametrics",
@@ -8882,7 +8850,7 @@
    "id": "stat",
    "name": "STAT",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "oop",
@@ -8894,7 +8862,7 @@
    "id": "haf",
    "name": "Health Affairs Forefront",
    "ok": true,
-   "count": 7
+   "count": 2
   },
   {
    "id": "cure",
