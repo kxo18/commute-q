@@ -1,6 +1,151 @@
 {
- "updated": "2026-12-02T11:54:14+00:00",
+ "updated": "2026-12-03T12:18:57+00:00",
  "days": [
+  {
+   "date": "2026-12-03",
+   "capstone": {
+    "listenOld": {
+     "id": "e-947e336490",
+     "kind": "episode",
+     "title": "Welcome Trailer",
+     "date": "2021-03-24",
+     "summary": "The Global Health Matters podcast is a new podcast that will explore how innovative and inspiring research contributes to achieving health for all. Hosted by Dr Garry Aslanyan with a variety of guests, the podcast discusses key questions,…",
+     "tags": [
+      "aid-dependency"
+     ],
+     "tracks": [
+      "capstone"
+     ],
+     "show": "Global Health Matters",
+     "minutes": 2
+    },
+    "read": [
+     {
+      "id": "a-de0f1468d8",
+      "kind": "article",
+      "title": "Nigeria US Health Specimen Sharing Agreement.",
+      "url": "https://nigeriahealthwatch.com/article/resources/specimen-sharing-agreement-between-the-government-of-the-united-states-of-america-and-the-government-of-the-federal-republic-of-nigeria/",
+      "date": "2026-12-03",
+      "tags": [
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Nigeria Health Watch"
+     },
+     {
+      "id": "a-e7e39e5fe6",
+      "kind": "article",
+      "title": "CBN sets N20 million annual renewal fee for IMTOs, tightens remittance rule",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ280d1Z6TE04Z1lYTjRzRlBhdE9pNklxMWJjaTN4a0R1S2FGNXdEMm5PTDZmeDJqQUQ5Y1VFQnF0SFV5ZVVMX01NWE81dGxlN3FEa25VRlVvb3FSQnBwcXg4emctX2FwdnNBRlhnU2FkM0dfTlJTQkhURUpHOWE5enJvaGcxZXAzeGdBMWllRVJKbDFtSHpjOE40al96eFRlR2xaRjdqckE1Wm1hYzBJRw?oc=5",
+      "date": "2026-12-03",
+      "tags": [
+       "remittances"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Nairametrics"
+     },
+     {
+      "id": "a-626d6aa17a",
+      "kind": "article",
+      "title": "USAID emails: Lewin calls agency cuts DOGE's 'biggest win'",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdUtGMnJmOFlfY3dDM2s5ZzlGaXRCVkgzVXM0X1hCVl9YWlpCaTRqR0thc0J6TUlwU3hmUGFPRWRKakRyRWhEdUswbUNQWXVmcU9wWFRCTzc1VC1mX2tueWdYTUlIcV9PaU9aSTRlN29sM0U2RXFXdmhOUmdmWEtCSnZJQkFhSFVSX3ZRbzQ1WVF0NEk?oc=5",
+      "date": "2026-12-02",
+      "tags": [
+       "aid-dependency"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Devex"
+     }
+    ]
+   },
+   "career": {
+    "listenNew": {
+     "id": "e-815a4653d2",
+     "kind": "episode",
+     "title": "‘We Can’t Afford All These Humans’: A Doctor's Take on AI in Health Care",
+     "url": "https://tradeoffs.org/2026/03/05/we-cant-afford-all-these-humans-a-doctors-take-on-ai-in-health-care",
+     "date": "2026-12-03",
+     "summary": "We talk with physician and writer Bob Wachter about why he’s cautiously optimistic that artificial intelligence will usher in a ‘golden age’ of medicine — and the questions he still has about these powerful new tools. Guest: Bob Wachter ,…",
+     "tags": [
+      "us-health-care"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Tradeoffs",
+     "minutes": 27
+    },
+    "listenOld": {
+     "id": "e-a08acff653",
+     "kind": "episode",
+     "title": "Why Millions Could Lose Medicaid Next Year",
+     "url": "https://play.acast.com/s/tradeoffs/whymillionscouldlosemedicaidnextyear",
+     "date": "2021-07-08",
+     "summary": "A congressional ban on removing anyone from Medicaid is likely to expire early next year. What will happen to people who lose their coverage, and how are states preparing for this unprecedented undertaking? Guests: Sara Rosenbaum , JD,…",
+     "tags": [
+      "us-health-care"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Tradeoffs",
+     "minutes": 18
+    },
+    "read": [
+     {
+      "id": "a-aefbc69ff4",
+      "kind": "article",
+      "title": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
+      "url": "https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors/?utm_campaign=rss",
+      "date": "2026-12-02",
+      "summary": "A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT.",
+      "tags": [
+       "us-health-care",
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     },
+     {
+      "id": "a-e1e33e0144",
+      "kind": "article",
+      "title": "Drug Pricing Policy In 2026: End-of-Year Wrap-up",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNalhoc0NDN1pzT29wNUtoR3A1blBzeXdGNnhDU0ZnRHltNWlKNzZoc2Q2M1hvdjR6eXdzN0oxdEFVZDhic1ZYcW8zdUdxWkVVSEE5LVlWS1lTSHdiLXZBV0g5bmlrdmZJeEpZVm90eGNXdlBqUEUzOGgtMUJETnNPNjlGMzNnNUN3QVZFbjZTcw?oc=5",
+      "date": "2026-12-01",
+      "tags": [
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "Health Affairs Forefront"
+     },
+     {
+      "id": "a-57fba49400",
+      "kind": "article",
+      "title": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
+      "url": "https://www.statnews.com/2026/12/03/war-on-science-biomedical-research-budgets-politics/?utm_campaign=rss",
+      "date": "2026-12-03",
+      "summary": "“The absence of a complete takeover of U.S. biomedical research should not be misunderstood for détente,” researchers write.",
+      "tags": [
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-02",
    "capstone": {
@@ -8473,165 +8618,6 @@
      }
     ]
    }
-  },
-  {
-   "date": "2026-10-03",
-   "capstone": {
-    "listenNew": {
-     "id": "e-c70f1ed4ad",
-     "kind": "episode",
-     "title": "Leading to zero",
-     "date": "2026-08-25",
-     "summary": "In global health, control means keeping a disease in check and accepting that some cases will remain. Zero is a different proposition altogether: it demands that every village, every community and every child is equally worth reaching.…",
-     "tags": [
-      "aid-dependency"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "Global Health Matters",
-     "minutes": 46
-    },
-    "listenOld": {
-     "id": "e-e12fa89c9e",
-     "kind": "episode",
-     "title": "The Inside Track: the pope, the Force and the hope",
-     "date": "2026-04-07",
-     "summary": "The Inside Track is a new series from Global Health Matters offering context, clarity and foresight that you won’t find in traditional news shows. Each episode brings host Garry Aslanyan together with two recurring voices: Catherine…",
-     "tags": [
-      "aid-dependency"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "Global Health Matters",
-     "minutes": 49
-    },
-    "read": [
-     {
-      "id": "a-6d29aeed8d",
-      "kind": "article",
-      "title": "The Long Life We Wished For: Can Older Nigerians Get the Care They Need?",
-      "url": "https://nigeriahealthwatch.com/articles/thought-leadership/the-long-life-we-wished-for-can-older-nigerians-get-the-care-they-need/",
-      "date": "2026-10-03",
-      "summary": "Beti Baiye (Guest Writer) LLNP, or Long Life and Prosperity, is a common birthday wish expressing hope for a long, fulfilling life. However, given that Nigeria’s life expectancy at birth ranks among the lowest globally, we need to ask if…",
-      "tags": [
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Nigeria Health Watch"
-     },
-     {
-      "id": "a-5ac8e731f7",
-      "kind": "article",
-      "title": "Devex Newswire: The US race to save billions in foreign aid before deadline",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVk5PcjR1QlA5UllwZXZsWURRdTN1N1Q4YkZRYmlhdkxCSFdTNXpNLXc2WjA0YV9HalRWMk5HWUx1TzQ0RHZ4RGphSXhWNkFDR01zbERzWHVDWFJmcWkxMjBjRHlXTXpNNWlZMGlXSmtDSlY0RVdBMmU1TkxIcVVIZVdIMkVFWnl4RkMycjRlNHdpenNPMk9OWVJuUm12c095bWE5OTJCRXJ2UWxnWFdhZWJn?oc=5",
-      "date": "2026-10-02",
-      "tags": [
-       "aid-dependency"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Devex"
-     },
-     {
-      "id": "a-3a421a332c",
-      "kind": "article",
-      "title": "Dangote Refinery IPO: Why diaspora Nigerians are still struggling to invest – Zinnc CEO",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ01mcTN4a2hVd05BUU54ZTgwYl9OcEJJRnZIUzU2eWNwdDlzRVNyUFhJTDdISHNmUWRZN0NJYmZ5N3pFYjlHQ1lLa25LSnJJY1NZakNTOVNkaWh5NTVFQk4xOE9SZ2VLdDY0SmJ2TVlBaFBTU0tHa0hmUjBKcTd3a3BNS1VDbzNLT2VjYW94c3o2YnFVaW51V1BqcEZ2QlIyU3dwUy0teWk0UHRhYTB4LXNuTEVybTZPQU9nQjB3?oc=5",
-      "date": "2026-10-02",
-      "tags": [
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Nairametrics"
-     }
-    ]
-   },
-   "career": {
-    "listenNew": {
-     "id": "e-f256253160",
-     "kind": "episode",
-     "title": "415: Mistrust in science and a juicy gene-editing lawsuit",
-     "date": "2026-10-01",
-     "summary": "On this week’s episode of \"The Readout LOUD\": Why have so many Americans lost trust in science? And how have our policy leaders fueled that mistrust? We speak to STAT’s new trust-in-science reporter Nicholas Florko about the impact of…",
-     "tags": [
-      "life-sciences"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "The Readout LOUD",
-     "minutes": 31
-    },
-    "listenOld": {
-     "id": "e-b94c25fe41",
-     "kind": "episode",
-     "title": "Trump Forced Hospitals and Insurers to Reveal Their Prices. What Happened?",
-     "url": "https://tradeoffs.org/2024/12/19/trump-price-transparency-rules",
-     "date": "2025-08-21",
-     "summary": "A mandate to make health care prices public was one of President Trump’s signature health policies in his first term. But forcing hospitals to publish prices hasn’t yet helped patients shop around for medical care. Guest: Melanie Evans ,…",
-     "tags": [
-      "us-health-care"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Tradeoffs",
-     "minutes": 16
-    },
-    "read": [
-     {
-      "id": "a-8cb12dcee8",
-      "kind": "article",
-      "title": "The Troubling Termination Of 760,000 ACA Marketplace Members",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GYVdkbS1pa2dGRlRhc2w1c0dsLUJkV0FMMnBuRE9rX2dkU000V2Q0bnBadjg0b0h1MGlZMmdFVF9BS2lJTVFyT2pGdWQ5S1ZUWDNnMElOb3hOT0RhQW9RZnFoMWhtMXl4Vjg4dEZqemtUMVEz?oc=5",
-      "date": "2026-10-02",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     },
-     {
-      "id": "a-ab5395c359",
-      "kind": "article",
-      "title": "Access to addiction meds for young people has improved — but retention hasn’t",
-      "url": "https://www.statnews.com/2026/10/02/youth-opioid-treatment-retention-study-barriers-to-care/?utm_campaign=rss",
-      "date": "2026-10-02",
-      "summary": "Only a small fraction of young people with opioid use disorder receive addiction medications, and few stay on them for long, a study finds.",
-      "tags": [
-       "life-sciences"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     },
-     {
-      "id": "a-1f01edbcbe",
-      "kind": "article",
-      "title": "Trump administration appeals ruling blocking limits on international student visas",
-      "url": "https://www.statnews.com/2026/10/01/health-news-trump-administration-appeals-ruling-blocking-student-visa-limits/?utm_campaign=rss",
-      "date": "2026-10-01",
-      "summary": "DHS has appealed a court ruling blocking it from restricting how long international students and postdoctoral researchers can remain in the U.S.",
-      "tags": [
-       "life-sciences"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     }
-    ]
-   }
   }
  ],
  "radar": {
@@ -8789,7 +8775,7 @@
    "id": "devex",
    "name": "Devex",
    "ok": true,
-   "count": 9
+   "count": 11
   },
   {
    "id": "brookings-agi",
@@ -8801,13 +8787,13 @@
    "id": "hpw",
    "name": "Health Policy Watch",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "giin",
    "name": "GIIN",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "id": "ifc",
@@ -8824,21 +8810,20 @@
   {
    "id": "nhw",
    "name": "Nigeria Health Watch",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "leadership",
    "name": "Leadership.ng",
    "ok": true,
-   "count": 24
+   "count": 18
   },
   {
    "id": "nairametrics",
    "name": "Nairametrics",
    "ok": true,
-   "count": 0
+   "count": 2
   },
   {
    "id": "eudif",
@@ -8850,7 +8835,7 @@
    "id": "stat",
    "name": "STAT",
    "ok": true,
-   "count": 4
+   "count": 6
   },
   {
    "id": "oop",
@@ -8862,7 +8847,7 @@
    "id": "haf",
    "name": "Health Affairs Forefront",
    "ok": true,
-   "count": 2
+   "count": 4
   },
   {
    "id": "cure",
