@@ -1,6 +1,152 @@
 {
- "updated": "2026-12-03T12:18:57+00:00",
+ "updated": "2026-12-04T18:45:32+00:00",
  "days": [
+  {
+   "date": "2026-12-04",
+   "capstone": {
+    "listenOld": {
+     "id": "e-b1ad0fee8e",
+     "kind": "episode",
+     "title": "The Telemedicine Renaissance in Nigeria - Part 1",
+     "date": "2025-12-11",
+     "summary": "A few years ago, telemedicine felt like a dream that Africa wasn’t ready for. Today, that dream is becoming reality. Join Temitope Coker, host of The Cure Podcast , in conversation with Dr. Neto Ikpeme, founder of WellaHealth , as they…",
+     "tags": [
+      "nigeria-system",
+      "investment"
+     ],
+     "tracks": [
+      "capstone"
+     ],
+     "show": "The Cure",
+     "minutes": 69
+    },
+    "read": [
+     {
+      "id": "a-174d834b69",
+      "kind": "article",
+      "title": "Exclusive: Ex-USAID leaders warn 'USAID files' endanger staff",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa2R1U3cyc0xwZlJHWEpBa0hjMUZVYXY1bExwV3FtZXVaQko4bXlzYXM2N1JXc1BkRjc5YTRLbWowQ25wUGtOQ01nMF9SVGtNWDNiVTRoTFlmbERUOFpRQTZ4ZXJ6UWtTcXp6NTE1WVRpc0l6OWlJM0hLUGNJNVdzN08xQnlYNUgtd1RnQ2JGV0RyQW15SVlj?oc=5",
+      "date": "2026-12-04",
+      "tags": [
+       "aid-dependency"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Devex"
+     },
+     {
+      "id": "a-b7f2b61aae",
+      "kind": "article",
+      "title": "Health as a Political Issue: Evidence and Insight Review.",
+      "url": "https://nigeriahealthwatch.com/article/resources/report/health-as-a-political-issue-evidence-and-insight-review/",
+      "date": "2026-12-04",
+      "tags": [
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Nigeria Health Watch"
+     },
+     {
+      "id": "a-32f14b500b",
+      "kind": "article",
+      "title": "Coalition Building Protects Sexual and Reproductive Health in a Fractured World",
+      "url": "https://healthpolicy-watch.news/coalition-building-protects-sexual-and-reproductive-health-in-a-fractured-world/",
+      "date": "2026-12-03",
+      "summary": "Despite the global expansion of autocratic rule, some progress has been made in advancing sexual and reproductive health and rights. What has been won and how has it been won? July 2024 saw the Gambian National Assembly reject every single…",
+      "tags": [
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Health Policy Watch"
+     }
+    ]
+   },
+   "career": {
+    "listenNew": {
+     "id": "e-fceb1e43d4",
+     "kind": "episode",
+     "title": "423: Gearing up for the first FDA-approved psychedelics",
+     "date": "2026-12-04",
+     "summary": "How soon could the Food and Drug Administration approve the first psychedelic medicines to treat depression? How accessible would these new drugs be? And how prepared is the U.S. health care system? On this week's episode, we bring on STAT…",
+     "tags": [
+      "life-sciences"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "The Readout LOUD",
+     "minutes": 24
+    },
+    "listenOld": {
+     "id": "e-b178c69a40",
+     "kind": "episode",
+     "title": "Mission Critical",
+     "url": "https://play.acast.com/s/tradeoffs/missioncritical",
+     "date": "2020-10-29",
+     "summary": "With COVID-19 again bearing down on U.S. hospitals, a team of military doctors and disaster preparedness experts are racing to build a system to deploy critical care providers anywhere in an instant. Guests: Col. Jeremy Pamplin, MD ,…",
+     "tags": [
+      "us-health-care"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Tradeoffs",
+     "minutes": 36
+    },
+    "read": [
+     {
+      "id": "a-3b737d94ed",
+      "kind": "article",
+      "title": "Opinion: I’m an ICU physician. This flu season is particularly devastating",
+      "url": "https://www.statnews.com/2026/12/04/flu-season-influenza-a-h1n1-vaccination-icu-doctor/?utm_campaign=rss",
+      "date": "2026-12-04",
+      "summary": "“She cooked him dinner. Two nights later, she was gone,” an ICU physician writes about this year’s devastating flu season.",
+      "tags": [
+       "us-health-care",
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     },
+     {
+      "id": "a-549987a20a",
+      "kind": "article",
+      "title": "Stop-loss insurance - the product shaping employer healthcare",
+      "url": "https://www.outofpocket.health/p/stop-loss-insurance",
+      "date": "2026-12-03",
+      "summary": "There’s a lot more $1M claims, and a lot of ways you can slice that risk",
+      "tags": [
+       "us-health-care"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "Out-Of-Pocket"
+     },
+     {
+      "id": "a-b43898aabc",
+      "kind": "article",
+      "title": "Fixing Medicare Advantage Risk Adjustment, Part 2: An Agenda For Fundamental Reform",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGJJdjlzNmg0amR5QTZaanYxb2pWR3JWd3F4ZUpZUjJhSjliX3ZyVFpBV191dzRTeE5qblRZNEd1T1VpbTJjVGV0Ukk0WXlReXVNLXMzTWI1RDVZQ3h6dDZTRGc1Q0V4ak5vbGhhSGFfbzdiVHVDYmZ3NG1XUW5SRTZfLVZZSnVYbU9fOHZ1cmNNWThobHVUcDZldndMWnJHMVNya1R5ZEtMY0JMMTVHVXVHM2VaTFFMYzd4SlA4QQ?oc=5",
+      "date": "2026-12-01",
+      "tags": [
+       "us-health-care"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "Health Affairs Forefront"
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-03",
    "capstone": {
@@ -8456,168 +8602,6 @@
      }
     ]
    }
-  },
-  {
-   "date": "2026-10-04",
-   "capstone": {
-    "listenNew": {
-     "id": "e-314fcd845a",
-     "kind": "episode",
-     "title": "Who Shows Up When It All Goes Wrong, The Tech-Enabled System Behind Emergency Response in Africa- Part 1",
-     "date": "2026-08-20",
-     "summary": "When emergencies happen, who actually shows up? In this episode, Folake Owodunni (Emergency Response Africa) breaks down why emergency response is one of the biggest gaps in African healthcare and what it takes to fix it. Because in those…",
-     "tags": [
-      "investment"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "The Cure",
-     "minutes": 71
-    },
-    "listenOld": {
-     "id": "e-97ca7481e1",
-     "kind": "episode",
-     "title": "The African Continental Free Trade Area is a game changer for both African and global economies",
-     "url": "https://www.brookings.edu/tags/foresight-africa-podcast/",
-     "date": "2025-03-19",
-     "summary": "The African Continental Free Trade Agreement (AfCFTA) provides a blueprint for the continent to overcome development challenges through int ra-African trade that is economically and environmentally sustainable. On this episode of Foresight…",
-     "tags": [
-      "investment"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "Foresight Africa",
-     "minutes": 23
-    },
-    "read": [
-     {
-      "id": "a-7ab5b6d833",
-      "kind": "article",
-      "title": "66 Years Of Promises: From Mission Hospitals To Medical Tourism",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlB0ZVVwcmFFZmVaTnB2OVc3TkNZMUJIZnNTZHd0MnN1TERxZm9WZzllWHp1b291NGl6T1puQXlUbXl1R2NjSFh2RkN4MUQ5TjhSaWU2Y1gwQVFYWHB4bE9VaktwdVhTb3RTeExwY2xtbnRYakJEVVE3Wk1wY1lOd2RyUzRFUHZRVE1kcHV3?oc=5",
-      "date": "2026-10-04",
-      "tags": [
-       "investment"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Leadership.ng"
-     },
-     {
-      "id": "a-34f4150c21",
-      "kind": "article",
-      "title": "Future of Health Conference 2026 From Innovation to Impact: The Future of Health is Now",
-      "url": "https://nigeriahealthwatch.com/articles/thought-leadership/future-of-health-conference-2026-from-innovation-to-impact-the-future-of-health-is-now/",
-      "date": "2026-10-02",
-      "tags": [
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Nigeria Health Watch"
-     },
-     {
-      "id": "a-58e7300c32",
-      "kind": "article",
-      "title": "State Dept. obligates billions in foreign aid before year's end",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTWFmN1R0V0M3MkVMemtteFJfaWc0dlBBckJuSV81ak1ySWtyMzNMT3NnVXEwOWFGUWlCQ2ZXc2JmMjRZUkZfcEJoeXNVUUx4cTNicWZUT2VYRURTUktLaElncnlFVUpJd2VSWmEyczNVeEZldVYwa18tTjdLV3l2clpsNHZULTFDUmdBRzFfMUY4WkxVZV9YbDk2bjU?oc=5",
-      "date": "2026-10-02",
-      "tags": [
-       "aid-dependency"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Devex"
-     }
-    ]
-   },
-   "career": {
-    "listenNew": {
-     "id": "e-7d5f954674",
-     "kind": "episode",
-     "title": "Hidden Help: A New Push for Hospitals to Prevent Medical Debt",
-     "url": "https://tradeoffs.org/2026/10/01/hidden-help-a-new-push-for-hospitals-to-prevent-medical-debt",
-     "date": "2026-10-01",
-     "summary": "Hospitals can automatically wipe out the cost of care for low-income patients. A Tradeoffs analysis finds that hospitals in Texas could be doing more to protect people from unaffordable bills. See the full series at…",
-     "tags": [
-      "us-health-care"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Tradeoffs",
-     "minutes": 32
-    },
-    "listenOld": {
-     "id": "e-cfef8dbb2a",
-     "kind": "episode",
-     "title": "The Best Way to Fight Meth Addiction? Gift Cards",
-     "url": "https://tradeoffs.org/2024/10/03/contingency-management-methamphetamine-cocaine-california",
-     "date": "2024-10-03",
-     "summary": "For decades, the most effective treatment for addiction to methamphetamine or cocaine has been mired in stigma and mostly limited to small research studies. But with deaths involving meth and cocaine on the rise, policymakers across the…",
-     "tags": [
-      "us-health-care",
-      "life-sciences"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Tradeoffs",
-     "minutes": 27
-    },
-    "read": [
-     {
-      "id": "a-3139e5d471",
-      "kind": "article",
-      "title": "- Health Affairs",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbVhzMnFvdWlUWl9hbUtWLU9qVDNjVEtxMllKY09CUEVHNWFvcDlCdXJFc1ljMlVTZzZ1VUw5c3dVRWxRZ2dMRFA1ZFRwYTZhemtpZzBIbzRnZTF6ZzltTVZZbk1FZGpvRjFwNlF5SlNoazZNODZxS1JEUUVyMERfVmtLVThFMk1aRlg1SWNWb2M4ZTBYQUptMWpXUWJGZlE2cDVpZ1lQRkhINVk2ckJmSWdOaUUxbDBFSUw4dmhtUU1YRl9nQ2l1T3JyZDk1MWlWdE91R05DTE5wdw?oc=5",
-      "date": "2026-10-03",
-      "tags": [
-       "us-health-care",
-       "health-systems"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     },
-     {
-      "id": "a-cd7d654313",
-      "kind": "article",
-      "title": "In The Child Wars, There Are No Civilians",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZE5UYlBwQ0drWkRnd1plSjRvVEJXczlGUE9LRFNhVTNVOHkxck04ekN5SHhoNTZGN2Y5OURyMXg3S1VhcXIwZ3V3TWRKN1JTbTVOd0JILVBKaGRmUU05d09hRGU0ZDAxQ0U1MzhUeU1CMm42ZExJcEM5UnBvUkhtdlpjWQ?oc=5",
-      "date": "2026-10-02",
-      "tags": [
-       "us-health-care",
-       "health-systems"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     },
-     {
-      "id": "a-650853bc8e",
-      "kind": "article",
-      "title": "The New Dietary Guidelines Bet On Meat. The Evidence Didn’t Change; The Politics Did.",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHd0YlV0VW1BVUxKRk5kdDM0MjRBN0t0MGFvYVA0bWlDcWlDbEFaVEt1clJfUHpEODBBd0hmRVRSMEhJZ0xYQ2pwbkoyZXdUaXZjWDNHVnVOUG1NNDU3REhvbmxOYzBSYzJ1aVZSX1VucXFfV1EtSlJkeURTbUF1NF9JcmVuSEhLZGJIOWtEOURVS0dWdTY3d1FfZnpwNzlKSnVKM2ozV25xeFhDODB1OGtGVU4yZw?oc=5",
-      "date": "2026-10-02",
-      "tags": [
-       "us-health-care",
-       "health-systems"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     }
-    ]
-   }
   }
  ],
  "radar": {
@@ -8775,13 +8759,13 @@
    "id": "devex",
    "name": "Devex",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "id": "brookings-agi",
    "name": "Brookings",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "hpw",
@@ -8799,7 +8783,7 @@
    "id": "ifc",
    "name": "IFC",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "peoplemove",
@@ -8817,7 +8801,7 @@
    "id": "leadership",
    "name": "Leadership.ng",
    "ok": true,
-   "count": 18
+   "count": 14
   },
   {
    "id": "nairametrics",
@@ -8835,7 +8819,7 @@
    "id": "stat",
    "name": "STAT",
    "ok": true,
-   "count": 6
+   "count": 4
   },
   {
    "id": "oop",
@@ -8883,13 +8867,13 @@
    "id": "wth",
    "name": "KFF Health News: What the Health?",
    "ok": true,
-   "count": 477
+   "count": 478
   },
   {
    "id": "readout",
    "name": "The Readout LOUD",
    "ok": true,
-   "count": 427
+   "count": 428
   }
  ]
 }
