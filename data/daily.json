@@ -1,6 +1,154 @@
 {
- "updated": "2026-12-04T18:45:32+00:00",
+ "updated": "2026-12-05T18:38:31+00:00",
  "days": [
+  {
+   "date": "2026-12-05",
+   "capstone": {
+    "listenOld": {
+     "id": "e-75bb3f68ac",
+     "kind": "episode",
+     "title": "Encore - Climate change’s impact on health",
+     "date": "2025-04-29",
+     "summary": "From a global challenge to the Maasai steppe of Tanzania Most climate change predictions show an upward trend in temperature for at least the next nine decades. Rural communities whose health and livelihoods depend on the environment are…",
+     "tags": [
+      "aid-dependency"
+     ],
+     "tracks": [
+      "capstone"
+     ],
+     "show": "Global Health Matters",
+     "minutes": 51
+    },
+    "read": [
+     {
+      "id": "a-ae5a349bae",
+      "kind": "article",
+      "title": "Curated Conversations: Aproko Doctor on Communicating Quality Health Information Simply for Better Decisions",
+      "url": "https://nigeriahealthwatch.com/articles/thought-leadership/curated-conversations-aproko-doctor-on-communicating-quality-health-information-simply-for-better-decisions/",
+      "date": "2026-12-05",
+      "summary": "To understand the work of Dr Chinonso Egemba, popularly known as Aproko Doctor, it is important to consider the experience that shaped his approach to health communication. As a medical doctor, content creator and vocal health advocate, he…",
+      "tags": [
+       "workforce",
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Nigeria Health Watch"
+     },
+     {
+      "id": "a-109a198884",
+      "kind": "article",
+      "title": "Naira holds festive ground near N1,796/£1 as remittance surge meets Hawkish Bank of England",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcFNzSmVyMkdnZnNNem5OVFpHZGtXQk56X3NmcGUwMWJBUnB3UWM0QkJvUmxMbXhEb2gyXzlHaVBmS2VYNXZ5OG9zemtQOTBVMDBVa0pnd0lPYmFUV3drZjRRRjRDdjJiRkp5OTBfejBCRU1pbHlpREJOdlJiQlZoVnI2Ny1leHoyUC02S0Q3TU1tQ2swMzg3MF9udnNpQ19aRnZnX0ExUE00OXBMNHNwMnBpV2VLbW1IbVJSdzdoWjJCVTZz?oc=5",
+      "date": "2026-12-04",
+      "tags": [
+       "remittances"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Nairametrics"
+     },
+     {
+      "id": "a-7193ba0034",
+      "kind": "article",
+      "title": "Partners sign on to Accra Reset, as it moves from plans to action",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWl9FNjZ3U3VCMUhtUVFEWnJTUkZTcGNZV2Z3OUNEZ3FiQml4UXpxaWc0MlVMOEpwNWRwd0xlc2V3VnZiTjkwYmRPLTJaZ0YxZG5xTkdMa2lFODlLaFh1TkJnVWtxeVBqNVlxUHM4Y1BfR3VvOFk5UUwtNGVnVEdQSjJtZ00yVnFjV251VkV0WHktM3djdGdYUE4xZm9iaU0?oc=5",
+      "date": "2026-12-03",
+      "tags": [
+       "comparators"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Devex"
+     }
+    ]
+   },
+   "career": {
+    "listenNew": {
+     "id": "e-e722584a5e",
+     "kind": "episode",
+     "title": "The Iron Triangle—Why Broad Networks Raise Healthcare Costs, With Dickon Waterfield",
+     "url": "https://cc-lnk.com/EP540",
+     "date": "2026-12-02",
+     "summary": "Broad Networks vs. Plan Sponsor Leverage: Direct Contracting and Steering, With Dickon Waterfield. Episode 540. There is no iron triangle in healthcare unless you build it yourself. Dickon Waterfield, president of Lantern, a specialty care…",
+     "tags": [
+      "us-health-care"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Relentless Health Value",
+     "minutes": 36
+    },
+    "listenOld": {
+     "id": "e-ec7d5872c2",
+     "kind": "episode",
+     "title": "EP245: Arithmetically Impossible, With Al Lewis, Cofounder and CEO of Quizzify",
+     "url": "https://healthvalue.libsyn.com/ep245-al-lewis",
+     "date": "2019-10-03",
+     "summary": "Why Al Lewis Calls Traditional Wellness Programs \"Health Care Done to Employees, Not for Employees\" (EP245) Arithmetically Impossible: A Reckoning for the Wellness Industry. Episode 245. Traditional \"to employee\" wellness programs are, in…",
+     "tags": [
+      "us-health-care"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Relentless Health Value",
+     "minutes": 33
+    },
+    "read": [
+     {
+      "id": "a-a489a57c37",
+      "kind": "article",
+      "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
+      "url": "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss",
+      "date": "2026-12-04",
+      "summary": "The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith.",
+      "tags": [
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     },
+     {
+      "id": "a-ce534a4380",
+      "kind": "article",
+      "title": "Founders First Capital Partners",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVmtxek5SNHlHRmZ0MWthWmdfc2ltQ1V2S2RmLXFxZUhRcW5lcDVDcHhRVVZlcDNyWU5VNDc4VzdsWTN1TjJhNDRWdDQ0d3dwU29WSHFmOXlFNGpjZWF5bGNEVlp0SWp3VTZMY0FQQ21TNnZYRWNPNWJZUDIzd0FfZk04eDlQdGxlNnhQcUFRN0o?oc=5",
+      "date": "2026-12-04",
+      "tags": [
+       "investment",
+       "development-finance"
+      ],
+      "tracks": [
+       "capstone",
+       "career"
+      ],
+      "source": "GIIN"
+     },
+     {
+      "id": "a-70529600ba",
+      "kind": "article",
+      "title": "Announcement: Population Health and Access to Biomedical Innovation",
+      "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNT2Z4UW5TYnQ1ZDRycTJsdzJaS1hiTktVZmhKejE3eGp1MXgzcTZOVmhwNkpaSk9uRzhQSWhjRkc0UjM3SWhzaFRxWXlvdEJjcW1MVmt5MmZtZTNLSHp0U04yUGRhYk9yWkJEYzE2cFozenRMZkVuaUNYNl95TmpxdVZtX1FJS080NFZsUXFZQTNrd0owX1lQYzVBRU52Wnhqc2xsaFQ1cmFtU19ER3dDRXNOSjdVekJWdTZXM3N3V3NHWW9BRnJWNVlxWl9QS3l0SzQ2YjFLNndCV0RsbzVEeXM0VGlZejVwSGVtVWlnbHp1aWVlRXFDX3VOOXo1QWZXYlhXNk1UZ1ROTWh5Tk9GdjVaOU12VEI2YmVCeHdHVks1dVY0WUJmaVhVWWpyelBNeU1DWHF1eXpfN3lLT0lPZHY5U0t0VHo2MmhpY2hkU0x2ejBDVDh4WEM3R0h1VHhGa1VWS3dxT3J2ZEgzZWhacll5bXhidHV1aGQ3T09Yc1dPZzFhY2E0NUpxQ1A1bU96M1BndUVycDU0SWIzOGtKelhmQjhBcnQzVmc?oc=5",
+      "date": "2026-12-02",
+      "tags": [
+       "us-health-care",
+       "health-systems"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "Health Affairs Forefront"
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-04",
    "capstone": {
@@ -8455,153 +8603,6 @@
      }
     ]
    }
-  },
-  {
-   "date": "2026-10-05",
-   "capstone": {
-    "listenOld": {
-     "id": "e-52f41928fc",
-     "kind": "episode",
-     "title": "Africa’s Bold Plan for Health Independence",
-     "date": "2026-06-11",
-     "summary": "What will it take for Africa to become self-reliant in healthcare? We spoke with Professor Aliko Ahmed, representing the Africa CDC West African Regional Collaborating Center, live at WHX Lagos 2026. From coordinating health systems across…",
-     "tags": [
-      "nigeria-system",
-      "aid-dependency"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "The Cure",
-     "minutes": 8
-    },
-    "read": [
-     {
-      "id": "a-10efa3b04b",
-      "kind": "article",
-      "title": "Strike: Resident Doctors’ 14-Day Ultimatum To FG Begins Today",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQczFRSHdOZGdUVzN2MTNWV1dKeENpRExHVDhfNVVocWhFaDFlNU9reEdIdmpBdU0zcnVtZWpDVHBjaFpHODRoNVhtbmxQbkUxZXVfX1h6WGN3bmg3QlRtakN4Z0U2cVAwd3dvQXc3STdYX3F2alpCbkpfWkczTGJ2U2lEVjhWam1abGc?oc=5",
-      "date": "2026-10-01",
-      "tags": [
-       "workforce"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Leadership.ng"
-     },
-     {
-      "id": "a-40a264b359",
-      "kind": "article",
-      "title": "What Would We Have Done Differently? Insider Lessons for the Future of US Foreign Assistance",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPblVTYl9CaHU1MU45bkhrbGlEdnFSeWM0OEFUQlUtWkRGSUN4T1JJSXY1ZldjaWwwVFRNdUxGbUUyeEtJcGdIaWZMczBvcFhZeHZwN3JCZk5uREdXaFY3dThiUFRpVHRFUGFMd2h5NUJoWUJTd1M0N1NpNWZ5aHB4Z0REYnZaV0g5bkVScGlzU2h5S1FxcnhRNHV2aC1KVFFqWGV3bDdSbUhmNHJtdHpsQzhRcnI?oc=5",
-      "date": "2026-10-01",
-      "tags": [
-       "aid-dependency"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "CGD"
-     },
-     {
-      "id": "a-b254e97b65",
-      "kind": "article",
-      "title": "Devex Newswire: The race to be next chief of the Global Fund is on",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYVlEbkVEeGNjUm15bEtqOHRIeWp3N2dMYTdLUWN6dFRkUDI5V0tJSlpFeWx6aEtISThJbWZYaGc3bkQyQlhKdEZ2Z1paNzhFRzJKeTFEVFBWZzBpTGtrTlNBU3NjZDlPTDRXVTZMWmNSOW1sNmxSZW4zSjI5OXpCWHQ4cWhTZ2s4TDhmb0h2OS1HNEJPYzlvQW81REtpb1c1?oc=5",
-      "date": "2026-10-01",
-      "tags": [
-       "aid-dependency"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Devex"
-     }
-    ]
-   },
-   "career": {
-    "listenNew": {
-     "id": "e-e913119c6d",
-     "kind": "episode",
-     "title": "Definium's new psychedelics data, and a reprieve for international scientists",
-     "date": "2026-09-17",
-     "summary": "International researchers got a reprieve in the courts this week. But many are still considering leaving the states for opportunities elsewhere. What does that mean for the future of American medical research? We discuss that, plus the…",
-     "tags": [
-      "life-sciences"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "The Readout LOUD",
-     "minutes": 28
-    },
-    "listenOld": {
-     "id": "e-936b990b80",
-     "kind": "episode",
-     "title": "EP272: Why This Pandemic Is a Game Changer for PCPs and the Employers and Plans Who Pay Them, With Guy Culpepper, MD",
-     "url": "https://healthvalue.libsyn.com/ep272",
-     "date": "2020-04-28",
-     "summary": "In this episode, Stacey Richter talks with Guy Culpepper, MD, founder and CEO of an independent physician group in North Texas, about why the COVID-19 pandemic is a game changer for primary care physicians and the employers and health…",
-     "tags": [
-      "us-health-care",
-      "health-systems"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Relentless Health Value",
-     "minutes": 35
-    },
-    "read": [
-     {
-      "id": "a-1284ad0f83",
-      "kind": "article",
-      "title": "Hospital and pharmaceutical prices are smothering America’s businesses",
-      "url": "https://www.statnews.com/2026/10/05/hospital-bills-drug-prices-insurance-premiums-spiral-part-5-out-of-pocket-series/?utm_campaign=rss",
-      "date": "2026-10-05",
-      "summary": "Workers and employers are drowning in their health insurance premiums. The reason for that deluge: the health care industry’s high and inscrutable prices.",
-      "tags": [
-       "us-health-care",
-       "life-sciences"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     },
-     {
-      "id": "a-b8356df8ef",
-      "kind": "article",
-      "title": "Opinion: Will Claude ever win a Nobel Prize for medicine?",
-      "url": "https://www.statnews.com/2026/10/05/could-ai-win-nobel-prize-medicine/?utm_campaign=rss",
-      "date": "2026-10-05",
-      "summary": "“Are we entering a world in which some (or all) Nobels will be awarded to Claude, ChatGPT, or their AI successors, rather than human scientists?” asks Jeffrey Flier.",
-      "tags": [
-       "life-sciences"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     },
-     {
-      "id": "a-aea37f6fb8",
-      "kind": "article",
-      "title": "Trump announces $90 payments for seniors’ Medicare premium costs ahead of midterm elections",
-      "url": "https://www.statnews.com/2026/10/04/trump-announces-90-dollar-payments-for-medicare-premiums/?utm_campaign=rss",
-      "date": "2026-10-04",
-      "summary": "President Trump is promising more payments to voters just ahead of the Nov. 3 midterm elections — this time for seniors' Medicare Part B premiums",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     }
-    ]
-   }
   }
  ],
  "radar": {
@@ -8753,19 +8754,19 @@
    "id": "cgd",
    "name": "CGD",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "id": "devex",
    "name": "Devex",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "brookings-agi",
    "name": "Brookings",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "hpw",
@@ -8777,19 +8778,19 @@
    "id": "giin",
    "name": "GIIN",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "id": "ifc",
    "name": "IFC",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "peoplemove",
    "name": "World Bank People Move",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "nhw",
@@ -8801,7 +8802,7 @@
    "id": "leadership",
    "name": "Leadership.ng",
    "ok": true,
-   "count": 14
+   "count": 12
   },
   {
    "id": "nairametrics",
@@ -8819,7 +8820,7 @@
    "id": "stat",
    "name": "STAT",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "id": "oop",
@@ -8831,7 +8832,7 @@
    "id": "haf",
    "name": "Health Affairs Forefront",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "cure",
