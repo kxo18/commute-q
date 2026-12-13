@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-12T03:02:19+00:00",
+ "updated": "2026-12-13T01:49:50+00:00",
  "days": [
+  {
+   "date": "2026-12-12",
+   "capstone": {
+    "listenOld": {
+     "id": "e-78c25df86c",
+     "kind": "episode",
+     "title": "Don’t wash away hygiene for health",
+     "date": "2023-11-21",
+     "summary": "According to WHO, improving access to water, sanitation and hygiene (WASH) can save 1.4 million lives a year. In this episode, host Garry Aslanyan speaks with Annie Msosa, the Advocacy Advisor for WaterAid in Malawi, who speaks about a…",
+     "tags": [
+      "aid-dependency"
+     ],
+     "tracks": [
+      "capstone"
+     ],
+     "show": "Global Health Matters",
+     "minutes": 37
+    },
+    "read": [
+     {
+      "id": "a-3fc8cd2f9e",
+      "kind": "article",
+      "title": "Nigeria’s Remittance Reforms: The Progress, the Policy and the Road Ahead",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUWFsMWRBaFlROWpCREgyYlJwT1JDUXByVU1XU1FMZDVQUnhGYlJmZXhrTGd5MVdwT1ZNSlBEMXg1ZG45dzd3aVFEMGh6SjlwRUZRTGhsV0M4VFUyNlNteWNvZUtOQW5lT2FzQml6RjEwLXJhS0J6dU9vazQwd2h5WUNOTWdjenBNUHNrWW5jMjE4WUY2blp3ZHpTZGdxNlZyY1BGa3EwVUFMYkE?oc=5",
+      "date": "2026-12-10",
+      "tags": [
+       "remittances",
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Nairametrics"
+     },
+     {
+      "id": "a-6a59ffcf5d",
+      "kind": "article",
+      "title": "What Nigeria Can Learn from Burkina Faso’s Mobile Clinics in the Fight Against Cervical Cancer",
+      "url": "https://nigeriahealthwatch.com/articles/thought-leadership-africa/what-nigeria-can-learn-from-burkina-fasos-mobile-clinics-in-the-fight-against-cervical-cancer/",
+      "date": "2026-12-12",
+      "summary": "Abdulaziz Bagwai and Aimé NABALOUM (Lead writers) On the walkway down to Cinkansé Medical Centre, twenty-five-year-old Sadia Yougbare (not her real name) walked past a banner announcing the arrival of one of the fifteen mobile clinic vans…",
+      "tags": [
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Nigeria Health Watch"
+     },
+     {
+      "id": "a-df60fce64b",
+      "kind": "article",
+      "title": "Gavi Board Reverses Vaccine Cuts With $500 Million Boost",
+      "url": "https://healthpolicy-watch.news/gavi-board-reverses-vaccine-cuts/",
+      "date": "2026-12-11",
+      "summary": "Fresh donor commitments allow Gavi to restore life-saving vaccine programmes. Yet stockpile shortfalls persist and the Board made no decision on global health architecture reform. Gavi’s Board concluded a two-day Geneva meeting on Thursday…",
+      "tags": [
+       "aid-dependency"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Health Policy Watch"
+     }
+    ]
+   },
+   "career": {
+    "listenNew": {
+     "id": "e-757fa1d742",
+     "kind": "episode",
+     "title": "Fixing Health Care’s ‘Leaky Pipes’ Could Save the U.S. Billions",
+     "url": "https://tradeoffs.org/2021/02/11/fixing-health-cares-leaky-pipes-could-save-340-billion",
+     "date": "2026-12-10",
+     "summary": "The U.S. health care system is full of wasteful spending. A group of top health economists say a bunch of small changes could save the country big money. Guest(s): Zack Cooper , PhD, Associate Professor of Public Health and of Economics,…",
+     "tags": [
+      "us-health-care",
+      "health-systems"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Tradeoffs",
+     "minutes": 18
+    },
+    "listenOld": {
+     "id": "e-5f9da177da",
+     "kind": "episode",
+     "title": "The Powerful Vaccine Committee RFK Jr. Could Soon Control",
+     "url": "https://tradeoffs.org/2025/01/28/acip-vaccines-rfk-kennedy",
+     "date": "2025-01-30",
+     "summary": "If the Senate confirms Robert F. Kennedy Jr. — a vaccine skeptic — to lead the Department of Health and Human Services, he would control a powerful group of federal vaccine advisors. Guests: Ron Balajadia, Hawaii Department of Health…",
+     "tags": [
+      "us-health-care",
+      "life-sciences"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Tradeoffs",
+     "minutes": 20
+    },
+    "read": [
+     {
+      "id": "a-e03fa90878",
+      "kind": "article",
+      "title": "CMS delays consequential rule on trans youth care",
+      "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/?utm_campaign=rss",
+      "date": "2026-12-11",
+      "summary": "CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. The new deadline is Dec. 31, 2027.",
+      "tags": [
+       "us-health-care"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     },
+     {
+      "id": "a-a08cf1dcd6",
+      "kind": "article",
+      "title": "Who's Supervising Your Nurse Practitioner?",
+      "url": "https://www.outofpocket.health/p/whos-supervising-your-nurse-practitioner",
+      "date": "2026-12-11",
+      "summary": "What are collaborative practice agreements and what is GuardianMD doing in this space",
+      "tags": [
+       "us-health-care"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "Out-Of-Pocket"
+     },
+     {
+      "id": "a-03197a1473",
+      "kind": "article",
+      "title": "Opportunities To Transform Early Alzheimer’s Care: Risk-Based Prevention And Longitudinal Care",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX1ZzLTd6eGVKOUcwbzBiQTBiVXNNLWZVNGdKMkNnUWo3YVhsOGk0MUs5TDI0bGNlSGlTRWlVV0szMUQxVWtGLXhtSGp3RktDSkczY04tWndueVVybnhTWmYxNGVweEQ5aHNIQ0QxNlNyMllLVFE2MEtSX2Q5TjZkdHlXUTRzb2xmdTZpRTNSaGl0Vmc0U2tDdVRzeHM1WU5oNTkycUdrbklkZnZ1NTd0bHRYaXE0N19hdEVnaEZoTjVOT2tmaG11UjNVS3ZjQQ?oc=5",
+      "date": "2026-12-10",
+      "tags": [
+       "us-health-care",
+       "health-systems"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "Health Affairs Forefront"
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-11",
    "capstone": {
@@ -8407,153 +8557,6 @@
      }
     ]
    }
-  },
-  {
-   "date": "2026-10-12",
-   "capstone": {
-    "listenOld": {
-     "id": "e-bff5aa7abc",
-     "kind": "episode",
-     "title": "Building the brain economy",
-     "date": "2026-01-27",
-     "summary": "Brain health influences whether people can live productive and meaningful lives and whether the economies of countries can thrive. In this episode, host Garry Aslanyan is joined by two pioneers who advocate not only for brain health, but…",
-     "tags": [
-      "aid-dependency"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "Global Health Matters",
-     "minutes": 44
-    },
-    "read": [
-     {
-      "id": "a-ff7179b487",
-      "kind": "article",
-      "title": "WHO Pandemic Hub sets ambitious goal to detect new outbreaks within 24 hours",
-      "url": "https://nigeriahealthwatch.com/articles/press-release/who-pandemic-hub-sets-ambitious-goal-to-detect-new-outbreaks-within-24-hours/",
-      "date": "2026-10-12",
-      "summary": "The World Health Organization (WHO) launched a new five-year strategy for its Hub for Pandemic and Epidemic Intelligence, charting a path towards a world where every country can detect and understand emerging health threats within 24 hours…",
-      "tags": [
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Nigeria Health Watch"
-     },
-     {
-      "id": "a-04510a338e",
-      "kind": "article",
-      "title": "Dabiri-Erewa Attracting Diaspora Talents To Nigeria’s Development — Tinubu",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZjFPZG5la0ZiMVltcmNsNGtTNlZsVWhqRFJzTU9yeWZEMDJTQ2xkQ1E5cDJrQjVFR2JLQTIxbzA4NTAyQXlfWHZnZkp2U1hfQy15Njc2cVptd1hjajdOSk1ETFVvdVFRSXhhSkNWeGNCTzRrM3E4dTV3Q1NhS3gwUEZPa3NvcHo2bXNWOHowSGZDNUlSaFJINXl3?oc=5",
-      "date": "2026-10-12",
-      "tags": [
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Leadership.ng"
-     },
-     {
-      "id": "a-293318fb33",
-      "kind": "article",
-      "title": "WHO Director-General Candidates Address Global Health Reform in First Public Campaign Event",
-      "url": "https://healthpolicy-watch.news/who-director-general-forum/",
-      "date": "2026-10-11",
-      "summary": "BERLIN – The WHO Director-General election process ignited its first public candidate conversation on Sunday (11 October) at the 2026 World Health Summit in Berlin, as four of the race’s seven declared contenders tackled the thorny…",
-      "tags": [
-       "aid-dependency"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Health Policy Watch"
-     }
-    ]
-   },
-   "career": {
-    "listenNew": {
-     "id": "e-7196d09542",
-     "kind": "episode",
-     "title": "Beyond Finger Pointing: The Fight to Lower Health Care Costs",
-     "url": "https://tradeoffs.org/2026/09/03/beyond-finger-pointing-the-fight-to-lower-health-care-costs",
-     "date": "2026-09-03",
-     "summary": "In a live conversation recorded at Aspen Ideas: Health, executives from a hospital, insurer and pharmacy join a top Trump administration official and leading health economist to discuss how to collectively bring down health care costs.…",
-     "tags": [
-      "us-health-care",
-      "life-sciences"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Tradeoffs",
-     "minutes": 58
-    },
-    "listenOld": {
-     "id": "e-171f6f8b10",
-     "kind": "episode",
-     "title": "Prior Authorizations & Pharma Rebate Contracts — How Financial Motives Keep Generics Off Formularies (EP517)",
-     "url": "https://cc-lnk.com/EP517",
-     "date": "2026-06-24",
-     "summary": "What if a prior authorization has less to do with your medical need than with how big a rebate check a PBM is collecting on a competing drug? In this solo deep dive — a direct follow-up to last week's conversation with Ophelia Johnson on…",
-     "tags": [
-      "us-health-care",
-      "life-sciences"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Relentless Health Value",
-     "minutes": 27
-    },
-    "read": [
-     {
-      "id": "a-0b63eb05d0",
-      "kind": "article",
-      "title": "Childhood Housing Assistance Associated With Lower Rates Of Adult Diabetes And Hypertension, 1970–2021",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0ycFNyTXRXeWRYc3RMRUtOaGx4MjhieGt5REpwdmFrWlNXbFBXSUFQdTRWUzZTRS1BMG9fc3BraGVQdUpxVllFczRFbC02Umw2QVZLRnduV01wMF90b3dVQS1QYlFXSGc5X3ZfUg?oc=5",
-      "date": "2026-10-05",
-      "tags": [
-       "sdoh"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     },
-     {
-      "id": "a-da09094ed4",
-      "kind": "article",
-      "title": "Improving Medicaid Program Integrity: The Potential Of Managed Care",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTUk0X084am1BaHhQbDdaeE8xZW5yT0pqWUsxZnl0d25XN1BYRjIwdmJET3d1QXZ5MnN5TFhQakQ4aWxmV2V6MHJLNXpxS05JZzZ4RlpLR2pCNEFsb2tuM1ZnbGkyNzNmOFZyWFB6QlZUb3BJcHlaZmFXcm5fSFVTbndyM1FrWXlWbTh6aG9LLVlyNFhXZHRXdXpGOXhZZkUwZWZQMTdISm93RmM?oc=5",
-      "date": "2026-10-05",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     },
-     {
-      "id": "a-1c420db13a",
-      "kind": "article",
-      "title": "Tragedy of the Commons: Health Care's Coming Breaking Point",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rVXZlaTBYakc4cnExWU5odnZySmFMOFgwRVFfdEpMZzV5R0dqTXNPR3hudHFIbmx0X0wyanBybTRXMUwwSkRyWk9waUdPUE4zRkl0a0dLR09JZHZJRWRxeGxmU3FiMzNweGc?oc=5",
-      "date": "2026-10-08",
-      "tags": [
-       "us-health-care",
-       "health-systems"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     }
-    ]
-   }
   }
  ],
  "radar": {
@@ -8720,7 +8723,7 @@
    "id": "cgd",
    "name": "CGD",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "devex",
@@ -8744,14 +8747,13 @@
    "id": "giin",
    "name": "GIIN",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "ifc",
    "name": "IFC",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "peoplemove",
@@ -8769,7 +8771,7 @@
    "id": "leadership",
    "name": "Leadership.ng",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "nairametrics",
