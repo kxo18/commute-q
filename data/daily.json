@@ -1,6 +1,155 @@
 {
- "updated": "2026-12-16T19:47:36+00:00",
+ "updated": "2026-12-17T16:18:08+00:00",
  "days": [
+  {
+   "date": "2026-12-17",
+   "capstone": {
+    "listenOld": {
+     "id": "e-f80932a8b9",
+     "kind": "episode",
+     "title": "Nobel laureate in economics explains why African societies are ready for rapid economic development",
+     "url": "https://www.brookings.edu/tags/foresight-africa-podcast/",
+     "date": "2025-03-05",
+     "summary": "Foresight Africa podcast host Landry Signé speaks with James Robinson, 2024 Nobel Laureate in economics and University Professor at the University of Chicago's Harris School of Public Policy, about the critical importance of societal…",
+     "tags": [
+      "investment"
+     ],
+     "tracks": [
+      "capstone"
+     ],
+     "show": "Foresight Africa",
+     "minutes": 23
+    },
+    "read": [
+     {
+      "id": "a-78431b681c",
+      "kind": "article",
+      "title": "NGOs should answer to ministries, not donor capitals",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOEZ4MDJlYU0tVjhQUjJ0UGtHeTZzN0JVb1ZlSGlrM3I4cW5LRzR1SlpaSHJKQkstb28tWl9oaDBheDRkd1dCNll3Mjk3N0o0QnhKRG5hRlZWUGV3eFJyTVRxZllTWEowUVVzVzJpeXFWbzN4bTVjc3JObU5ia2pnTkhiUmwyZ04tMERTM05B?oc=5",
+      "date": "2026-12-17",
+      "tags": [
+       "aid-dependency"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Devex"
+     },
+     {
+      "id": "a-39164024c5",
+      "kind": "article",
+      "title": "Are Stablecoins Disrupting the Remittance Market?",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNW9LQnFkWUNFNWJ0Q3EwNFgtOE01bEdRYk00QzE3SjRWODdkeVlMVktiaktvM2thRkdaNzBrZ1FaVEVoZ1cySUgzRExvWnBVWHBxT25YQ3ppeHpaenBKeGhuR016YUJlQjdiRU1xRFFpUUJ6T0NfTEktcnRxdGJiQUtTeEs?oc=5",
+      "date": "2026-12-17",
+      "tags": [
+       "remittances"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "CGD"
+     },
+     {
+      "id": "a-3ba457954d",
+      "kind": "article",
+      "title": "Umahi Dismisses Diaspora Investors’ $20m Compensation Claim Over Coastal Highway",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZUFVbHYzeXR2aUIzX3dlNjVsWHl1MndJckxLWW9MNDVseW5Nc2hfc2gzRlRqUGI3VTdobGZpWUh4MGpBSGVWR3cxTnpRNi1kX21HUk05N1FlSTc4c096ZTZuR3o5NDdPYng2cExEN0pzb1d6Vm9oR2FwM0RucmxQTEo4d1gwLXhOYWNPWkRiRFVpYnVpaDVWRFNSODNjQ3gzekZF?oc=5",
+      "date": "2026-12-17",
+      "tags": [
+       "investment"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Leadership.ng"
+     }
+    ]
+   },
+   "career": {
+    "listenNew": {
+     "id": "e-a6d169095d",
+     "kind": "episode",
+     "title": "No Goal, No Strategy—Why Health Plans Default to Cost Shifting to Members, With Luke Prettol",
+     "url": "https://cc-lnk.com/EP542",
+     "date": "2026-12-16",
+     "summary": "AT&T's 3x3 Benefits Framework: Designing a Self-Insured Health Plan on Purpose. Episode 542. \"Discipline is remembering who you said you wanted to be.\" Without a written picture of what good looks like, a health plan can drift toward what…",
+     "tags": [
+      "us-health-care",
+      "consulting-craft",
+      "life-sciences"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Relentless Health Value",
+     "minutes": 39
+    },
+    "listenOld": {
+     "id": "e-89ff1045be",
+     "kind": "episode",
+     "title": "EP240: The Inside Scoop on How Medical Travel Improves Health Outcomes and Lowers Costs for Employers, With Olivia Ross, Associate Director of the Employers Centers of Excellence Network",
+     "url": "https://healthvalue.libsyn.com/ep240",
+     "date": "2019-08-22",
+     "summary": "How Medical Travel to Centers of Excellence Improves Outcomes and Lowers Costs, With Olivia Ross (EP240) \"If Operating on the Wrong Leg Is a Medical Error, What Do We Call Operating on Someone Who Didn't Need Surgery?\" Episode 240. Quality…",
+     "tags": [
+      "us-health-care",
+      "health-systems"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Relentless Health Value",
+     "minutes": 32
+    },
+    "read": [
+     {
+      "id": "a-69763d5b3d",
+      "kind": "article",
+      "title": "How health insurers built a system that ensures they come out ahead",
+      "url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss",
+      "date": "2026-12-17",
+      "summary": "A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts.",
+      "tags": [
+       "us-health-care",
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     },
+     {
+      "id": "a-6a25c05297",
+      "kind": "article",
+      "title": "The New Health Spending Numbers: What They Mean For Our Policy And Politics",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTEZNN3UwZE9HQlFNMFNMVjdNYlFndGV2bWFDNk9PamoyX3BoVndGbHl4eXViZDlBbTB1Q2NSeVJBYlAwWlMwVDJSalVEY2hkWC1hTTQ1WXJ4ZGZFWmVhM0JfMDdtazFnY0l5cGlSN1dEaEhwN25IQkYzRmFtcE84ZGlmQmo1U0kxMmJvUlZGVEg1Y2xwR0RkZ3ROVXlnZ2MtcW5BUDZDczBMTjJNM1E?oc=5",
+      "date": "2026-12-16",
+      "tags": [
+       "health-systems"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "Health Affairs Forefront"
+     },
+     {
+      "id": "a-d8017175de",
+      "kind": "article",
+      "title": "When is Tamiflu actually effective? New research puts antiviral to test",
+      "url": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
+      "date": "2026-12-17",
+      "summary": "Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds.",
+      "tags": [
+       "us-health-care"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-16",
    "capstone": {
@@ -8339,157 +8488,6 @@
      }
     ]
    }
-  },
-  {
-   "date": "2026-10-16",
-   "capstone": {
-    "listenOld": {
-     "id": "e-9336815ccd",
-     "kind": "episode",
-     "title": "The Telemedicine Renaissance in Nigeria - Part 2",
-     "date": "2025-12-18",
-     "summary": "A few years ago, telemedicine felt like a dream that Africa wasn’t ready for. Today, that dream is becoming reality. Join Temitope Coker, host of The Cure Podcast , in conversation with Dr. Neto Ikpeme, founder of WellaHealth , as they…",
-     "tags": [
-      "nigeria-system",
-      "investment"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "The Cure",
-     "minutes": 67
-    },
-    "read": [
-     {
-      "id": "a-ee10a9d220",
-      "kind": "article",
-      "title": "Stop the blame game: Time to restore bipartisanship in foreign aid",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSmlfYXZ2b2szUjU5d0UyMXQzblNUbTd5dG11UTNYQUsyQU1RRld6YnctRWxKb0lLaXF0UC15bDhfcTJ4UE9JZDIxVUd4OHVqRUIxcjN3WUNpZ3F5ejVxT0pJWUhPNGVGZ3BCZ1hxbnV3eElCallIaXRDa2U1dUVZQ1hyXzNqb2lGcTF4WURSaTdINkxHSHdZeFBpeFd6X2pf?oc=5",
-      "date": "2026-10-15",
-      "tags": [
-       "aid-dependency"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Devex"
-     },
-     {
-      "id": "a-01dc9da6ef",
-      "kind": "article",
-      "title": "UCH Resident Doctors Call Off 3-Day Warning Strike, Direct Members To Resume Duty",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSk1heUNBN0hheGc2X2hGcGZ0R3pKcUprc2p3YzlvNU0zVDctSGJ0b0JlSWV0SlZfN2hlYUt2YjF3WWozT1NNSXZwcjJZVzY5dUlRNHBMX243TGU3NnlXMzZBMmNtY0Z5TDN0X2Z2ZUh2UERzRkJXV1Z3WHFYLVF2Z2F3b2FWZFhWdU9SSENwbG5fOUd5cVlEdzR1TFo1RlJaYldHdThB?oc=5",
-      "date": "2026-10-15",
-      "tags": [
-       "workforce"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Leadership.ng"
-     },
-     {
-      "id": "a-f6579320e0",
-      "kind": "article",
-      "title": "Furanni Equips Women in Kano’s Ghari Community to Recognise Prolonged Labour and Seek Timely Care",
-      "url": "https://nigeriahealthwatch.com/articles/community-health-watch/furanni-equips-women-in-kanos-ghari-community-to-recognise-prolonged-labour-and-seek-timely-care/",
-      "date": "2026-10-15",
-      "summary": "Hadiza Musa For pregnant women, recognising the warning signs of complications and seeking medical attention early can mean the difference between life and death. Yet, knowing when to seek care remains an important challenge in preventing…",
-      "tags": [
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Nigeria Health Watch"
-     }
-    ]
-   },
-   "career": {
-    "listenNew": {
-     "id": "e-1dd7897544",
-     "kind": "episode",
-     "title": "Early Voting Begins",
-     "url": "https://play.prx.org/listen?ge=prx_14448_f1886f5b-b731-46a5-b239-401ef9e6770b&uf=https%3A%2F%2Fwhatthehealth.feeds.wamu.org",
-     "date": "2026-10-15",
-     "summary": "As early voting begins in some states, the Trump administration is working to keep its crackdown on healthcare fraud, waste, and abuse in the headlines. Also, Health and Human Services Secretary Robert F. Kennedy Jr. has unveiled a new…",
-     "tags": [
-      "us-health-care",
-      "life-sciences"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "KFF Health News: What the Health?",
-     "minutes": 40
-    },
-    "listenOld": {
-     "id": "e-e7e4bb161a",
-     "kind": "episode",
-     "title": "The Financialization of Health Benefits for Boards of Directors and C-Suites of Self-Insured Employers, With Andreas Mang. EP419",
-     "url": "https://cc-lnk.com/EP419",
-     "date": "2023-11-30",
-     "summary": "Are you on the board of directors of a company? A shareholder of a publicly traded one? A CEO or CFO who reports to a board? This episode is for you. Following up on last week's conversation with Mark Cuban (EP418), Stacey Richter talks…",
-     "tags": [
-      "us-health-care",
-      "life-sciences"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Relentless Health Value",
-     "minutes": 38
-    },
-    "read": [
-     {
-      "id": "a-72c0aa9838",
-      "kind": "article",
-      "title": "Trump administration advances plan for peptide drugs favored by RFK Jr.",
-      "url": "https://www.statnews.com/2026/10/15/trump-administration-advances-plan-peptides-rfk-jr/?utm_campaign=rss",
-      "date": "2026-10-15",
-      "summary": "U.S. health officials are moving ahead with a plan to allow specialty pharmacies to produce certain peptides, a class of largely unregulated injections favored by health secretary Robert F. Kennedy…",
-      "tags": [
-       "us-health-care",
-       "life-sciences"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     },
-     {
-      "id": "a-dbbd257825",
-      "kind": "article",
-      "title": "Prosper Global Ventures",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44RnMxbnhFa001MWFZMHdDY09JaGdHdENvbmtmdURUR240Tmg3SHhmQzlkdVN4andDUkhYZTkwWmFQalRUWV9KcVRVZ2kyQ0RRU0RQSVF0NHZQVHFrb2l6UA?oc=5",
-      "date": "2026-10-15",
-      "tags": [
-       "investment",
-       "development-finance"
-      ],
-      "tracks": [
-       "capstone",
-       "career"
-      ],
-      "source": "GIIN"
-     },
-     {
-      "id": "a-679c84cd30",
-      "kind": "article",
-      "title": "Can Real-World Evidence Reliably Fill Evidence Gaps In Accelerated Approval?",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSnRjYm1JelNldGEzX0FFVGRua2Q0SUNGX25jdHc0OEo4VTJYQVR1RWt0T3FhUTNRSkNBQ2I5bjB5RGNGZlNrbHhxSmk2X2ZPOTh6TUVLMHRoNzNOZFd2RnYtc3Q1QlowcXEwTHk2MWNIV2NaSHdZU0ZsQjl2dW1fakl4YTdTbVZXTXdwd0VRTjNfcFF1M2l0LVNCVmVlODY2ZndwN29MUkE5cGw3bjJpYkJwRncwbTlQMmNDQg?oc=5",
-      "date": "2026-10-13",
-      "tags": [
-       "us-health-care",
-       "health-systems"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     }
-    ]
-   }
   }
  ],
  "radar": {
@@ -8656,25 +8654,25 @@
    "id": "cgd",
    "name": "CGD",
    "ok": true,
-   "count": 3
+   "count": 7
   },
   {
    "id": "devex",
    "name": "Devex",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "brookings-agi",
    "name": "Brookings",
    "ok": true,
-   "count": 3
+   "count": 5
   },
   {
    "id": "hpw",
    "name": "Health Policy Watch",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "giin",
@@ -8697,15 +8695,14 @@
   {
    "id": "nhw",
    "name": "Nigeria Health Watch",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "leadership",
    "name": "Leadership.ng",
    "ok": true,
-   "count": 10
+   "count": 18
   },
   {
    "id": "nairametrics",
@@ -8723,7 +8720,7 @@
    "id": "stat",
    "name": "STAT",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "oop",
@@ -8735,7 +8732,7 @@
    "id": "haf",
    "name": "Health Affairs Forefront",
    "ok": true,
-   "count": 19
+   "count": 15
   },
   {
    "id": "cure",
@@ -8765,7 +8762,7 @@
    "id": "tradeoffs",
    "name": "Tradeoffs",
    "ok": true,
-   "count": 342
+   "count": 343
   },
   {
    "id": "wth",
