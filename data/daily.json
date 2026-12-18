@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-17T16:18:08+00:00",
+ "updated": "2026-12-18T16:04:25+00:00",
  "days": [
+  {
+   "date": "2026-12-18",
+   "capstone": {
+    "listenOld": {
+     "id": "e-9b117287bb",
+     "kind": "episode",
+     "title": "How the World Bank is advancing shared prosperity and jobs in Africa amid global economic uncertainty",
+     "url": "https://www.brookings.edu/tags/foresight-africa-podcast/",
+     "date": "2025-05-14",
+     "summary": "During the World Bank/IMF Spring Meetings in Washington, D.C., Foresight Africa host Landry Signé caught up with Axel van Trotsenburg, senior managing director of the World Bank, who spoke about how to mobilize the private sector to help…",
+     "tags": [
+      "investment"
+     ],
+     "tracks": [
+      "capstone"
+     ],
+     "show": "Foresight Africa",
+     "minutes": 27
+    },
+    "read": [
+     {
+      "id": "a-9cbc57b5c1",
+      "kind": "article",
+      "title": "What Health Diplomacy Means for the Survival of a Mother and Her Baby",
+      "url": "https://nigeriahealthwatch.com/articles/thought-leadership/what-health-diplomacy-means-for-the-survival-of-a-mother-and-her-baby/",
+      "date": "2026-12-18",
+      "summary": "When a development partner offers to fund ultrasound machines for primary health centres or ambulances for emergency obstetric referrals, what should a government negotiate for? And how does it decide which investment takes priority? In…",
+      "tags": [
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Nigeria Health Watch"
+     },
+     {
+      "id": "a-bc58551b0a",
+      "kind": "article",
+      "title": "Powering Remittances with Stablecoins: A Look at the Evidence",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sZDVIdHZXREVCYkFSLU9RSTY1VHFkWFhkVFhxOXBqUU5LMzlJejkxeTZtMTV0WExqa1U0YUtjcWFCbURyX1ZWS25lbkl4Yl9tLVFXejJHVzUyc25veVkyNXJWYzJvT3BQeEVFX3Nob0VsT1NZZ2JCWDV4VmM2Zw?oc=5",
+      "date": "2026-12-17",
+      "tags": [
+       "remittances"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "CGD"
+     },
+     {
+      "id": "a-6c3e198499",
+      "kind": "article",
+      "title": "Coastal Highway: Diaspora Investors Urge Tinubu, NASS To Enforce Compensation Order",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWFBXNWctdFlwcFB0SkVvZ0E5SzNNdEI5Tmt5ZXB0TW1OQVdBRHczc2ZacWVNcDBEZ3E4dnBWRU9tbkpqbVdxNnRVbmQzcmlWWkRvVFdxVWs5bFNLaVlBN3A0S0k0clVWeVBfSDFHNU8tYzVKb1FJVGUyXzZrMjhFOG0zNl9SNjlLSG5BeWVlTmpKN2ZFeUxXQnBzRFlLaHo4Z2xLM2RDOA?oc=5",
+      "date": "2026-12-17",
+      "tags": [
+       "investment"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Leadership.ng"
+     }
+    ]
+   },
+   "career": {
+    "listenNew": {
+     "id": "e-1e93902bc3",
+     "kind": "episode",
+     "title": "425: What to expect in biotech in 2027",
+     "date": "2026-12-18",
+     "summary": "How will Robert F. Kennedy Jr. fare under a Democratic-controlled Congress? How concerned should we be about measles and bird flu? And who made it on Adam’s annual best and worst CEO lists? On this week’s episode of “The Readout LOUD,”…",
+     "tags": [
+      "us-health-care",
+      "life-sciences"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "The Readout LOUD",
+     "minutes": 29
+    },
+    "listenOld": {
+     "id": "e-5074d57b0e",
+     "kind": "episode",
+     "title": "The ‘Wild West’ of Health Workforce Policy",
+     "url": "http://tradeoffs.org/2022/10/13/workforce-scope-of-practice",
+     "date": "2022-10-13",
+     "summary": "Early in the pandemic, state officials unleashed a flood of emergency orders relaxing the rules that limit the care each health profession can provide. Now these temporary measures are expiring and health professionals from pharmacists to…",
+     "tags": [
+      "us-health-care",
+      "life-sciences"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Tradeoffs",
+     "minutes": 21
+    },
+    "read": [
+     {
+      "id": "a-f773f92026",
+      "kind": "article",
+      "title": "What to expect in biotech in 2027",
+      "url": "https://www.statnews.com/2026/12/18/readout-loud-podcast-biotech-2027-mrna-cancer-vaccine-grail-blood-test/?utm_campaign=rss",
+      "date": "2026-12-18",
+      "summary": "What's in store for biotech in 2027? Our hosts give their predictions on this week's episode of the \"Readout LOUD\" podcast.",
+      "tags": [
+       "us-health-care",
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     },
+     {
+      "id": "a-b48bbd28ea",
+      "kind": "article",
+      "title": "Using Medicaid To Address Health-Related Social Needs: Early Lessons Learned From California’s Community Supports",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EdzYxdkRzOXY5NVAxeHRWMzdZQTNRazJjNnMtMDhFZ05CMlFrTl9CRmNMZWZvU2pMZzFBcGYza1FlUkFvYS1XX0R2U3ZfaGlsa3BDSmMwVF9ERVBnVERWSG5KUng4NFhEdGpfOFlhUHR2UQ?oc=5",
+      "date": "2026-12-18",
+      "tags": [
+       "us-health-care",
+       "sdoh"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "Health Affairs Forefront"
+     },
+     {
+      "id": "a-a56cc953c8",
+      "kind": "article",
+      "title": "‘We have to fly off island for radiation and chemotherapy’",
+      "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
+      "date": "2026-12-18",
+      "summary": "Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai‘i, the ocean geography takes that to another level. Three patients share their stories.",
+      "tags": [
+       "us-health-care",
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-17",
    "capstone": {
@@ -8338,156 +8488,6 @@
      }
     ]
    }
-  },
-  {
-   "date": "2026-10-17",
-   "capstone": {
-    "listenOld": {
-     "id": "e-d7cf96251a",
-     "kind": "episode",
-     "title": "Shifting the narrative on AI in Africa",
-     "url": "https://www.brookings.edu/tags/foresight-africa-podcast/",
-     "date": "2024-07-24",
-     "summary": "Artificial intelligence's acceleration has increased the need for data regulation and privacy protections globally. Chinasa Okolo joins host Landry Signé to discuss AI's impact on the African continent and the continent's current policy…",
-     "tags": [
-      "investment"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "Foresight Africa",
-     "minutes": 24
-    },
-    "read": [
-     {
-      "id": "a-e51c173dd8",
-      "kind": "article",
-      "title": "NHIA Moves Against Hospitals Denying Insured Patients Care",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcXJuOUNtU3dLUEV0Q1QtSDJfS2xGSUpSVVRYUjlHVUswV0p6MC1VczNlWUlGTmFwUG82eWlXRUhJSTFSWEJmX1l6SEpvaDRiaUdfRDI2c1hwUzdiUVBrRmlwU3FDd3hPZ2NTamROVVhYdjNZLVNEejBhQXBrSzlQX18xaWM3Mngw?oc=5",
-      "date": "2026-10-17",
-      "tags": [
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Leadership.ng"
-     },
-     {
-      "id": "a-edaae67f9a",
-      "kind": "article",
-      "title": "Use This Emergency Brake on Climate Change and Air Pollution, Experts Urge Finance Ministers",
-      "url": "https://healthpolicy-watch.news/use-this-emergency-brake-on-climate-change-and-air-pollution-experts-urge-finance-ministers/",
-      "date": "2026-10-17",
-      "summary": "BANGKOK- Act fast and use the super-pollutant emergency brake to save lives and limit global warming. This is the message to governments and the private sector delivered by experts at the UN-hosted Climate and Clean Air Coalition (CCAC)…",
-      "tags": [
-       "investment"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Health Policy Watch"
-     },
-     {
-      "id": "a-de19e469c7",
-      "kind": "article",
-      "title": "Pandemic Fund head: Investing in health creates job opportunities",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT2o2VkhHU1kyQkIzWkxJWWNOaDFsM2FoREgxWXBBR3RZUHBSZ2FYa2VMRXlLeW9xeFBqVGdqbGoxVXk0ZmtrcFR0cnc0VUgxc0pFbHBnRHN2NW9qc0M3X0w2U2tLcEs5eXhiWkJVOEx3cG85TUxNYllheU5JQWpJbHMzLWJRanE2MzlWaWdzYzR6dzZXV2R1QXkxSmpiMDg?oc=5",
-      "date": "2026-10-14",
-      "tags": [
-       "investment"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Devex"
-     }
-    ]
-   },
-   "career": {
-    "listenNew": {
-     "id": "e-b37dbffe4c",
-     "kind": "episode",
-     "title": "417: Hospitals' next lucrative bet — longevity clinics",
-     "date": "2026-10-16",
-     "summary": "Longevity medicine is now estimated to be a multitrillion dollar industry. But what are people paying for, and does it work? On this week's episode of “The Readout LOUD,” STAT's biotech podcast, we bring on STAT reporter Sarah Todd to…",
-     "tags": [
-      "us-health-care",
-      "life-sciences"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "The Readout LOUD",
-     "minutes": 20
-    },
-    "listenOld": {
-     "id": "e-3c7d62826d",
-     "kind": "episode",
-     "title": "EP467: Connecting Sky-High ER Spend to Primary Care Access—Following the Dollar Through Carriers and Hospitals, With Stacey Richter",
-     "url": "https://cc-lnk.com/EP467",
-     "date": "2025-03-13",
-     "summary": "In this solo episode, host Stacey Richter dives into the intricate relationship between increased emergency room (ER) visits and the lack of access to effective primary care. Drawing on insights from recent episodes featuring experts like…",
-     "tags": [
-      "us-health-care",
-      "health-systems"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Relentless Health Value",
-     "minutes": 23
-    },
-    "read": [
-     {
-      "id": "a-729e122201",
-      "kind": "article",
-      "title": "Hospitals’ next lucrative bet — longevity clinics",
-      "url": "https://www.statnews.com/2026/10/16/readout-loud-podcast-hospitals-longevity-clinics-northwestern/?utm_campaign=rss",
-      "date": "2026-10-16",
-      "summary": "On this week's “The Readout LOUD,” STAT's biotech podcast, we discuss the booming industry of longevity health.",
-      "tags": [
-       "us-health-care",
-       "life-sciences"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     },
-     {
-      "id": "a-80413066d0",
-      "kind": "article",
-      "title": "Dating apps are seriously getting into healthcare",
-      "url": "https://www.outofpocket.health/p/dating-apps-healthcare",
-      "date": "2026-10-16",
-      "summary": "An unexpected new challenger approaches",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Out-Of-Pocket"
-     },
-     {
-      "id": "a-e5e57b0a43",
-      "kind": "article",
-      "title": "Kenya reports second Ebola case",
-      "url": "https://www.statnews.com/2026/10/15/health-news-kenya-reports-second-ebola-case/?utm_campaign=rss",
-      "date": "2026-10-15",
-      "summary": "Kenya reports a second Ebola case. Meanwhile, the situation in Congo is still quite dire. Authorities have confirmed more than 4,000 deaths and 9,000 cases as officials have struggled to…",
-      "tags": [
-       "us-health-care",
-       "life-sciences"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     }
-    ]
-   }
   }
  ],
  "radar": {
@@ -8654,7 +8654,7 @@
    "id": "cgd",
    "name": "CGD",
    "ok": true,
-   "count": 7
+   "count": 5
   },
   {
    "id": "devex",
@@ -8672,7 +8672,7 @@
    "id": "hpw",
    "name": "Health Policy Watch",
    "ok": true,
-   "count": 5
+   "count": 3
   },
   {
    "id": "giin",
@@ -8708,7 +8708,7 @@
    "id": "nairametrics",
    "name": "Nairametrics",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "eudif",
@@ -8720,7 +8720,7 @@
    "id": "stat",
    "name": "STAT",
    "ok": true,
-   "count": 3
+   "count": 6
   },
   {
    "id": "oop",
@@ -8732,7 +8732,7 @@
    "id": "haf",
    "name": "Health Affairs Forefront",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "id": "cure",
@@ -8768,13 +8768,13 @@
    "id": "wth",
    "name": "KFF Health News: What the Health?",
    "ok": true,
-   "count": 479
+   "count": 480
   },
   {
    "id": "readout",
    "name": "The Readout LOUD",
    "ok": true,
-   "count": 429
+   "count": 430
   }
  ]
 }
