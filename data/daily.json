@@ -1,6 +1,151 @@
 {
- "updated": "2026-12-19T15:22:41+00:00",
+ "updated": "2026-12-20T15:34:08+00:00",
  "days": [
+  {
+   "date": "2026-12-20",
+   "capstone": {
+    "listenOld": {
+     "id": "e-fe07c21029",
+     "kind": "episode",
+     "title": "Framing global health issues: the case of oral health",
+     "date": "2025-03-25",
+     "summary": "With so many pressing global health challenges and limited resources, what determines whether an issue makes it onto the global health agenda? What factors shape its priority status? In this episode, using oral health as a case example, we…",
+     "tags": [
+      "aid-dependency"
+     ],
+     "tracks": [
+      "capstone"
+     ],
+     "show": "Global Health Matters",
+     "minutes": 32
+    },
+    "read": [
+     {
+      "id": "a-9311d92efa",
+      "kind": "article",
+      "title": "Nigeria’s Health Insurance Coverage Rises By 50% To 24m People —World Bank",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeGZjQmtxaXM2a0p3TlIwYmItaERLZ3lmOFU4clR6RGV1UldTY2pyaTJrS3Brd29UdHl0WVRKZHRXWHk3cmtoR1VhY2pKTzlVU0lvb29SR0RCRU5jdTVTUjhoZGZVVEUyOTRWWFowc1YyMXZsTlgwMVVHQ1dHYVhSNFZlQjNPT0ZVOXlyV2hOcjlITk9zTFZWS3dn?oc=5",
+      "date": "2026-12-19",
+      "tags": [
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Leadership.ng"
+     },
+     {
+      "id": "a-ca1d25a0ce",
+      "kind": "article",
+      "title": "IFAD replenishment brings in record funding as donor landscape shifts",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdHFOUTdYUnIzaUk3OXlqQVB6QzU4YjBUbnRjc2U2ZEJSRFktdzR6NGVianRWU3lSTERfQ1drdTVSeVJsR2d2a2I4M3hGWnh4MkVUM09QZi1WbWN5bnR0UHlYZWZmUjBBZ2tkbHZwcktlSzJKLUozd2ZOdDEwcmR0Z1JBOGlKN3RrMjZ6WG80V3VhQlNJVTJMamZ4Vml4SXY1NlcxLWZn?oc=5",
+      "date": "2026-12-18",
+      "tags": [
+       "aid-dependency"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Devex"
+     },
+     {
+      "id": "a-77d4ab222f",
+      "kind": "article",
+      "title": "AGF Seeks Withdrawal Of Charge Against Medical Doctor Over Lack Of Evidence",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc2F0dk1NZW01aEY4VFE0ZVRmU2x4RUEtRnpDcWNWSWZjckZMNmpQTDhFUTJXajVQLWVHTnF1T3FuZXBXYUNmaTNaUkZhLTZMQk1YQjA3Q3lOY2FjUnYzVEZTbm1wM2dPVEx4UkUzVFBsZzBFN0ljbEJPbUd5YnZiTVVkaGRzbFdCa2JHTmhubjdFR2hmc1JnTS1DeC1kRVk?oc=5",
+      "date": "2026-12-18",
+      "tags": [
+       "workforce"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Leadership.ng"
+     }
+    ]
+   },
+   "career": {
+    "listenNew": {
+     "id": "e-117ca677c1",
+     "kind": "episode",
+     "title": "The Role of Hospitals in Preventing Medical Debt",
+     "url": "https://tradeoffs.org/2026/12/17/the-role-of-hospitals-in-preventing-medical-debt",
+     "date": "2026-12-17",
+     "summary": "A live conversation with researchers and a hospital executive about how hospitals can protect their patients from medical debt. Guests: Paula Chatterjee, Director of Health Equity Research, Penn LDI; Assistant Professor, Medicine, Perelman…",
+     "tags": [
+      "us-health-care",
+      "sdoh"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Tradeoffs",
+     "minutes": 61
+    },
+    "listenOld": {
+     "id": "e-cfd33d4e88",
+     "kind": "episode",
+     "title": "EP247: From Quality Measures to Medicare Advantage (Maybe for All) and Price Gouging, With John Gorman, CEO and Chairman of Nightingale Partners",
+     "url": "https://healthvalue.libsyn.com/ep247-john-gorman-of-nightingale-partners",
+     "date": "2019-10-17",
+     "summary": "In this episode, Stacey Richter talks with John Gorman, CEO and chairman of Nightingale Partners, about quality measures, Medicare Advantage (maybe for all), and price gouging. WHAT YOU'LL LEARN ✅ How Medicare Advantage and fee-for-service…",
+     "tags": [
+      "us-health-care"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Relentless Health Value",
+     "minutes": 34
+    },
+    "read": [
+     {
+      "id": "a-aac349f46c",
+      "kind": "article",
+      "title": "Resetting Medicare Advantage Star Ratings: A Framework For Quality, Stability, And Sustainability",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkQ5VjFKVlRFVFFlWlNKSWxmTjY5QU1EcWNULTdWN0RhanJnQWRGQ2t5alZ6bzdqVktZTmhNakhkUlZlQnYwUHZBQjNZYWlCMW10aUN4Y0MtTERqRGpmaW9xRlBYZzU0cjhwYmpTdGVDVEVpdmdRcFRVcUFMOE1idmEtWGp2TXQxMkRBNmVEVm10MGRraC1WQzg4V3Y1aEhObGYwZ0Z2YW1CSTdwUWdIVHd5RENnMjZiVXczc0FB?oc=5",
+      "date": "2026-12-18",
+      "tags": [
+       "us-health-care"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "Health Affairs Forefront"
+     },
+     {
+      "id": "a-45e5e61654",
+      "kind": "article",
+      "title": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better",
+      "url": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
+      "date": "2026-12-18",
+      "summary": "“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Kennedy.",
+      "tags": [
+       "us-health-care"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     },
+     {
+      "id": "a-4f8e773d45",
+      "kind": "article",
+      "title": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
+      "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
+      "date": "2026-12-18",
+      "summary": "Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes.",
+      "tags": [
+       "us-health-care"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-19",
    "capstone": {
@@ -8356,141 +8501,6 @@
      }
     ]
    }
-  },
-  {
-   "date": "2026-10-19",
-   "capstone": {
-    "listenOld": {
-     "id": "e-20fe204cba",
-     "kind": "episode",
-     "title": "New trends in Africa-Asia economic relations",
-     "url": "https://www.brookings.edu/tags/foresight-africa-podcast/",
-     "date": "2024-05-29",
-     "summary": "Africa's relationship with Asia has changed dramatically over the last few decades. From little economic integration in the early 1990s to the strong trade partnerships seen today, the regions are now strongly intertwined. The continents…",
-     "tags": [
-      "investment"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "Foresight Africa",
-     "minutes": 31
-    },
-    "read": [
-     {
-      "id": "a-1f8eda0bcd",
-      "kind": "article",
-      "title": "New Lassa Fever Evidence To Shape Vaccine Research And Outbreak Preparedness Across West Africa",
-      "url": "https://nigeriahealthwatch.com/articles/press-release/new-lassa-fever-evidence-to-shape-vaccine-research-and-outbreak-preparedness-across-west-africa/",
-      "date": "2026-10-12",
-      "summary": "New evidence from a major Lassa fever research programme in West Africa is expected to inform the next phase of vaccine research, outbreak preparedness and community engagement in research across the region. Initial findings from Enable,…",
-      "tags": [
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Nigeria Health Watch"
-     },
-     {
-      "id": "a-16330f0b44",
-      "kind": "article",
-      "title": "Orchid Capital Collective",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fdDB5ckJpVVV1eV9lLXNtTUlxSlhLRzhFSUtJWDZ4ZlNPT3hXS0t6NmFTYWl4YnN6RXZPNVVrbDdLaFpLcHpTRVF0emwzZGRwZ05zUHhRWXRIbGFaS0tZcEh3OA?oc=5",
-      "date": "2026-10-18",
-      "tags": [
-       "investment",
-       "development-finance"
-      ],
-      "tracks": [
-       "capstone",
-       "career"
-      ],
-      "source": "GIIN"
-     },
-     {
-      "id": "a-a9000830e5",
-      "kind": "article",
-      "title": "Weekly links October 15: what does a coach do, beyond services vs manufacturing, what DiD to use, migration and jobs, and more…",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdVRfOWdrZEYxSjdDSUtpdjU3U0R1VzVGTDBDWDVZMGdsNm1iMW1TZXlZdFE1ZmhfQjlVcjFGM0IzRmkxcC02b29URlFUUTJEelI0T1pjalE1NFR5S3QyeDdPbnl2OU9iaFJGUGJiUW9Oa2JmbXlzMUZqQ3d4MUJoaU1GeWJ6ZkZqMUJhWVlKRDJaR21MT05tdGIzbFNoSjhZWVhJY015UHdkY1VlNGU2UjJqaw?oc=5",
-      "date": "2026-10-15",
-      "tags": [
-       "remittances"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "World Bank People Move"
-     }
-    ]
-   },
-   "career": {
-    "listenOld": {
-     "id": "e-99ce5ee211",
-     "kind": "episode",
-     "title": "EP458: A Really Unexpected Consideration for Solving Staffing Shortages That Impact Access and Care Quality That Is Based on a Ton of Evidence, With Komal Bajaj, MD",
-     "url": "https://cc-lnk.com/EP458",
-     "date": "2024-12-12",
-     "summary": "In this episode, host Stacey Richter speaks with Dr. Komal Bajaj about innovative strategies for addressing staffing shortages in the healthcare sector. Dr. Bajaj is an ob-gyn who serves as chief quality officer for a couple of hospitals…",
-     "tags": [
-      "us-health-care",
-      "consulting-craft"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Relentless Health Value",
-     "minutes": 37
-    },
-    "read": [
-     {
-      "id": "a-918234e228",
-      "kind": "article",
-      "title": "Opinion: Measles is back — and becoming a midterm liability for Republicans",
-      "url": "https://www.statnews.com/2026/10/19/measles-2026-midterms-vaccine-hesitancy-liability-republicans/?utm_campaign=rss",
-      "date": "2026-10-19",
-      "summary": "“Silence on vaccines is becoming a dealbreaker for voters who would otherwise vote Republican,” write physicians and former GOP Reps. Larry Buchson and Michael Burgess.",
-      "tags": [
-       "us-health-care",
-       "life-sciences"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     },
-     {
-      "id": "a-173a64573b",
-      "kind": "article",
-      "title": "Extending Employer Health Insurance Beyond The Group Health Plan Through CHOICE Arrangements",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb2o1UVBTR1JKUzgzaFg5TFk0Z1JXSWJ2QTdnUmtMaGVuZDhUMUZzQVJKRFdRWm9OXzJFZUNpdjNVYzVxblVjREZUUGFScnI3a2RPYTNqTVZSZTVka2c3Y2lWNGJ6ejBKLWtLNDd2S1ZGc2hISk1uME9hdGpZMTJDZW0wbzNJelNEMnoyUzFFSDREekZIR2tqcnNfcVI2Z3gwbkI1NV95VG5lUE1KYWVRdFliYzdseWs0SmRhaW4tSmg?oc=5",
-      "date": "2026-10-15",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     },
-     {
-      "id": "a-bbdc666898",
-      "kind": "article",
-      "title": "Opes Italia",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mRUhmNlVLb2dsbFRyYWZrTGJFRUN2YnVtTkRjdTZMcTBCZU44TDZwMW5Pb05DTmNDZlhMY0x5eTNOYkJKOHNpY2NJM2cyZlBQRzh6eWFzX1ZFc2N1cUE?oc=5",
-      "date": "2026-10-18",
-      "tags": [
-       "investment",
-       "development-finance"
-      ],
-      "tracks": [
-       "capstone",
-       "career"
-      ],
-      "source": "GIIN"
-     }
-    ]
-   }
   }
  ],
  "radar": {
@@ -8675,13 +8685,13 @@
    "id": "hpw",
    "name": "Health Policy Watch",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "giin",
    "name": "GIIN",
    "ok": true,
-   "count": 4
+   "count": 8
   },
   {
    "id": "ifc",
@@ -8698,8 +8708,9 @@
   {
    "id": "nhw",
    "name": "Nigeria Health Watch",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0,
+   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "id": "leadership",
@@ -8735,7 +8746,7 @@
    "id": "haf",
    "name": "Health Affairs Forefront",
    "ok": true,
-   "count": 13
+   "count": 10
   },
   {
    "id": "cure",
