@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-20T15:34:08+00:00",
+ "updated": "2026-12-21T19:40:32+00:00",
  "days": [
+  {
+   "date": "2026-12-21",
+   "capstone": {
+    "listenOld": {
+     "id": "e-6fa5432700",
+     "kind": "episode",
+     "title": "Geopolitics of global health - part 1",
+     "date": "2024-01-24",
+     "summary": "In part 1 of our episode on the geopolitics of global health, host Garry Aslanyan speaks with Ricardo Baptista Leite, who maps his career journey from treating patients with HIV and tropical diseases to serving four terms as a Member of…",
+     "tags": [
+      "aid-dependency"
+     ],
+     "tracks": [
+      "capstone"
+     ],
+     "show": "Global Health Matters",
+     "minutes": 37
+    },
+    "read": [
+     {
+      "id": "a-b02483a7ee",
+      "kind": "article",
+      "title": "A Rural Emergency Transport System is Saving Mothers and Babies in Bauchi",
+      "url": "https://nigeriahealthwatch.com/articles/torchlight/a-rural-emergency-transport-system-is-saving-mothers-and-babies-in-bauchi/",
+      "date": "2026-12-21",
+      "summary": "When a heavily pregnant Sadiya Abubakar attended an antenatal appointment a few months before giving birth, a healthcare worker told her about a new service offering expectant mothers free transportation to Makara Huta Primary Healthcare…",
+      "tags": [
+       "workforce",
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Nigeria Health Watch"
+     },
+     {
+      "id": "a-b7a4f16f4a",
+      "kind": "article",
+      "title": "Money Matters: Have aid cuts changed who — and what — foundations fund?",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORllzRXBpSU0yV09FaC1yWVRYZ1gyNnpnNHo4WWRnRUtNelVoZ0M5M1R0SVdaOVNmeHBEYTBYOU1tSW85X18tUTA3SmNRSE5UZDhEZEhWck94cUhsdzh5U3d4eU4yb0JkbDVKTWNrelplTHFybDVkQ01XcVNaTmRnaEc0eGdPSXFLWS1sRFJKRktxeXh0OVFsRFhYNVJuaUVp?oc=5",
+      "date": "2026-12-21",
+      "tags": [
+       "aid-dependency"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Devex"
+     },
+     {
+      "id": "a-bc27099c1b",
+      "kind": "article",
+      "title": "Attacked Journalist Amadin Uyi Remains In ICU At Abuja Hospital",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd3lydS01VWlxaDRTNW9FX0RxRU9JVFhTQXltYXBod2tzUXBfN25BS3ZTaDdjR0t3d2tvcUllNWdha1VNSU1VSEVVR0o2eWJfUzVwd184SGV5N1JuZmpwQmdXOWoydnJreGNFTnJqdnk1aHNhVmZHeThsYW5VR21Zd1VsWFJsMWhNVXJuTWZrVQ?oc=5",
+      "date": "2026-12-21",
+      "tags": [
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Leadership.ng"
+     }
+    ]
+   },
+   "career": {
+    "listenOld": {
+     "id": "e-9aecec7ef2",
+     "kind": "episode",
+     "title": "Immigration Enforcement’s Twin Threats to Health Care",
+     "url": "https://tradeoffs.org/2026/02/26/immigration-enforcements-twin-threats-to-health-care",
+     "date": "2026-02-26",
+     "summary": "Patients are afraid to show up to medical appointments, while workers are being detained, deported or losing their visa statuses. Guests: Sahida Martinez , promotora, Enlace Jadhira Sanchez, director of community health, Enlace Steph…",
+     "tags": [
+      "us-health-care"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Tradeoffs",
+     "minutes": 26
+    },
+    "read": [
+     {
+      "id": "a-d278cc8a2f",
+      "kind": "article",
+      "title": "NIH launches first long Covid drug trial for young people",
+      "url": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/?utm_campaign=rss",
+      "date": "2026-12-21",
+      "summary": "Long Covid patients have been calling for more clinical trials for years. The hope for this one is that an addiction treatment will decrease inflammation and thus fatigue.",
+      "tags": [
+       "us-health-care",
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     },
+     {
+      "id": "a-02ba336248",
+      "kind": "article",
+      "title": "The Path Forward For Public Health",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByZW1zSlhrNWM5eU1oR0RHWkp6Mk5WOFUzOFlBbV9ZTjNOYlNfam5QcHZmeTB1UmhxNmo3VzFzNFhaRzd5eG9vME9XUGlhQVlZbUNkdG5sNDJsem5CU1VjN2R6OXNrQTFLQ24zU1JQUFFwZFNabHQ5akhR?oc=5",
+      "date": "2026-12-20",
+      "tags": [
+       "us-health-care",
+       "health-systems"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "Health Affairs Forefront"
+     },
+     {
+      "id": "a-10ebe399d3",
+      "kind": "article",
+      "title": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
+      "url": "https://www.statnews.com/2026/12/21/medical-school-diversity-equity-funders-philanthropy/?utm_campaign=rss",
+      "date": "2026-12-21",
+      "summary": "“The debate over diversity, equity, and inclusion in medicine is missing a commonsense idea.”",
+      "tags": [
+       "us-health-care"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-20",
    "capstone": {
@@ -8354,153 +8486,6 @@
      }
     ]
    }
-  },
-  {
-   "date": "2026-10-20",
-   "capstone": {
-    "listenNew": {
-     "id": "e-caef23a7a2",
-     "kind": "episode",
-     "title": "GHM & HSG Guiding Research Special Series",
-     "date": "2026-10-20",
-     "summary": "Climate change is placing growing pressure on health systems around the world, but its impacts do not happen in isolation. In the Middle East and North Africa (MENA) region, climate risks intersect with water scarcity, conflict,…",
-     "tags": [
-      "aid-dependency"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "Global Health Matters",
-     "minutes": 38
-    },
-    "listenOld": {
-     "id": "e-0bd8b0652a",
-     "kind": "episode",
-     "title": "Tackling the climate change challenge in Africa",
-     "url": "https://www.brookings.edu/series/foresight-africa-podcast/",
-     "date": "2022-04-22",
-     "summary": "This special episode of Foresight Africa podcast is a rebroadcast of an event hosted on Earth Day by the Africa Growth Initiative (AGI) at Brookings. Aloysius Uche Ordu, director of AGI and podcast host, moderated an expert panel…",
-     "tags": [
-      "investment"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "Foresight Africa",
-     "minutes": 95
-    },
-    "read": [
-     {
-      "id": "a-11e6ffa7bd",
-      "kind": "article",
-      "title": "Meet 7 owners of largest private hospitals in Lagos",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVW1nSWhyU3lyekRNajR6MGpEYXVrZGF6SzUxeEh3d2xFUkRCbHRJd0JvamxLMi1vN3ZvZlVQVGRQdlphYUdQNXd3czFQVVJSS1pubjNkUU5Dck5Odmk5LWhkTVpMbGFmUGlMLVNrV3dzRkh4eGxWZWJnMnYxaXp5b0JQV043bC00bHNscmZKUFVsdw?oc=5",
-      "date": "2026-10-18",
-      "tags": [
-       "nigeria-system",
-       "investment"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Nairametrics"
-     },
-     {
-      "id": "a-1c0bacff7a",
-      "kind": "article",
-      "title": "Obi Didn’t Tell Diaspora To Abandon Families In Nigeria – Obi Media Office",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbTZwRDgtMTRoSFh1WTg0UmkzdDJaOXptaFh4VWx3b0gtWnNSaUwxRVlCb2JKbUZwZ3VKdTNFdVA0WXlaMVRkRFNRcnZEMXRYdnA2dlJDcEw1WkFTVWRmLURxeUpRSGwzSFlBd1NwTXpBNXc1d1RXRHlMSmZlSU1ZQlNJbjNsUWM2T09OdjZQSkFKakN1dkFNRDV3?oc=5",
-      "date": "2026-10-20",
-      "tags": [
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Leadership.ng"
-     },
-     {
-      "id": "a-4638a39563",
-      "kind": "article",
-      "title": "Money Matters: GiveWell and the Global Fund — is a malaria mega-fund coming?",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLWR3RUVEei02RmhLQVRpZFJYT1F6N0poTEZyV1hTeHdqWW01VnBqZ2p0b2NYNkVrNXBaS3hOeDJaRGRlTERzVzRlTXdXaEhfMURDNlVqX1NGOWFXbzRYVTdHN2pPSG11Z2N4S0hCTmc2djdMTEZVSkJyUnZwTDlQcXh2Q1RXRVBXQ19tOFdnbkQ3Umk0QlZDN2R0b3Ixc1FGNXVmZ3Nvb2R4UQ?oc=5",
-      "date": "2026-10-19",
-      "tags": [
-       "aid-dependency"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Devex"
-     }
-    ]
-   },
-   "career": {
-    "listenOld": {
-     "id": "e-5a63b60472",
-     "kind": "episode",
-     "title": "Bonus Add-on for EP494: ICER and the Pharma Pricing Arms Race, With Sarah Emond",
-     "url": "https://cc-lnk.com/EP494-BonusClip",
-     "date": "2025-12-04",
-     "summary": "Pharma raises list prices to maximize rebates. Higher list prices blow up patient coinsurance. Pharma responds with copay cards. PBMs fight back with maximizers and accumulators. Prior auths ramp up. Premiums rise. Deductibles climb. And…",
-     "tags": [
-      "us-health-care",
-      "life-sciences"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Relentless Health Value",
-     "minutes": 12
-    },
-    "read": [
-     {
-      "id": "a-bb59209d6f",
-      "kind": "article",
-      "title": "Opinion: Resident physicians may lose some of their most important work hour protections",
-      "url": "https://www.statnews.com/2026/10/20/acgme-resident-physicians-work-hour-rules-time-off-between-shifts/?utm_campaign=rss",
-      "date": "2026-10-20",
-      "summary": "“It is important to create barriers between high intensity shifts with physical, intellectual, and emotional burden to avoid burnout” in residents, writes Arifeen Rahman.",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     },
-     {
-      "id": "a-906d7e0612",
-      "kind": "article",
-      "title": "Digital Musculoskeletal Care Is Scaling Faster Than The Evidence",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGZHajVDaFNkaW0wOENLM1lRbmJvNUloRURQOXhIV0hKYjNvZkZ1UFo5aUlXMmE5bGZET21WRHFOWEM4dGZVVGEtSXVaZGMySDdqaWZ0S3lNOGtrODZNMWZDa2QtS2xfWi02MjBmeXRCYkprd2VIYW5JWFRlQmJnQXVMVDAwQ2tnRDA0bWxGaTBHc1V5dnhJNWsyLU1LYkQ5QUZlQTdkZVk?oc=5",
-      "date": "2026-10-19",
-      "tags": [
-       "us-health-care",
-       "health-systems"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     },
-     {
-      "id": "a-df6a9d9bba",
-      "kind": "article",
-      "title": "Opinion: I was a Theranos whistleblower. In ‘You Can See Everything,’ Elizabeth Holmes is still lying",
-      "url": "https://www.statnews.com/2026/10/19/elizabeth-holmes-theranos-whistleblower-tyler-shultz-insider-review/?utm_campaign=rss",
-      "date": "2026-10-19",
-      "summary": "A more accurate name would be “You Can See Everything That We Chose To Point The Camera At,”Theranos whistleblower Tyler Shultz writes.",
-      "tags": [
-       "life-sciences"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     }
-    ]
-   }
   }
  ],
  "radar": {
@@ -8667,19 +8652,19 @@
    "id": "cgd",
    "name": "CGD",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "devex",
    "name": "Devex",
    "ok": true,
-   "count": 5
+   "count": 8
   },
   {
    "id": "brookings-agi",
    "name": "Brookings",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "hpw",
@@ -8691,7 +8676,7 @@
    "id": "giin",
    "name": "GIIN",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "ifc",
@@ -8708,15 +8693,14 @@
   {
    "id": "nhw",
    "name": "Nigeria Health Watch",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "leadership",
    "name": "Leadership.ng",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "id": "nairametrics",
@@ -8734,7 +8718,7 @@
    "id": "stat",
    "name": "STAT",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "oop",
