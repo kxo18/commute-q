@@ -1,6 +1,154 @@
 {
- "updated": "2026-12-21T19:40:32+00:00",
+ "updated": "2026-12-22T17:24:25+00:00",
  "days": [
+  {
+   "date": "2026-12-22",
+   "capstone": {
+    "listenOld": {
+     "id": "e-53219e798b",
+     "kind": "episode",
+     "title": "Encore - Actions for decolonizing global health",
+     "date": "2025-07-22",
+     "summary": "What are the colonial legacies in global health? And what impact have they had on how some health and health research programmes are run in Africa? In this episode, we speak to two visionary women leaders who tell us what’s wrong in global…",
+     "tags": [
+      "aid-dependency"
+     ],
+     "tracks": [
+      "capstone"
+     ],
+     "show": "Global Health Matters",
+     "minutes": 39
+    },
+    "read": [
+     {
+      "id": "a-2007865584",
+      "kind": "article",
+      "title": "The Return: The Medical Doctors Rebuilding Healthcare in Nigeria",
+      "url": "https://nigeriahealthwatch.com/articles/torchlight/the-return-the-medical-doctors-rebuilding-healthcare-in-nigeria/",
+      "date": "2026-12-20",
+      "summary": "Dr Emeka Momah practised medicine in the United States for about 10 years, running clinics and teaching at universities. One evening, his last patient told him the community loved his work, “but you know they need you more over there.” The…",
+      "tags": [
+       "workforce",
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Nigeria Health Watch"
+     },
+     {
+      "id": "a-7e073b4b87",
+      "kind": "article",
+      "title": "Who foots the bill for localization after USAID’s exit?",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVWl3bkRDMk9xWlpKX0hKQW5FMjlTVW43U0tWNXJ1c1pKU1RjUFpMWjJENjVQQ0FpRFM3anNRaFVJN05pVFlxUFBUM1dRWkpZcFUzVGstM09KRk1nZ0xReko4bjBjYU5DQnlieTFNRmoyb2J5bnZseHdvUFc0eGdhSGl6Z0JGdmI0czc5Vlk2eHJRdw?oc=5",
+      "date": "2026-12-22",
+      "tags": [
+       "aid-dependency"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Devex"
+     },
+     {
+      "id": "a-d8b7630e73",
+      "kind": "article",
+      "title": "Lagos Health Insurance Enforcement May Fail, Expert Warns",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUTMwTFFIR3d6c0NNbnZKQ0R1Q0x4RjlCSEpKaFlFWjNscm5MR2xZcmtZSzJDZlNFX19DZWZOSVQxYlZLOXhhcWtzcXpZTWZfcE9Jbm1rSFRzT0cwRmtBUHlnZHlQR1p6TTBFQ0dnN0JoUHhkTzhRTkgzMUhVX2Y2ZUJCd00xUQ?oc=5",
+      "date": "2026-12-22",
+      "tags": [
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Leadership.ng"
+     }
+    ]
+   },
+   "career": {
+    "listenNew": {
+     "id": "e-4d77eefd1b",
+     "kind": "episode",
+     "title": "How Ted Kennedy and Richard Nixon Tried to Pass Universal Health Coverage",
+     "url": "https://shows.acast.com/tradeoffs/episodes/big-dig-swap",
+     "date": "2026-12-22",
+     "summary": "An episode of the GBH News podcast “The Big Dig” explores an unlikely attempt to expand health insurance in the 1970s. The Big Dig is produced by Isabel Hibbard and Ian Coss, and edited by Lacy Roberts. The editorial supervisor is Azita…",
+     "tags": [
+      "us-health-care",
+      "health-systems"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Tradeoffs",
+     "minutes": 29
+    },
+    "listenOld": {
+     "id": "e-f41f2735cc",
+     "kind": "episode",
+     "title": "Coronavirus Conversations: Bob Wachter, Pt. 3",
+     "url": "https://play.acast.com/s/tradeoffs/coronavirusconversations-bobwachter-pt.3",
+     "date": "2020-04-08",
+     "summary": "Is the coronavirus situation in San Francisco calm enough that one of its top hospitals could start sending doctors to help New York City? Guest: Bob Wachter , Chair of the Department of Medicine at the University of California, San…",
+     "tags": [
+      "us-health-care"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Tradeoffs",
+     "minutes": 7
+    },
+    "read": [
+     {
+      "id": "a-eb3473f2ae",
+      "kind": "article",
+      "title": "The new drug talk parents — and physicians — are having with teens",
+      "url": "https://www.statnews.com/2026/12/22/peptides-now-included-parent-teen-drug-talk/?utm_campaign=rss",
+      "date": "2026-12-22",
+      "summary": "A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers.",
+      "tags": [
+       "us-health-care",
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     },
+     {
+      "id": "a-2f3c809728",
+      "kind": "article",
+      "title": "Decision Time In Georgia: Medicaid Work Requirements And The Economics Of Partial Vs. Full Expansion",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV1pDcGtVT3lPSFBINE1ra0VsalNoYnlUbFk1OWl5ZXNsNUVzdTBlYWk5ODAxeUg3RXF2dDl1VV9hZ0l4RlRRRlBkUWxXREdLci1oMVZkc19Za3I1RFJ3T0wzWmdlNDNzSEJ1U3N6bXFydzNQQ3BFRXcyeDBvTTF0STR6UnlaX2NwZHMweXN0SGZUMzhad2dLY1U4RGwxMVJEM1BEV3MxS3drcS1reE9yeGZJNEpXeGVmUXF2dC1XbVB6dVRK?oc=5",
+      "date": "2026-12-21",
+      "tags": [
+       "us-health-care"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "Health Affairs Forefront"
+     },
+     {
+      "id": "a-031901e3a0",
+      "kind": "article",
+      "title": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
+      "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
+      "date": "2026-12-22",
+      "summary": "The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S.",
+      "tags": [
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-21",
    "capstone": {
@@ -8353,139 +8501,6 @@
      }
     ]
    }
-  },
-  {
-   "date": "2026-10-21",
-   "capstone": {
-    "listenOld": {
-     "id": "e-e65c714bc3",
-     "kind": "episode",
-     "title": "Discoveries from vaccine implementation",
-     "date": "2021-11-09",
-     "summary": "The World Health Organization recently made the historic recommendation to widely use the first ever malaria vaccine, RTS,S. This recommendation was based on evidence generated from a pilot vaccine implementation programme in Ghana, Kenya…",
-     "tags": [
-      "aid-dependency"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "Global Health Matters",
-     "minutes": 39
-    },
-    "read": [
-     {
-      "id": "a-7a54788670",
-      "kind": "article",
-      "title": "FG CONFIRMS EBOLA DISEASE CASE IN FCT, ACTIVATES PUBLIC HEALTH RESPONSE",
-      "url": "https://nigeriahealthwatch.com/articles/press-release/fg-confirms-ebola-disease-case-in-fct-activates-public-health-response/",
-      "date": "2026-10-20",
-      "summary": "The Federal Government of Nigeria confirm one case of Ebola disease in the Federal Capital Territory (FCT), following laboratory confirmation today, 20 October 2026. The patient, a woman who recently arrived in Nigeria on an international…",
-      "tags": [
-       "nigeria-system",
-       "investment"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Nigeria Health Watch"
-     },
-     {
-      "id": "a-c929b1f1f2",
-      "kind": "article",
-      "title": "Western Union, Payment Platform Target Nigeria In Africa Remittance Expansion",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0JfRnEzVUI1ZDhJSWItRm8wdTVTYmZGSGdIQzl5bWhtb1lnaDNMZEN4cW5rank3cE9KTWNMZWV0dlFLZTRwY1h6c2Q4djQtOWRUUC13SHd5MTVBTWhPOXFHcHZsYmc1TEZQMmxGUE1iSnI1cm9SLUNpaUpKRXhiSmcxTUExSGgxZmZFWGNaU2VqeldzdDNRWlF3TE9tTi1Y?oc=5",
-      "date": "2026-10-20",
-      "tags": [
-       "remittances",
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Leadership.ng"
-     },
-     {
-      "id": "a-5554739482",
-      "kind": "article",
-      "title": "What is civil society's role in guiding a shift toward health sovereignty?",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZG1HLWw0aFJNS01KU182NHZhbHRNdXI5a1NqQ2tvOVAzdTlMbEVQci14X1JmclpNMjduWWU1MEtESms0QmVpZ21QLWxKZlNYTm9hQVByVW5KM1EyVVRBQVRVOFlfQW44NXprRGxPQ1V4WTJWWjR6aTNHa3BneDJMZkdIRTdLZEJ6TVQ2eGxyNENpcmtkWDF2Zl9HS3VaQVlIck5GUFdTWk54SnlKS2lyLQ?oc=5",
-      "date": "2026-10-20",
-      "tags": [
-       "aid-dependency"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Devex"
-     }
-    ]
-   },
-   "career": {
-    "listenOld": {
-     "id": "e-cbbd5e309b",
-     "kind": "episode",
-     "title": "Encore! EP216: How Medicare Part D Plans Became Addicted to Drug Rebates, With Chris Sloan From Avalere Health",
-     "url": "https://healthvalue.libsyn.com/nye-encore",
-     "date": "2020-12-31",
-     "summary": "In this Encore episode, Stacey Richter talks with Chris Sloan, associate principal at Avalere Health, about how Medicare Part D plans became addicted to drug rebates — and what happens to premiums, PBMs, and pharma pricing if a proposal to…",
-     "tags": [
-      "us-health-care",
-      "life-sciences"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Relentless Health Value",
-     "minutes": 32
-    },
-    "read": [
-     {
-      "id": "a-b3263b127f",
-      "kind": "article",
-      "title": "The Real Savings From Generic Drugs: What Medicare Part D Data Reveals | Scott Laughery",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FTnlVMEc4Y1NYREx0TXp4THFPdkIzSV9Sc2RWMlZQNDJab0hOLUFpNjhmMkFzbTdzUVpLYWVBZWpMckZNRlJCT0hxZm1iODNpOUduclRTOE1OZGlIMGxvcnpteFBZbzRuNmFCMmxpUVc?oc=5",
-      "date": "2026-10-20",
-      "tags": [
-       "us-health-care",
-       "life-sciences"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     },
-     {
-      "id": "a-abef7f8acb",
-      "kind": "article",
-      "title": "A counterintuitive way to build trust in measles vaccines and public health",
-      "url": "https://www.statnews.com/2026/10/21/measles-vaccination-uptake-experts-suggest-messaging-change/?utm_campaign=rss",
-      "date": "2026-10-21",
-      "summary": "Some experts say public health messaging would be more credible if it focused less on measles deaths and acknowledged that most children survive.",
-      "tags": [
-       "life-sciences"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     },
-     {
-      "id": "a-5e89e14d68",
-      "kind": "article",
-      "title": "Opinion: Replication is necessary even if scientists do everything right",
-      "url": "https://www.statnews.com/2026/10/21/nih-replication-process-type-1-error-bhattacharya/?utm_campaign=rss",
-      "date": "2026-10-21",
-      "summary": "“Committing a Type 1 error does not reflect poorly on the quality of the science done,” writes Mark Louie F. Ramos",
-      "tags": [
-       "life-sciences"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     }
-    ]
-   }
   }
  ],
  "radar": {
@@ -8658,7 +8673,7 @@
    "id": "devex",
    "name": "Devex",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "brookings-agi",
@@ -8682,7 +8697,7 @@
    "id": "ifc",
    "name": "IFC",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "peoplemove",
@@ -8700,13 +8715,13 @@
    "id": "leadership",
    "name": "Leadership.ng",
    "ok": true,
-   "count": 17
+   "count": 20
   },
   {
    "id": "nairametrics",
    "name": "Nairametrics",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "eudif",
@@ -8718,7 +8733,7 @@
    "id": "stat",
    "name": "STAT",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "oop",
@@ -8730,7 +8745,7 @@
    "id": "haf",
    "name": "Health Affairs Forefront",
    "ok": true,
-   "count": 10
+   "count": 17
   },
   {
    "id": "cure",
@@ -8760,7 +8775,7 @@
    "id": "tradeoffs",
    "name": "Tradeoffs",
    "ok": true,
-   "count": 343
+   "count": 344
   },
   {
    "id": "wth",
