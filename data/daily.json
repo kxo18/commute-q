@@ -1,6 +1,155 @@
 {
- "updated": "2026-12-22T17:24:25+00:00",
+ "updated": "2026-12-23T17:02:37+00:00",
  "days": [
+  {
+   "date": "2026-12-23",
+   "capstone": {
+    "listenOld": {
+     "id": "e-44a12e99ea",
+     "kind": "episode",
+     "title": "National Geographic Explorers discuss African filmmakers' role in conservation, economic development, and storytelling for Africa",
+     "url": "https://www.brookings.edu/tags/foresight-africa-podcast/",
+     "date": "2025-02-19",
+     "summary": "Landry Signé speaks with National Geographic Explorers Noel Kok and Pragna Parsotam-Kok about their work to create a network of African conservation filmmakers to highlight African v oices and engage African audiences. Kok and Parsotam-Kok…",
+     "tags": [
+      "investment"
+     ],
+     "tracks": [
+      "capstone"
+     ],
+     "show": "Foresight Africa",
+     "minutes": 46
+    },
+    "read": [
+     {
+      "id": "a-fc21c54714",
+      "kind": "article",
+      "title": "As Nigerians Plan for 2027, Who Is Planning for Their Healthcare?",
+      "url": "https://nigeriahealthwatch.com/articles/thought-leadership/as-nigerians-plan-for-2027-who-is-planning-for-their-healthcare/",
+      "date": "2026-12-23",
+      "summary": "Oladimeji Solomon and Victor Ayoola (Lead writers) As 2026 draws to a close, many Nigerians are planning for the new year. Families are setting aside money for school fees, rent and other household expenses. But how many of these plans…",
+      "tags": [
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Nigeria Health Watch"
+     },
+     {
+      "id": "a-5b968bb45a",
+      "kind": "article",
+      "title": "Coastal Highway: CYMS Urges Tinubu To Compensate Diaspora Investors",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQm9nNlpPVkNrbnB4anB1RzlFZWdMem51VW5abmg5LUQ5bjRGenpMTlhNNmZ1LVpwUVhOdVpabHNTMzA5bEppRGRKbGdicFdjaVBUbkZVdmpWTlRaTWJjaUQ3MmpjTVBxUnBOallNUWZBbU9yVnBuZnNXS3kyWHRMOHVyVi1fS1pfM2FhX203VEhYZkE?oc=5",
+      "date": "2026-12-23",
+      "tags": [
+       "investment"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Leadership.ng"
+     },
+     {
+      "id": "a-7bcb95b9f5",
+      "kind": "article",
+      "title": "Focus, Not Retreat: The Next Era of US Foreign Assistance",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2VWNkRWa3RJWnMxZFRYWEU3Rnh2SVVRQ2YyMXNDbjRGTGxJUXhhSnpIc3ByZ01NSGs1OFNOOWZjenRweEJnVVVmd1d5SFJaWWM1RGU1Q1lDc3p5elRWRjlWbGNKMGphZDAtRlcyNGJQV1RaeEMzVFVMZlFERFZJaA?oc=5",
+      "date": "2026-12-21",
+      "tags": [
+       "aid-dependency"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "CGD"
+     }
+    ]
+   },
+   "career": {
+    "listenNew": {
+     "id": "e-239efd57e2",
+     "kind": "episode",
+     "title": "The Year in Health Policy",
+     "url": "https://play.prx.org/listen?ge=prx_14448_85111662-37f6-49b7-8572-596b694e4252&uf=https%3A%2F%2Fwhatthehealth.feeds.wamu.org",
+     "date": "2026-12-22",
+     "summary": "The 119th Congress called it quits after passing a number of health policy changes and approving some, but not all, of President Donald Trump’s nominees to various health-related positions. Meanwhile, several of the year’s health policy…",
+     "tags": [
+      "us-health-care",
+      "consulting-craft",
+      "life-sciences"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "KFF Health News: What the Health?",
+     "minutes": 40
+    },
+    "listenOld": {
+     "id": "e-f4b5952b88",
+     "kind": "episode",
+     "title": "Why the Commercial Carrier Market Never Changes — Six Reasons There Is No Market. Take 2 of EP398",
+     "url": "https://cc-lnk.com/Take2-EP398",
+     "date": "2026-02-19",
+     "summary": "Six Reasons California's Health Plan Market Share Never Changes, Year After Year. Take Two Episode 398. In this Take Two rebroadcast, Stacey Richter revisits a conversation with Jacob Asher, MD, who spent 14 years as a health plan chief…",
+     "tags": [
+      "us-health-care"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Relentless Health Value",
+     "minutes": 35
+    },
+    "read": [
+     {
+      "id": "a-29c6819e1e",
+      "kind": "article",
+      "title": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
+      "url": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
+      "date": "2026-12-23",
+      "summary": "“Not only is this risky for Japan, but also its system has global reverberations,” writes STAT Lab Dish columnist Paul Knoepfler.",
+      "tags": [
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     },
+     {
+      "id": "a-031ee6bbd3",
+      "kind": "article",
+      "title": "A Scientific Revolution",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tckNINWV3Rll3OUttVlhIVnJPS3Z5cnhRUW5ES3BKMjNVQk9CZ3JjZElESW5zOHh5N1pjMlgzbnpKQmg5cnBNR0FrdE1zU3FjNWlpN1ZTR3QxdVk3YkhHLVl0b0R5czFNSFJPR2I4VGRjRjlZeV9xUw?oc=5",
+      "date": "2026-12-22",
+      "tags": [
+       "us-health-care",
+       "health-systems"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "Health Affairs Forefront"
+     },
+     {
+      "id": "a-acf88ea6db",
+      "kind": "article",
+      "title": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most",
+      "url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/?utm_campaign=rss",
+      "date": "2026-12-23",
+      "summary": "Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt.",
+      "tags": [
+       "us-health-care"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-22",
    "capstone": {
@@ -8354,153 +8503,6 @@
      }
     ]
    }
-  },
-  {
-   "date": "2026-10-22",
-   "capstone": {
-    "listenOld": {
-     "id": "e-da6ab4e8a2",
-     "kind": "episode",
-     "title": "Dialogues: a conversation with Amani Ballour on conflict, courage and accountability",
-     "date": "2026-05-26",
-     "summary": "In this episode of Dialogues, we learn how courage can turn a hospital basement into a symbol of defiance . Host Garry Aslanyan is joined by Dr Amani Ballour, a Syrian paediatrician and the first female doctor of a hospital in a Syrian war…",
-     "tags": [
-      "workforce"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "Global Health Matters",
-     "minutes": 38
-    },
-    "read": [
-     {
-      "id": "a-a7bfb46148",
-      "kind": "article",
-      "title": "Race to Uncover Travel Path of Nigeria’s First Ebola Patient",
-      "url": "https://healthpolicy-watch.news/race-to-uncover-travel-path-of-nigerias-first-ebola-patient/",
-      "date": "2026-10-21",
-      "summary": "Nigeria’s lone Ebola patient was only diagnosed almost two weeks after showing symptoms – and is reported to have travelled to the capital, Abuja, from Uganda via Addis Ababa in Ethiopia. She entered Nigeria on 3 October, started showing…",
-      "tags": [
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Health Policy Watch"
-     },
-     {
-      "id": "a-a0b368dabe",
-      "kind": "article",
-      "title": "Nigeria to Launch 2026–2030 Malaria Strategic Plan and 2025 Malaria Indicator Survey Report",
-      "url": "https://nigeriahealthwatch.com/articles/press-release/nigeria-to-launch-2026-2030-malaria-strategic-plan-and-2025-malaria-indicator-survey-report/",
-      "date": "2026-10-21",
-      "summary": "New strategic framework and survey findings to guide evidence-based interventions and accelerate progress towards malaria elimination in Nigeria. The National Malaria Elimination Programme (NMEP) of the Federal Ministry of Health and…",
-      "tags": [
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Nigeria Health Watch"
-     },
-     {
-      "id": "a-34bca4d93a",
-      "kind": "article",
-      "title": "Meet 7 diaspora Nigerians appointed to top global roles in 2026",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMzl1Ym9GYzZLRmN3YmlaN0VDdnZ2Y0JRdG51QnlJbjFrc2JjSVlzdF9Vc2lDRDB2SkhwVDk2VVd0NTJpNzJuOG9KWEw2QWlkdW14b2JmcVROcjF0U1prTzUtR2syVGxkUXBjZ19OeDBiLW1Qb2YtZGtzcGdMQTZJYnBZSkEyaUc1Y0RkQUsxODNyWmFiNWFfZ09qSlo0WnM0RlE?oc=5",
-      "date": "2026-10-21",
-      "tags": [
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Nairametrics"
-     }
-    ]
-   },
-   "career": {
-    "listenNew": {
-     "id": "e-abef3e8440",
-     "kind": "episode",
-     "title": "Medicare Plans Keep Disappearing",
-     "url": "https://tradeoffs.org/2026/10/22/medicare-plans-keep-disappearing",
-     "date": "2026-10-22",
-     "summary": "Our friends at An Arm and a Leg dig into why Medicare Advantage plans that cover millions of seniors are disappearing from the market. This story was produced for An Arm and a Leg by Emily Pisacreta, with help from Lynn Barbera and Dan…",
-     "tags": [
-      "us-health-care"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Tradeoffs",
-     "minutes": 39
-    },
-    "listenOld": {
-     "id": "e-aa025e41b4",
-     "kind": "episode",
-     "title": "The Personal and Political Fight to Keep Abortion Legal in Michigan",
-     "url": "https://tradeoffs.org/2022/06/23/abortion-michigan-roe-dobbs/",
-     "date": "2022-06-23",
-     "summary": "A personal and political fight to keep abortion legal in Michigan is in full swing. Michigan is one of more than 20 states poised to ban abortion if Roe v. Wade falls. Politico’s Alice Miranda Ollstein speaks with one woman who got an…",
-     "tags": [
-      "us-health-care",
-      "health-systems"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Tradeoffs",
-     "minutes": 20
-    },
-    "read": [
-     {
-      "id": "a-85c888f7f5",
-      "kind": "article",
-      "title": "Opinion: What I got wrong about the Affordable Care Act — and how to fix it",
-      "url": "https://www.statnews.com/2026/10/22/aca-failure-contain-healthcare-costs-economist-regret/?utm_campaign=rss",
-      "date": "2026-10-22",
-      "summary": "“The big mistake, ironically, was the ACA’s lack of focus on affordability,” writes Dana Goldman.",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     },
-     {
-      "id": "a-4d1630a470",
-      "kind": "article",
-      "title": "Opening The Black Box Of Medicaid Physician Payment: Medicaid Managed Care And State-Directed Payments",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwWEZ2Vnd4OGFPRThUemkwbnExMmhlZ241M3hkTFg4Q2RYQzNRVTgzZWFkZnp4bFFBUzNsLXBFMTFaQlBIM2o3NFlLRnRaZXRuN29MUkt2ajNJX1JtLXhweWhNNlc3S1F6ZWI3Zw?oc=5",
-      "date": "2026-10-21",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     },
-     {
-      "id": "a-a76a9e1b7b",
-      "kind": "article",
-      "title": "Healthcare business ideas someone should build",
-      "url": "https://www.outofpocket.health/p/healthcare-ideas-someone-should-build",
-      "date": "2026-10-21",
-      "summary": "If you build any of these...I want credit and a smidge of equity",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Out-Of-Pocket"
-     }
-    ]
-   }
   }
  ],
  "radar": {
@@ -8679,7 +8681,7 @@
    "id": "brookings-agi",
    "name": "Brookings",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "hpw",
@@ -8697,7 +8699,7 @@
    "id": "ifc",
    "name": "IFC",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "peoplemove",
@@ -8715,7 +8717,7 @@
    "id": "leadership",
    "name": "Leadership.ng",
    "ok": true,
-   "count": 20
+   "count": 15
   },
   {
    "id": "nairametrics",
@@ -8745,7 +8747,7 @@
    "id": "haf",
    "name": "Health Affairs Forefront",
    "ok": true,
-   "count": 17
+   "count": 15
   },
   {
    "id": "cure",
@@ -8781,7 +8783,7 @@
    "id": "wth",
    "name": "KFF Health News: What the Health?",
    "ok": true,
-   "count": 480
+   "count": 481
   },
   {
    "id": "readout",
