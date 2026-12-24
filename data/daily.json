@@ -1,6 +1,155 @@
 {
- "updated": "2026-12-23T17:02:37+00:00",
+ "updated": "2026-12-24T17:03:02+00:00",
  "days": [
+  {
+   "date": "2026-12-24",
+   "capstone": {
+    "listenOld": {
+     "id": "e-618d1a41a1",
+     "kind": "episode",
+     "title": "Africa's global opportunity in rare earth elements",
+     "url": "https://www.brookings.edu/series/foresight-africa-podcast/",
+     "date": "2023-03-01",
+     "summary": "Gracelin Baskaran, a World Bank consultant and Bye-Fellow at Cambridge, discusses Africa's rich natural resources, especially rare earth elements, and offers recommendations for how Africa's nations can leverage these assets for the…",
+     "tags": [
+      "investment"
+     ],
+     "tracks": [
+      "capstone"
+     ],
+     "show": "Foresight Africa",
+     "minutes": 35
+    },
+    "read": [
+     {
+      "id": "a-fc6e3c518f",
+      "kind": "article",
+      "title": "NYSC To Introduce Online Registration For DIASPORA Nigerians In 2027",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONjkzREZNSUdXektHTGZVYmlFRjltNElpSnBQU3BQY0tHR3h6OENOSzNtMlo1d1JoTEREbG5od29PckpTTFI0Q1JJRExVbHh6cERHTHVhYXRYYXQyLWZHc0V2VEdDa3pudGEzeHFvOFdxdU1tT2JtbnBwODA2VWlZVWZRelp5dDg0dXIzZmlpcmxzMU1xUEE?oc=5",
+      "date": "2026-12-24",
+      "tags": [
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Leadership.ng"
+     },
+     {
+      "id": "a-e3a256b772",
+      "kind": "article",
+      "title": "SCIDAR Partners with Three State Governments to Revitalise Six Primary Healthcare Centres, Commissions First Two Facilities",
+      "url": "https://nigeriahealthwatch.com/articles/press-release/scidar-partners-with-three-state-governments-to-revitalise-six-primary-healthcare-centres-commissions-first-two-facilities/",
+      "date": "2026-12-22",
+      "summary": "The commissioning milestones advance a five-year commitment to transforming six primary healthcare facilities across Kano, Nasarawa and Niger States through SCIDaR’s Adopt-a-PHC initiative. The Solina Centre for International Development…",
+      "tags": [
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Nigeria Health Watch"
+     },
+     {
+      "id": "a-9d1a39ea6c",
+      "kind": "article",
+      "title": "A new beginning for inter-council cooperation – Highlights from peer exchange in Morocco",
+      "url": "https://diasporafordevelopment.eu/a-new-beginning-for-inter-council-cooperation-highlights-from-peer-exchange-in-morocco/",
+      "date": "2026-12-23",
+      "summary": "On Friday 11 December, EUDiF and partner institution the Council of the Moroccan Community Abroad (CCME), welcomed representatives of existing...",
+      "tags": [
+       "comparators"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "EU Global Diaspora Facility"
+     }
+    ]
+   },
+   "career": {
+    "listenNew": {
+     "id": "e-ab2ed164f0",
+     "kind": "episode",
+     "title": "EP543: Will Employees Revolt Over a Narrow Network? Survey Data for Employers and Benefits Teams, With Wayne Jenkins, MD",
+     "url": "https://relentlesshealthvalue.com/ep543",
+     "date": "2026-12-23",
+     "summary": "Functionally Uninsured: What High Deductibles Do to Patients and Why Members Accept Narrow Networks. Episode 543. \"We can't change anything because our employees will riot if we touch their broad PPO network.\" Stacey Richter calls that the…",
+     "tags": [
+      "us-health-care",
+      "life-sciences",
+      "health-systems"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Relentless Health Value",
+     "minutes": 36
+    },
+    "listenOld": {
+     "id": "e-ee8d436ff6",
+     "kind": "episode",
+     "title": "EP281: Badly Managed Health System Supply Chains Steal From Patients and the Providers Who Let This Happen, With Rob Austin From Guidehouse",
+     "url": "https://healthvalue.libsyn.com/ep281",
+     "date": "2020-06-18",
+     "summary": "In this Episode 281, Stacey Richter talks with Rob Austin, director of health systems at Guidehouse, about how badly managed health system supply chains steal from patients and the providers who let this happen. WHAT YOU'LL LEARN ✅ Why…",
+     "tags": [
+      "us-health-care"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Relentless Health Value",
+     "minutes": 35
+    },
+    "read": [
+     {
+      "id": "a-e9875d5bb1",
+      "kind": "article",
+      "title": "New vaccine tested in mice may prevent stomach cancer",
+      "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss",
+      "date": "2026-12-23",
+      "summary": "H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer.",
+      "tags": [
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     },
+     {
+      "id": "a-8c93732f8c",
+      "kind": "article",
+      "title": "The Prompt Is The Record: What Every Health System Needs To Know About Clinical AI And Legal Liability",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdkkxZTNBeTljYk9VWEdmSUFqR2tkZ3p0WDFQRUhEMTNjVlpnNExVYXI5UmhJUmV4YkJOdW94VkRBQ0I1S0tnRm9pZnNWbHdNbmdUWndmTU1KbHFYR3BxenhtbkE5SUd4TnpxMHJGOUEyTVM1RzRzNlRtRUFCODVpWDIwTzFwY2tlYVFIeVQtTnlkUFdWVmhtWDhZU3lac0w0MVBSUnA5T01MVkh6R1l1MlFjbWZaSHFxbXhYTVBKUVNMZw?oc=5",
+      "date": "2026-12-23",
+      "tags": [
+       "us-health-care"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "Health Affairs Forefront"
+     },
+     {
+      "id": "a-27ac887e93",
+      "kind": "article",
+      "title": "3 numbers to watch in the struggle against chronic disease",
+      "url": "https://www.statnews.com/2026/12/23/chronic-disease-trends-2027-key-metrics-3-to-watch/?utm_campaign=rss",
+      "date": "2026-12-23",
+      "summary": "Robert F. Kennedy Jr. has two more years to press his promise to end the chronic disease epidemic.",
+      "tags": [
+       "us-health-care"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-23",
    "capstone": {
@@ -8353,156 +8502,6 @@
      }
     ]
    }
-  },
-  {
-   "date": "2026-10-23",
-   "capstone": {
-    "listenOld": {
-     "id": "e-148cf23423",
-     "kind": "episode",
-     "title": "Dialogues: a conversation with Alex Brewis on stigma, empathy and equity",
-     "date": "2025-12-09",
-     "summary": "Dialogues is a series from the Global Health Matters podcast where we bring you interviews featuring fresh perspectives on global health issues. The goal of each Dialogues episode is to break through the echo chambers that exist in global…",
-     "tags": [
-      "aid-dependency"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "Global Health Matters",
-     "minutes": 43
-    },
-    "read": [
-     {
-      "id": "a-4c070db23c",
-      "kind": "article",
-      "title": "Strengthening Nigeria’s Health Workforce to Prevent Maternal and Child Deaths",
-      "url": "https://nigeriahealthwatch.com/articles/thought-leadership/strengthening-nigerias-health-workforce-to-prevent-maternal-and-child-deaths/",
-      "date": "2026-10-23",
-      "summary": "Nigeria does not lack maternal and child health policies, programmes or commitments. What it lacks is enough skilled, supported and fairly deployed health workers to turn those commitments into care. The country still contends with…",
-      "tags": [
-       "workforce",
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Nigeria Health Watch"
-     },
-     {
-      "id": "a-9365416740",
-      "kind": "article",
-      "title": "Did Nigeria and Kenya’s Ebola Patients Cross Paths in Uganda Airport?",
-      "url": "https://healthpolicy-watch.news/did-nigeria-and-kenya-ebola-patients-cross-paths-in-uganda-airport/",
-      "date": "2026-10-22",
-      "summary": "Nigeria’s first Ebola Bundibugyo patient may have crossed paths with Kenya’s recently deceased index patient at Uganda’s Entebbe Airport on 3 October, according to Dr Wessam Mankoula, head of health emergencies at Africa Centre for Disease…",
-      "tags": [
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Health Policy Watch"
-     },
-     {
-      "id": "a-92569977cf",
-      "kind": "article",
-      "title": "Devex Newswire: Was USAID’s demise as bad as it seemed?",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOEc1ZmdkNzRiSGttZ29ubzR0UjgtVEpQYXVGT08yZ3BsaGZsSGJPZlNlZEVRUU9wWnYzNTdZTlhBbEt3alZDWXNxa0o0ako1ZllEYVh2SnhrclJmTWxOOTRrbHJKVG9WWk9tdDNrUndBOXhMTERHbkNITWZvTXVCMXh2eUdkNGktVTlLaTE5RGVEY3Bnd1E?oc=5",
-      "date": "2026-10-22",
-      "tags": [
-       "aid-dependency"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Devex"
-     }
-    ]
-   },
-   "career": {
-    "listenNew": {
-     "id": "e-c84119b261",
-     "kind": "episode",
-     "title": "Medicaid Is Now a Campaign Issue",
-     "url": "https://play.prx.org/listen?ge=prx_14448_a277b6b2-04a6-4a9c-869e-98e708954ccd&uf=https%3A%2F%2Fwhatthehealth.feeds.wamu.org",
-     "date": "2026-10-22",
-     "summary": "Republicans tried to backload federal cuts to Medicaid in their 2025 budget bill so they would take effect after the 2026 elections, but that’s not stopping Democrats from using them to hammer their opponents. Meanwhile, the Trump…",
-     "tags": [
-      "us-health-care",
-      "life-sciences"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "KFF Health News: What the Health?",
-     "minutes": 40
-    },
-    "listenOld": {
-     "id": "e-a922d11673",
-     "kind": "episode",
-     "title": "EP299: FFS (Fee for Service) Is a Whole Business Model—It's Not Just a Way to Get Paid, With Alan Kaplan, MD, MBA, Assistant Professor of Urology at Georgetown University and a Practicing Urologist",
-     "url": "https://healthvalue.libsyn.com/ep299-dr-alan-kaplan",
-     "date": "2020-11-05",
-     "summary": "In Episode 299, Stacey Richter talks with Alan Kaplan, MD, MBA, assistant professor of urology at Georgetown University and a practicing urologist, about why fee-for-service is a whole business model — not just a way to get paid — and what…",
-     "tags": [
-      "us-health-care",
-      "health-systems"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Relentless Health Value",
-     "minutes": 32
-    },
-    "read": [
-     {
-      "id": "a-a1578607f3",
-      "kind": "article",
-      "title": "Health insurance premiums jump 9%, and more Americans don’t have access to coverage",
-      "url": "https://www.statnews.com/2026/10/22/health-news-insurance-premiums-jump-more-americans-lose-coverage/?utm_campaign=rss",
-      "date": "2026-10-22",
-      "summary": "Working-age U.S. adults without health insurance rose in 2026. Half of all uninsured people did not seek needed care because of cost concerns, according to a new survey.",
-      "tags": [
-       "us-health-care",
-       "life-sciences"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     },
-     {
-      "id": "a-2b8e38812d",
-      "kind": "article",
-      "title": "Administration Finalizes Medicare Part B International Reference Pricing Model",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMWRpLUNtTThtc0h4SVFqdTY4TnVDZUxMblU5SGtIUzJNck82QUtTRzRrcFNnR3RTOElZQWZBT1I2b3FhcFZ0N1RQOW1LMHVfaUtmY0Z5ZkVhT0VpaEE5d2lGQzhEbW96cUJ3MFd3S1A5eWtMUkRXenAyWm1RUXF4Y0Q0bUlJYXp4c2JiZExTbzN6bXNmZFBZbUlHXzBrVUxKdGJxQ2RiTlJnYzhqa3ZWUTBlT19GY2NoUjhHYkdTTXhLUlhK?oc=5",
-      "date": "2026-10-22",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     },
-     {
-      "id": "a-afa42ff21b",
-      "kind": "article",
-      "title": "Opinion: New Medicare policies will keep important pain relief from some patients",
-      "url": "https://www.statnews.com/2026/10/23/severe-pain-policy-medicare-coverage-macs-nerve-block/?utm_campaign=rss",
-      "date": "2026-10-23",
-      "summary": "For some people, simply putting on pants can be excruciatingly painful. New policy will put pain relief out of reach for many, doctor writes.",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     }
-    ]
-   }
   }
  ],
  "radar": {
@@ -8669,13 +8668,13 @@
    "id": "cgd",
    "name": "CGD",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "devex",
    "name": "Devex",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "brookings-agi",
@@ -8687,13 +8686,13 @@
    "id": "hpw",
    "name": "Health Policy Watch",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "id": "giin",
    "name": "GIIN",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "ifc",
@@ -8717,7 +8716,7 @@
    "id": "leadership",
    "name": "Leadership.ng",
    "ok": true,
-   "count": 15
+   "count": 17
   },
   {
    "id": "nairametrics",
@@ -8747,7 +8746,7 @@
    "id": "haf",
    "name": "Health Affairs Forefront",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "cure",
