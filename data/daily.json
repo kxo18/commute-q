@@ -1,6 +1,155 @@
 {
- "updated": "2026-12-24T17:03:02+00:00",
+ "updated": "2026-12-25T17:05:21+00:00",
  "days": [
+  {
+   "date": "2026-12-25",
+   "capstone": {
+    "listenOld": {
+     "id": "e-419aafd5d7",
+     "kind": "episode",
+     "title": "The promise of free trade and integration across Africa's nations",
+     "url": "https://www.brookings.edu/tags/foresight-africa-podcast/",
+     "date": "2024-10-02",
+     "summary": "The African Continental Free Trade Area (AfCFTA) aims to create one market across the 55 countries of the African Union, promising free movement of goods, services, investment, people, and cooperation. In this episode, host Landry Signé…",
+     "tags": [
+      "investment"
+     ],
+     "tracks": [
+      "capstone"
+     ],
+     "show": "Foresight Africa",
+     "minutes": 41
+    },
+    "read": [
+     {
+      "id": "a-5928a7fe0f",
+      "kind": "article",
+      "title": "Kaduna To Upgrade 255 PHCs, 19 General Hospitals In 2027",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTC1JRWp6VE9nMVgwb0Fod2Q0Zmh3RXdnbDNPNnBiOUExaUdhbkNUSlhHbTZiOHh0NlRYWGJxQ2duUFBfcWFNTTF5Z3ZWSWZoTTZ2cWJVMkozRWhjb1Jfd1dYc0lqRmx0cDJXcWJQM3h0WFhqSnpCcHYyZ0xqeW5QZjdMbVQ?oc=5",
+      "date": "2026-12-24",
+      "tags": [
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Leadership.ng"
+     },
+     {
+      "id": "a-1bb37a3058",
+      "kind": "article",
+      "title": "Devex Newswire: Some movement in the legal case against the USAID files",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeWM0NHo4V2hCNXV4QVZnS3BpRzZNMDNYUTNUeF85V3FXbDRTYkF1SmVjLVo3SEZEQV9PbkdUY0Rfa2JEOUdwNWFFWGsybExxR1ZvWExOU3dNZk0xOVA3bk9jUzJyeFJiM2RQZjFuamJpYzBQd0JqMHExQ3NPa01mS0ZUb0oyR0EzX2ZOaF9Uc25aQTNkejVoMkN0ejdsSHFYUlJhcFR6QQ?oc=5",
+      "date": "2026-12-21",
+      "tags": [
+       "aid-dependency"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Devex"
+     },
+     {
+      "id": "a-19f632840e",
+      "kind": "article",
+      "title": "Nigeria US Health Cooperation Memorandum of Understanding.",
+      "url": "https://nigeriahealthwatch.com/article/resources/nigeria-us-health-cooperation-memorandum-of-understanding/",
+      "date": "2026-12-20",
+      "tags": [
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Nigeria Health Watch"
+     }
+    ]
+   },
+   "career": {
+    "listenNew": {
+     "id": "e-fce9cd1ae6",
+     "kind": "episode",
+     "title": "‘The Ten Year War’ Over Obamacare (and the Battles Ahead)",
+     "url": "https://tradeoffs.org/2021/01/21/the-ten-year-war-over-obamacare",
+     "date": "2026-12-24",
+     "summary": "Democrats are returning to the White House and the Senate majority with a long health policy to-do list. Reporter Jonathan Cohn says the battle over Obamacare offers lessons and clues as to where the party’s “unfinished crusade for…",
+     "tags": [
+      "us-health-care",
+      "health-systems"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Tradeoffs",
+     "minutes": 20
+    },
+    "listenOld": {
+     "id": "e-f6c8638865",
+     "kind": "episode",
+     "title": "Presenting The Nocturnists: Hello Shame",
+     "url": "https://tradeoffs.org/2022/09/15/nocturnists-shame-in-medicine/",
+     "date": "2022-09-15",
+     "summary": "This week, we’re sharing the first episode of a new 10-part series from The Nocturnists podcast, called “Shame in Medicine: The Lost Forest.” What is shame? And how does it manifest in medical culture? The Nocturnists teams up with two…",
+     "tags": [
+      "us-health-care",
+      "health-systems"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Tradeoffs",
+     "minutes": 25
+    },
+    "read": [
+     {
+      "id": "a-c5470adae3",
+      "kind": "article",
+      "title": "Provider Data Management - A Niche but Important Problem",
+      "url": "https://www.outofpocket.health/p/provider-data-management---a-niche-but-important-problem",
+      "date": "2026-12-11",
+      "summary": "Why is it so hard for your payer to know if your doctor is in-network? What CertifyOS does to try and fix it.",
+      "tags": [
+       "us-health-care"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "Out-Of-Pocket"
+     },
+     {
+      "id": "a-e1cf88ee8d",
+      "kind": "article",
+      "title": "The Cross-Subsidies Holding Health Care Together",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVlJZX2YwRnlpbkFPTWtUWTFzOU9saGF6dHoxSWxsUkFfTXJBNXJoMjFOMUpXNV85Y09wamdGU3NiWGFnNFctRGdrVDVmNk1qRWk2RGZyZ1NzRGxvSDY4UXNkTWNJTlJubzBFZWs5c0tyUFdpRkpWdVlSM1ZZRllVZXlockI5V3paVkFaVkRiUmM5LXpSaV9V?oc=5",
+      "date": "2026-12-23",
+      "tags": [
+       "us-health-care",
+       "health-systems"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "Health Affairs Forefront"
+     },
+     {
+      "id": "a-e81c2c6679",
+      "kind": "article",
+      "title": "Parcom Capital Management BV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HenZzcEZPaVZiT2xXcFBjbTV5c1I1SVl3Y3BIb3JFOXpEUURyTXN5ZXlvRzNfaEFpVDFGNkJWMmZsZ0NhYzNTMEFGZi10OFd0amVoVDFtWHhCTEh6RWkwMmVEY0pvakE?oc=5",
+      "date": "2026-12-12",
+      "tags": [
+       "investment",
+       "development-finance"
+      ],
+      "tracks": [
+       "capstone",
+       "career"
+      ],
+      "source": "GIIN"
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-24",
    "capstone": {
@@ -8354,154 +8503,6 @@
      }
     ]
    }
-  },
-  {
-   "date": "2026-10-24",
-   "capstone": {
-    "listenOld": {
-     "id": "e-977d2c5698",
-     "kind": "episode",
-     "title": "Trailblazers with Garry: a conversation with Adalsteinn (Steini) Brown",
-     "date": "2025-08-28",
-     "summary": "\" Trailblazers with Garry\" is a new series from Global Health Matters, where host Dr Garry Aslanyan sits down with trailblazers — thinkers, leaders, and influencers shaping the future of global health — for short face-to-face…",
-     "tags": [
-      "aid-dependency"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "Global Health Matters",
-     "minutes": 21
-    },
-    "read": [
-     {
-      "id": "a-1059789f00",
-      "kind": "article",
-      "title": "Nigeria’s Health Sovereignty Begins with Funding and Accountability in the Global Health Reset",
-      "url": "https://nigeriahealthwatch.com/articles/thought-leadership/nigerias-health-sovereignty-begins-with-funding-and-accountability-in-the-global-health-reset/",
-      "date": "2026-10-23",
-      "summary": "In early 2025, the United States’ pause on foreign assistance raised concerns about funding gaps in health programmes. During the 2025 budget process, Nigeria included a provision of about US$200 million, approximately ₦300 billion at the…",
-      "tags": [
-       "nigeria-system",
-       "aid-dependency"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Nigeria Health Watch"
-     },
-     {
-      "id": "a-cf0afdda87",
-      "kind": "article",
-      "title": "Donors Weren’t Spending a Lot on Evidence. It’s Now Going Off a Cliff.",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZHY5bkl2em5mdng3WU14TkNUTUlncjNSaXJyTGl1c3BHZVJmYTJ6UkFLZnpyTlpBeFhoOXZQNHlMQTVMdVVjQXJnRGwtZUpRUVc4TFhzMVptd0ZxU2Z1ZkxxUzRpNnVjSnk5bzlwSTNvUVdtR1ZXSkpZaFR6Y09tYXlMaGcxZFlkd0E?oc=5",
-      "date": "2026-10-23",
-      "tags": [
-       "aid-dependency"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "CGD"
-     },
-     {
-      "id": "a-83406988b3",
-      "kind": "article",
-      "title": "Hans Kluge: ‘WHO’s Biggest Advocate, Most Candid Critic’ – And an Inside Reformer?",
-      "url": "https://healthpolicy-watch.news/hans-kluge-inside-reformer/",
-      "date": "2026-10-22",
-      "summary": "Who will steer the World Health Organization through its next chapter? Explore Health Policy Watch’s daily series examining the platforms, records, and institutional hurdles facing each contender for WHO Director-General, continuing today…",
-      "tags": [
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Health Policy Watch"
-     }
-    ]
-   },
-   "career": {
-    "listenNew": {
-     "id": "e-852cdcac88",
-     "kind": "episode",
-     "title": "The One Question to Test if a TPA Is Actually Independent, With Kimberly Carleson",
-     "url": "https://cc-lnk.com/EP534",
-     "date": "2026-10-21",
-     "summary": "Is Your TPA Truly Independent? The One Claims Audit Question to Ask, With Kimberly Carleson (EP534) The Red Flag Question That Reveals Whether a TPA Works for Your Plan or for the Network. Episode 534. What's a practical, speedy way to…",
-     "tags": [
-      "life-sciences"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Relentless Health Value",
-     "minutes": 9
-    },
-    "listenOld": {
-     "id": "e-893ce1e078",
-     "kind": "episode",
-     "title": "The Train Has Left the Station",
-     "url": "https://play.acast.com/s/tradeoffs/thetrainhasleftthestation",
-     "date": "2019-10-30",
-     "summary": "Many hospitals have spent the last 30 years buying up their competitors big and small. What have these mergers and acquisitions done to the cost and quality of care, and where do we go from here? Guests: Jaime King, Associate Dean and…",
-     "tags": [
-      "us-health-care"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Tradeoffs",
-     "minutes": 20
-    },
-    "read": [
-     {
-      "id": "a-732fd87939",
-      "kind": "article",
-      "title": "Anxiety builds over Medicaid work requirements",
-      "url": "https://www.statnews.com/2026/10/23/medicaid-work-requirements-anxiety-morning-rounds-health-news/?utm_campaign=rss",
-      "date": "2026-10-23",
-      "summary": "As a Boston judge heard a challenge to Medicaid work requirements, state Medicaid directors gathered in Maryland to figure out how to implement those sweeping changes.",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     },
-     {
-      "id": "a-71589a7c2e",
-      "kind": "article",
-      "title": "Advancing Social Risk Adjustment In Value-Based Payment",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2dOcFNfOTRFZEtBRVdxZTRPMXNZVEg2NjYzVzNKeFhKcjAxd2gtbW1LVEU2dW5ZaTd5RlA5SnRQdmtkTndDdzRIQThUTlZ3dWZzbmVfd0oxTDRJc2FwNDBZUWxZVG0yR1Y1TzdNbjM2QjZpb2wtUXR3MElSVktuLVlFamhCcS1uWDNZQ2xMWi05cGJ2dzlfNi04eDdrbm5wQ3c?oc=5",
-      "date": "2026-10-23",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     },
-     {
-      "id": "a-9afef97e0d",
-      "kind": "article",
-      "title": "Center for Early Learning Excellence",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkUHc5dmRVTWo0SWFQdmN1VFMxemNIRV9lZmU1eU9rQi0wcEhrVUJfbW1oc21WSUtLcHM1VGN2NWplMlVlTFdiZmJIa0tPQkFDdFZxMHJvQkszRDJLZ0lxMmpzc05HWTBFNEE?oc=5",
-      "date": "2026-10-23",
-      "tags": [
-       "investment",
-       "development-finance"
-      ],
-      "tracks": [
-       "capstone",
-       "career"
-      ],
-      "source": "GIIN"
-     }
-    ]
-   }
   }
  ],
  "radar": {
@@ -8674,13 +8675,13 @@
    "id": "devex",
    "name": "Devex",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "brookings-agi",
    "name": "Brookings",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "id": "hpw",
@@ -8692,7 +8693,7 @@
    "id": "giin",
    "name": "GIIN",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "ifc",
@@ -8716,7 +8717,7 @@
    "id": "leadership",
    "name": "Leadership.ng",
    "ok": true,
-   "count": 17
+   "count": 20
   },
   {
    "id": "nairametrics",
@@ -8734,7 +8735,7 @@
    "id": "stat",
    "name": "STAT",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "oop",
@@ -8746,7 +8747,7 @@
    "id": "haf",
    "name": "Health Affairs Forefront",
    "ok": true,
-   "count": 14
+   "count": 5
   },
   {
    "id": "cure",
