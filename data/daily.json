@@ -1,6 +1,140 @@
 {
- "updated": "2026-12-27T16:48:37+00:00",
+ "updated": "2026-12-28T20:37:59+00:00",
  "days": [
+  {
+   "date": "2026-12-28",
+   "capstone": {
+    "listenOld": {
+     "id": "e-618a28894e",
+     "kind": "episode",
+     "title": "Africa's food security challenge",
+     "url": "https://www.brookings.edu/tags/foresight-africa-podcast/",
+     "date": "2023-08-02",
+     "summary": "Danielle Resnick, a David M. Rubenstein Fellow at Brookings, discusses her research on food security challenges in Africa. She notes the compounding global and regional crises that have worsened the food security situation, but also…",
+     "tags": [
+      "investment"
+     ],
+     "tracks": [
+      "capstone"
+     ],
+     "show": "Foresight Africa",
+     "minutes": 39
+    },
+    "read": [
+     {
+      "id": "a-2c63f9893a",
+      "kind": "article",
+      "title": "Traditional Birth Attendants Have Become Unlikely Frontliners Boosting Immunisation in Kenya and Nigeria",
+      "url": "https://nigeriahealthwatch.com/articles/torchlight-africa/traditional-birth-attendants-have-become-unlikely-frontliners-boosting-immunisation-in-kenya-and-nigeria/",
+      "date": "2026-12-28",
+      "summary": "Jackson Okata and Abdullahi Muritala (Guest writers) When Aisha Kipkemei became pregnant with her third child in 2022, she was determined that the baby would have a different start to life from her two older children. A traditional birth…",
+      "tags": [
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Nigeria Health Watch"
+     },
+     {
+      "id": "a-4eab52466a",
+      "kind": "article",
+      "title": "Diaspora can contribute more than remittances: diaspora capital in action in agrofood systems",
+      "url": "https://diasporafordevelopment.eu/diaspora-can-contribute-more-than-remittances-diaspora-capital-in-action-in-agrofood-systems/",
+      "date": "2026-12-03",
+      "summary": "The 10th African Diaspora Agrofood Forum (ADAF26), organised by The Food Bridge, brought together diaspora entrepreneurs, investors and institutional representatives...",
+      "tags": [
+       "remittances"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "EU Global Diaspora Facility"
+     },
+     {
+      "id": "a-e3e5c28c41",
+      "kind": "article",
+      "title": "Climate Breakthrough",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb0cwTWpiOVFEZXJJNERtSGRoVmYtSGRXVEJwUnQxMWt6MDhqZmY0VWYtUUF1SHpEWmpVUTdlSUN3QU1xT3RVX0JBeDR0SEFwUW9jLXFra2I5NWRqeW5CejFNMHNHTnU1ZE0xRzhCOUt2N2x3d1dGOG93MENORzJJbWNYanZTS2tnZHB0MjZHemhIWGQxWE44a0JybWRlaEVvc3c?oc=5",
+      "date": "2026-12-09",
+      "tags": [
+       "investment",
+       "development-finance"
+      ],
+      "tracks": [
+       "capstone",
+       "career"
+      ],
+      "source": "GIIN"
+     }
+    ]
+   },
+   "career": {
+    "listenOld": {
+     "id": "e-87c2dcf8e9",
+     "kind": "episode",
+     "title": "Health Care’s Climate Change Contradiction",
+     "url": "https://tradeoffs.org/2022/03/24/health-care-climate-change",
+     "date": "2022-08-11",
+     "summary": "The U.S. health care system is responsible for 8.5% of the country’s greenhouse gas emissions. We discuss how health care contributes to climate change, how some hospitals are trying to reduce their carbon footprint and what more needs to…",
+     "tags": [
+      "us-health-care"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Tradeoffs",
+     "minutes": 19
+    },
+    "read": [
+     {
+      "id": "a-2cda574730",
+      "kind": "article",
+      "title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
+      "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss",
+      "date": "2026-12-28",
+      "summary": "“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.”",
+      "tags": [
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     },
+     {
+      "id": "a-126e434c7c",
+      "kind": "article",
+      "title": "How OOP is fighting AI + we launched a print magazine!!!",
+      "url": "https://www.outofpocket.health/p/how-oop-is-fighting-ai",
+      "date": "2026-12-28",
+      "summary": "AI is amazing and corrosive, here’s our bet on the future",
+      "tags": [
+       "us-health-care"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "Out-Of-Pocket"
+     },
+     {
+      "id": "a-22a2f39c30",
+      "kind": "article",
+      "title": "Opinion: HIV prevention is being held back by American health policy",
+      "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
+      "date": "2026-12-28",
+      "summary": "“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.”",
+      "tags": [
+       "us-health-care"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-27",
    "capstone": {
@@ -8340,135 +8474,6 @@
      }
     ]
    }
-  },
-  {
-   "date": "2026-10-27",
-   "capstone": {
-    "listenOld": {
-     "id": "e-53e3ac8b3f",
-     "kind": "episode",
-     "title": "Bonus episode: What’s behind your favourite podcast?",
-     "date": "2024-05-16",
-     "summary": "This bonus episode is slightly different as our Executive Producer and Host Garry Aslanyan changes seats with Senior Producer, Lindi van Niekerk , to look behind the scenes of the Global Health Matters podcast. Many of you, our listeners,…",
-     "tags": [
-      "aid-dependency"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "Global Health Matters",
-     "minutes": 28
-    },
-    "read": [
-     {
-      "id": "a-76a6c0bb07",
-      "kind": "article",
-      "title": "Why Nigerian Businesses Miss The Diaspora Customers Already Searching For Them",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZGxKVHg1V1VhMU1kNGNzV1VicmE0S09DSFRfcG9oazA4aFIyN2lMRGdrdERuV0JJRWJldDdwb09Sb3QybTB5c2EydkVMRTl0azBWbDRWVzMyVk1STmVsbm5QN0g2QU1xWXMzR1lEVWl5RGpmdW12OGtMR2ZFTnR6QXI5eUNULTlvYzhxVUNyREpQSUhjdllTeHlBNU9sWVBjekxv?oc=5",
-      "date": "2026-10-27",
-      "tags": [
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Leadership.ng"
-     },
-     {
-      "id": "a-baccef0d36",
-      "kind": "article",
-      "title": "Song Li: Maternal And Primary Health Leader, Beijing Veteran – And a Test Case for Post-US Multilateralism?",
-      "url": "https://healthpolicy-watch.news/song-li-test-case-multilateralism/",
-      "date": "2026-10-27",
-      "summary": "Who will steer the World Health Organization through its next chapter? Explore Health Policy Watch’s daily series examining the platforms, records, and institutional hurdles facing each contender for WHO Director-General, continuing today…",
-      "tags": [
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Health Policy Watch"
-     },
-     {
-      "id": "a-6048ac3673",
-      "kind": "article",
-      "title": "Nigeria Health Watch and ACIOE Foundation Launch New Phase of Maternal Health Advocacy Project to Advance Policy Action and Investment in Nigeria",
-      "url": "https://nigeriahealthwatch.com/articles/press-release/nigeria-health-watch-and-acioe-foundation-launch-new-phase-of-maternal-health-advocacy-project-to-advance-policy-action-and-investment-in-nigeria/",
-      "date": "2026-10-27",
-      "summary": "Nigeria Health Watch, in partnership with ACIOE Foundation and with support from MSD for Mothers, has commenced a new phase of the Maternal Health Advocacy and Communications (MHAC) Project, aimed at advancing policy action, strategic…",
-      "tags": [
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Nigeria Health Watch"
-     }
-    ]
-   },
-   "career": {
-    "listenOld": {
-     "id": "e-103ac4780f",
-     "kind": "episode",
-     "title": "Trump and the ACA",
-     "url": "https://play.acast.com/s/tradeoffs/trumpandtheaca",
-     "date": "2020-09-14",
-     "summary": "What impact have Donald Trump’s policies had on the Affordable Care Act and the way health insurance works in the U.S.? The first episode in a special two-week series on health care and the presidential election, examining the health…",
-     "tags": [
-      "us-health-care"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Tradeoffs",
-     "minutes": 12
-    },
-    "read": [
-     {
-      "id": "a-680c04ae64",
-      "kind": "article",
-      "title": "Medicare Policy Priorities For MedPAC’s 2026–2027 Analytic Agenda",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMlJyblpVVEU2NGh0RDF2emhjVTFOYUh3WjZ5MlctMnhwYkdYdFNDbm5wa0dpTGpwZ2NoMVU3S2JSZFotVWFhbTFXUjVtMVhPMlQwVmhOTFQwRW1wZXltajNxSHlkRnhaVlNQSHpHSzdXYkMxVDFTbnFzaVJrT0lkUmRnTWlQNDJVTEtVelRhNV9rV3ZDVlNhcGoyMnZIZHVKTndnUlNRamxtbnNVUFE?oc=5",
-      "date": "2026-10-27",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     },
-     {
-      "id": "a-a9aaaca703",
-      "kind": "article",
-      "title": "A possible treatment for brain-eating amoebas, found in the sea",
-      "url": "https://www.statnews.com/2026/10/27/health-news-possible-treatment-for-brain-eating-amoebas-found-in-sea/?utm_campaign=rss",
-      "date": "2026-10-27",
-      "summary": "Brain-eating amoebas are hard to treat and nearly always fatal. But researchers have isolated a compound that could help stop the disease.",
-      "tags": [
-       "life-sciences"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     },
-     {
-      "id": "a-7711d8536b",
-      "kind": "article",
-      "title": "Do Provider-Owned Health Plans Lower Healthcare Costs? New Evidence on Vertical Integration | Mitchell Mead",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Ja0pvRmVJZnBDUXFnWWp1OUdJaGpvNjdIdEl1aVVWMTlHeG5VN3d6c2hONUxUdFVTRWtvN3lRSFR3ckdtYzNLZUp1V3o3cVU5cVdhOUJVN2tCczhPMGp6bjBtRVVNZ0FuaGo0QTFnODNRZw?oc=5",
-      "date": "2026-10-27",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     }
-    ]
-   }
   }
  ],
  "radar": {
@@ -8635,13 +8640,13 @@
    "id": "cgd",
    "name": "CGD",
    "ok": true,
-   "count": 3
+   "count": 0
   },
   {
    "id": "devex",
    "name": "Devex",
    "ok": true,
-   "count": 4
+   "count": 1
   },
   {
    "id": "brookings-agi",
@@ -8653,7 +8658,7 @@
    "id": "hpw",
    "name": "Health Policy Watch",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "giin",
@@ -8665,7 +8670,7 @@
    "id": "ifc",
    "name": "IFC",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "peoplemove",
@@ -8683,7 +8688,7 @@
    "id": "leadership",
    "name": "Leadership.ng",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "id": "nairametrics",
@@ -8701,7 +8706,7 @@
    "id": "stat",
    "name": "STAT",
    "ok": true,
-   "count": 5
+   "count": 7
   },
   {
    "id": "oop",
@@ -8713,7 +8718,7 @@
    "id": "haf",
    "name": "Health Affairs Forefront",
    "ok": true,
-   "count": 5
+   "count": 3
   },
   {
    "id": "cure",
