@@ -1,6 +1,142 @@
 {
- "updated": "2026-12-28T20:37:59+00:00",
+ "updated": "2026-12-29T17:44:30+00:00",
  "days": [
+  {
+   "date": "2026-12-29",
+   "capstone": {
+    "listenOld": {
+     "id": "e-99b8818fce",
+     "kind": "episode",
+     "title": "The future of podcasting in Africa",
+     "url": "https://www.brookings.edu/series/foresight-africa-podcast/",
+     "date": "2022-08-31",
+     "summary": "Josephine Karianjahi, co-founder and co-director of Africa Podfest, discusses the findings from her organization's report on the present and future of audio storytelling in Africa. Among the report's findings she discusses are the rising…",
+     "tags": [
+      "investment"
+     ],
+     "tracks": [
+      "capstone"
+     ],
+     "show": "Foresight Africa",
+     "minutes": 42
+    },
+    "read": [
+     {
+      "id": "a-5c0555e79e",
+      "kind": "article",
+      "title": "Family Threatens Legal Action Against Abuja Hospital Over Newborn’s Death",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPamQzck9neTFaMG1aTTgxaUlxRldvSU9UWXB3cWRxLWV0c0hYTVpMRHBYM3NSbFNRWW4zVFk5VWRsV3FWSHZmcHhjZm1LbXZKUGxBMWVRbjNLRWEzcjN6QmIzY3ktUnJnZDNjUkdkTHJabmRWcVVQbHZpV3JtbkRxVFpSR1VUZExXSkJCQVhEMW5SY1RmNU95QlVhWQ?oc=5",
+      "date": "2026-12-29",
+      "tags": [
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Leadership.ng"
+     },
+     {
+      "id": "a-5ffc7c891b",
+      "kind": "article",
+      "title": "Impact Measurement and Management (IMM)",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fS2dpUm8wNU1DVDY5c25UbUpVQm1pdlNjS0NWeUZoTTVncU4zUWowdGJCUWx5MnhMU3l6LVdjV0tpSEx6dDdRRjFDZmp2Q1JqczBPQWl4SmdBVkpDT3NvUjFlSWE?oc=5",
+      "date": "2026-12-18",
+      "tags": [
+       "investment",
+       "development-finance"
+      ],
+      "tracks": [
+       "capstone",
+       "career"
+      ],
+      "source": "GIIN"
+     },
+     {
+      "id": "a-91ff69aeb6",
+      "kind": "article",
+      "title": "Maycomb Capital",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZODFrQXp3eVBVbmFqMzRPN2x6UG9OaDRqQm1IN21oeVFjbzNmNTkxV0tjY3dCQ01QUGRjb1UycFllX2JYV0F6SUdlTVVSTkRxRWdpbDNsbGFacFhfV3FERFFkaWJzQQ?oc=5",
+      "date": "2026-12-07",
+      "tags": [
+       "investment",
+       "development-finance"
+      ],
+      "tracks": [
+       "capstone",
+       "career"
+      ],
+      "source": "GIIN"
+     }
+    ]
+   },
+   "career": {
+    "listenOld": {
+     "id": "e-af9834ac59",
+     "kind": "episode",
+     "title": "Data and Door Knocking: One City's Push for Racial Equity in Vaccines",
+     "url": "https://play.acast.com/s/tradeoffs/dataanddoorknocking-onecityspushforracialequityinvaccines",
+     "date": "2021-03-04",
+     "summary": "White Americans are getting vaccinated against COVID-19 at higher rates than Black and Latino people, even though communities of color have been hit hardest by the pandemic. We explore how Chicago is tackling this problem and what other…",
+     "tags": [
+      "life-sciences",
+      "sdoh"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Tradeoffs",
+     "minutes": 20
+    },
+    "read": [
+     {
+      "id": "a-439bfaec0c",
+      "kind": "article",
+      "title": "3 questions about drug and addiction policy to watch",
+      "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
+      "date": "2026-12-29",
+      "summary": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.",
+      "tags": [
+       "us-health-care",
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     },
+     {
+      "id": "a-accbf86f42",
+      "kind": "article",
+      "title": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
+      "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
+      "date": "2026-12-29",
+      "summary": "Access to drug prevention education often depends on where a young person goes to school.",
+      "tags": [
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     },
+     {
+      "id": "a-10e61ffd56",
+      "kind": "article",
+      "title": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
+      "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss",
+      "date": "2026-12-28",
+      "summary": "A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers.",
+      "tags": [
+       "us-health-care"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-28",
    "capstone": {
@@ -8340,140 +8476,6 @@
      }
     ]
    }
-  },
-  {
-   "date": "2026-10-28",
-   "capstone": {
-    "listenOld": {
-     "id": "e-ea1e457720",
-     "kind": "episode",
-     "title": "How Genomics Can Transform Cancer Treatment in Africa",
-     "date": "2026-06-19",
-     "summary": "At WHX Lagos, we had an inspiring conversation with Professor Oluyemi Akinloye on the future of cancer care in Africa. His groundbreaking research is helping to put African genomic data on the global map, opening the door to more accurate…",
-     "tags": [
-      "nigeria-system"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "The Cure",
-     "minutes": 17
-    },
-    "read": [
-     {
-      "id": "a-7283a4934f",
-      "kind": "article",
-      "title": "Less Aid. Tougher Choices. What Lies Ahead for the Next Global Fund Executive Director?",
-      "url": "https://nigeriahealthwatch.com/articles/thought-leadership/less-aid-tougher-choices-what-lies-ahead-for-the-next-global-fund-executive-director/",
-      "date": "2026-10-28",
-      "summary": "This week, the Board of the Global Fund to Fight AIDS, Tuberculosis and Malaria meets in Geneva to appoint its next Executive Director. Five finalists remain from a global search launched in February 2026. Whoever is chosen at the 56th…",
-      "tags": [
-       "nigeria-system",
-       "aid-dependency"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Nigeria Health Watch"
-     },
-     {
-      "id": "a-9622a1c852",
-      "kind": "article",
-      "title": "BREAKING: Global Fund Appoints Mark Dybul as Executive Director Amid Mandate and Funding Challenges",
-      "url": "https://healthpolicy-watch.news/global-fund-mark-dybul/",
-      "date": "2026-10-28",
-      "summary": "Former Global Fund executive director Mark Dybul returns to the helm in Geneva, facing an unprecedented $5.36 billion funding gap, fraught domestic transitions, and mounting demands to overhaul the global health architecture. While experts…",
-      "tags": [
-       "aid-dependency"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Health Policy Watch"
-     },
-     {
-      "id": "a-dd13094e54",
-      "kind": "article",
-      "title": "Breaking news: Mark Dybul makes a comeback as new Global Fund chief",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZHlJQjB5MVgyQkNuRnlLRzM1RC1nTzl1Y0ZKOHlGcTEyeDBEV0MtTW1vZ25JYXNKYXZsMEJQb2FNS2gzbmZfRWlsMC1lVjl5VDhBdXJsTmpTRkJNbno5ZGtCNng3dUlya2tLQUJxYTlMU003aWp2cUthakJ2NmZHVVQxa0x0MjhEeUxoSmoxRm1DdjhmbDVIMDN2dGU0M2NkVnc?oc=5",
-      "date": "2026-10-28",
-      "tags": [
-       "aid-dependency"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Devex"
-     }
-    ]
-   },
-   "career": {
-    "listenOld": {
-     "id": "e-1e31900875",
-     "kind": "episode",
-     "title": "Encore! EP397: The Minefield That Is a PBM Contract and Also Some Advice for EBCs Who Are Taking Money Under the Table, With Paul Holmes",
-     "url": "https://cc-lnk.com/Encore397",
-     "date": "2024-07-18",
-     "summary": "This encore revisits one of the most popular episodes of 2023. Paul Holmes, an ERISA attorney who has spent nearly 40 years specializing in PBM (pharmacy benefit manager) contracts, joins Stacey Richter to explain why signing a PBM's…",
-     "tags": [
-      "us-health-care",
-      "consulting-craft",
-      "life-sciences"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Relentless Health Value",
-     "minutes": 34
-    },
-    "read": [
-     {
-      "id": "a-4ca29f85f6",
-      "kind": "article",
-      "title": "Senate candidate El-Sayed wants to ‘grill’ RFK Jr., calls him the ‘most incompetent HHS secretary ever’",
-      "url": "https://www.statnews.com/2026/10/28/abdul-el-sayed-profile-midterm-policy-issues-health-care/?utm_campaign=rss",
-      "date": "2026-10-28",
-      "summary": "Abdul El-Sayed has made headlines for his progressive politics and stance on Israel. But some supporters consider his public health background critical.",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     },
-     {
-      "id": "a-b0e2dde208",
-      "kind": "article",
-      "title": "The race to build agents for hospitals",
-      "url": "https://www.outofpocket.health/p/the-race-to-build-hospital-agents",
-      "date": "2026-10-28",
-      "summary": "What are agents actually doing in hospitals? Let's walk through what Bunkerhill does",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Out-Of-Pocket"
-     },
-     {
-      "id": "a-50adac85d8",
-      "kind": "article",
-      "title": "Two Opioid Policy Trends Are Moving In The Right Direction: Sustaining A Decade Of Progress",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNemRSbVBsNU9jY0hnaWkydlA3N09MTWdxNm1RNVFMZkloaUQ4SndIcFN5MUpsNmJJSXJvZ1QwRkNWbDhKUGVSSEt4a1hOa3ZEUWZPaHF3Y3o5bmNGV2FpcmRQMHc1TFExdFFodXFoTGttRV94X0FmaVB5cEVsWm14bnYxVi1Jc1lrTlZzTkRRblJrQ1lNZVI1LWxZSVE2NFJVU2VSX1gtOWg1VEVBT3g1TGg3ZklGX0FOUzZYOXI3Yw?oc=5",
-      "date": "2026-10-27",
-      "tags": [
-       "us-health-care",
-       "health-systems"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     }
-    ]
-   }
   }
  ],
  "radar": {
@@ -8646,7 +8648,7 @@
    "id": "devex",
    "name": "Devex",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "brookings-agi",
@@ -8664,7 +8666,7 @@
    "id": "giin",
    "name": "GIIN",
    "ok": true,
-   "count": 7
+   "count": 9
   },
   {
    "id": "ifc",
@@ -8688,7 +8690,7 @@
    "id": "leadership",
    "name": "Leadership.ng",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "id": "nairametrics",
@@ -8718,7 +8720,7 @@
    "id": "haf",
    "name": "Health Affairs Forefront",
    "ok": true,
-   "count": 3
+   "count": 5
   },
   {
    "id": "cure",
