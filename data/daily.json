@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-29T17:44:30+00:00",
+ "updated": "2026-12-30T22:23:54+00:00",
  "days": [
+  {
+   "date": "2026-12-30",
+   "capstone": {
+    "listenOld": {
+     "id": "e-b0b8964a48",
+     "kind": "episode",
+     "title": "Encore - Communicating science, not fiction",
+     "date": "2025-07-01",
+     "summary": "This episode features three renowned communicators of science who work to inform, educate and inspire the public about health issues. Microbiologist Natalia Pasternak has become one of the leading communicators of science in Brazil and…",
+     "tags": [
+      "aid-dependency"
+     ],
+     "tracks": [
+      "capstone"
+     ],
+     "show": "Global Health Matters",
+     "minutes": 41
+    },
+    "read": [
+     {
+      "id": "a-90fc459e3f",
+      "kind": "article",
+      "title": "2026 in Review: What Changed for Nigerians Seeking Healthcare?",
+      "url": "https://nigeriahealthwatch.com/articles/thought-leadership/2026-in-review-what-changed-for-nigerians-seeking-healthcare/",
+      "date": "2026-12-30",
+      "summary": "“We need this health post to be upgraded to a proper PHC so that women can even deliver here.” In February 2026, Fureira Abdullahi made this request at a town hall meeting in Gyartai, Ghari Local Government Area (LGA) of Kano State,…",
+      "tags": [
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Nigeria Health Watch"
+     }
+    ]
+   },
+   "career": {
+    "listenNew": {
+     "id": "e-96029e68cf",
+     "kind": "episode",
+     "title": "2026 Year in Review—Why Healthcare Fixes Backfire and RHV Listeners' Pattern Recognition Skill That Predicts It",
+     "url": "https://relentlesshealthvalue.com/ep544",
+     "date": "2026-12-30",
+     "summary": "Action and Reaction in Healthcare: Predicting How Status Quo Incumbents Will Protect Their Margins. Episode 544. For every action in the healthcare industry, there tends to be an equal and opposite reaction — and fixes that ignore that…",
+     "tags": [
+      "us-health-care",
+      "life-sciences"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Relentless Health Value",
+     "minutes": 29
+    },
+    "listenOld": {
+     "id": "e-51eac7061d",
+     "kind": "episode",
+     "title": "EP427: How Do Digital Health Vendors Deliver Patient Outcomes and Experiences? With Rik Renard",
+     "url": "https://cc-lnk.com/EP427",
+     "date": "2024-02-22",
+     "summary": "Digital health vendors and virtual care point solutions only have a reason to exist if they perform better than traditional community providers — better outcomes, better affordability, better engagement. So how are they actually doing? Rik…",
+     "tags": [
+      "us-health-care"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Relentless Health Value",
+     "minutes": 36
+    },
+    "read": [
+     {
+      "id": "a-314d40e97b",
+      "kind": "article",
+      "title": "8 charts that show just how broken the U.S. health insurance system really is",
+      "url": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/?utm_campaign=rss",
+      "date": "2026-12-30",
+      "summary": "STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly.",
+      "tags": [
+       "us-health-care",
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     },
+     {
+      "id": "a-75511ead50",
+      "kind": "article",
+      "title": "Out-Of-Pocket’s 2027 Predictions",
+      "url": "https://www.outofpocket.health/p/out-of-pockets-2027-predictions",
+      "date": "2026-12-30",
+      "summary": "Free pharma products, spouses kicked off plans, and hot startup areas",
+      "tags": [
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "Out-Of-Pocket"
+     },
+     {
+      "id": "a-21d667901b",
+      "kind": "article",
+      "title": "Opinion: STAT readers’ hottest takes on medicine in 2026",
+      "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss",
+      "date": "2026-12-30",
+      "summary": "Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader.",
+      "tags": [
+       "us-health-care"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-29",
    "capstone": {
@@ -8326,156 +8446,6 @@
      }
     ]
    }
-  },
-  {
-   "date": "2026-10-29",
-   "capstone": {
-    "listenOld": {
-     "id": "e-9d3d36276b",
-     "kind": "episode",
-     "title": "A Nigerian entrepreneur shares her story of innovation and transformative leadership",
-     "url": "https://www.brookings.edu/series/foresight-africa-podcast/",
-     "date": "2023-06-21",
-     "summary": "Ada Osakwe, a Nigerian innovator and business leader, talks about her role as an innovative entrepreneur and transformative investor. Osakwe founded the Nuli Juice Company and Agrolay Ventures, and was named Forbes Woman Africa…",
-     "tags": [
-      "nigeria-system"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "Foresight Africa",
-     "minutes": 41
-    },
-    "read": [
-     {
-      "id": "a-b4c07caa07",
-      "kind": "article",
-      "title": "State and Size of the Impact Investing Market 2026: Data, Decisions and Future Directions",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82NUJlbTRlNl9RbVZXbjZmaFVoaU5CcXZNcEVBUWtreEM3eURqQVM0dzNna2Zzb3lfc0FwSE5GSlBtN3pQRXNsOWFHSXl1aWNjeUplODlMUFV5MkFpbklfSDZXaUN4Zy1WR1h5OW1Md2ZQZnJF?oc=5",
-      "date": "2026-10-28",
-      "tags": [
-       "investment",
-       "development-finance"
-      ],
-      "tracks": [
-       "capstone",
-       "career"
-      ],
-      "source": "GIIN"
-     },
-     {
-      "id": "a-eaeb48174d",
-      "kind": "article",
-      "title": "Devex CheckUp: Former Global Fund ED Mark Dybul returns for second term",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdm1tWjlCWVAtMEROczd1dUljSTd4ZDdhNGFXVm10R21ESFpyRFhJcmV1RGdJMnZuU0s3MnI5QVJHU0kzLVdLZE9mcklicElKWkdwb1ItaGwwdGJYYl9KLTZCRzA2dFNnOE9XM3hXS0FMcEREc0lSTjZ1eDYzanFPcnV1MDEzeXNxWHR4VkpWMGR3ZFRDU0h1Y01JcGc0Ml84TUVjRUswTEdJTHBf?oc=5",
-      "date": "2026-10-29",
-      "tags": [
-       "aid-dependency"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Devex"
-     },
-     {
-      "id": "a-cb7a5e1616",
-      "kind": "article",
-      "title": "The 2026 Future of Health Conference Should Make Innovation Count for Nigerians",
-      "url": "https://nigeriahealthwatch.com/articles/thought-leadership/the-2026-future-of-health-conference-should-make-innovation-count-for-nigerians/",
-      "date": "2026-10-29",
-      "summary": "In 2015, Nigeria Health Watch held its first Future of Health Conference. Since then, we have seen new policies, technologies, investments and ambitious commitments to transform the health sector. Yet for millions of Nigerians, accessing…",
-      "tags": [
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Nigeria Health Watch"
-     }
-    ]
-   },
-   "career": {
-    "listenNew": {
-     "id": "e-7986d7fc29",
-     "kind": "episode",
-     "title": "When Patient Experience Means Parking and Pianos, Plan Sponsors Pay for Hotels, Not Outcomes—What to Measure Instead, With Robyn Leone",
-     "url": "https://cc-lnk.com/EP535",
-     "date": "2026-10-28",
-     "summary": "Plan Sponsors Need Outcomes, Not Valet Parking: Build the Patient Journey in Three Buildings. Episode 535. Is your patient experience strategy a piano in the lobby, or is it the right diagnosis, the right treatment, and a price the patient…",
-     "tags": [
-      "us-health-care",
-      "health-systems"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Relentless Health Value",
-     "minutes": 37
-    },
-    "listenOld": {
-     "id": "e-50f9a1551d",
-     "kind": "episode",
-     "title": "EP313: Partnering Up With Fiercely Local and Fiercely Independent Pharmacies, With Dan Strause and Drew Leatherberry",
-     "url": "https://healthvalue.libsyn.com/ep313",
-     "date": "2021-03-11",
-     "summary": "In Episode 313, recorded live at the Health Rosetta Summit, Stacey Richter talks with Dan Strause of Hometown Pharmacy and Drew Leatherberry of Avergent about a collaboration model pairing local primary care teams with independent hometown…",
-     "tags": [
-      "us-health-care",
-      "life-sciences",
-      "health-systems"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Relentless Health Value",
-     "minutes": 30
-    },
-    "read": [
-     {
-      "id": "a-95a93e98a0",
-      "kind": "article",
-      "title": "Martin Kulldorff critiques scientific gatekeepers at NIH lecture",
-      "url": "https://www.statnews.com/2026/10/29/health-news-martin-kulldorff-critiques-scientific-gatekeepers-at-nih-lecture/?utm_campaign=rss",
-      "date": "2026-10-29",
-      "summary": "Martin Kulldorff, the biostatistician who advocated against Covid lockdowns, insisted that the rise in measles cases is caused by a widely disputed claim about said lockdowns:",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     },
-     {
-      "id": "a-6cea906c5b",
-      "kind": "article",
-      "title": "Changing G2211 Again: What Problem Is CMS Trying To Solve?",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnF5UzkzcUlDY0htaUR3TllDY0JDdldaOERVV290Qm5Mek9DbzZ0QWV0di1ES0VGSTlncjhoZjZUdWFBbWZsbTFVMU81Mk1VMVZVeHY0SWxtQnc4Q3dYZmduMDNlb2JlZTNMenZSNk1mSElGMGtuOTRIblBMRDJzcUJEQVB6QWRWVUFqREZWRENJTlFTQTE2Mg?oc=5",
-      "date": "2026-10-27",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     },
-     {
-      "id": "a-1156b42466",
-      "kind": "article",
-      "title": "Examples of Quality and Patient-Safety Goals for Hospital Strategies",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVk01UllMRlRRTWpBUTB1UUNVSUNFUXl3T1lpVGRPcV9UX29GdWt2MHpIQk04Q1lQN1VZU05QNXVpSFhZcmE2NTJoVG9yU1d6VzJZTXROUGVxVHhoZHdjRU95Q1k2c1RZR3RsN1JFd2RNOWRoWS1kVWEtMGFSRk1RV1pTdTlYMFRVa0IzSDVSLW9VNkhUU2w1T1l4Q3hDQ1ZTZHBBUUo5bXRyVnpZY2p2ekxEdHBRaUtT?oc=5",
-      "date": "2026-10-26",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "IFC"
-     }
-    ]
-   }
   }
  ],
  "radar": {
@@ -8654,7 +8624,7 @@
    "id": "brookings-agi",
    "name": "Brookings",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "hpw",
@@ -8666,13 +8636,13 @@
    "id": "giin",
    "name": "GIIN",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "ifc",
    "name": "IFC",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "peoplemove",
@@ -8690,7 +8660,7 @@
    "id": "leadership",
    "name": "Leadership.ng",
    "ok": true,
-   "count": 16
+   "count": 18
   },
   {
    "id": "nairametrics",
@@ -8708,7 +8678,7 @@
    "id": "stat",
    "name": "STAT",
    "ok": true,
-   "count": 7
+   "count": 9
   },
   {
    "id": "oop",
@@ -8720,7 +8690,7 @@
    "id": "haf",
    "name": "Health Affairs Forefront",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "id": "cure",
