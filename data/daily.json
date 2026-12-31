@@ -1,6 +1,154 @@
 {
- "updated": "2026-12-30T22:23:54+00:00",
+ "updated": "2026-12-31T17:42:56+00:00",
  "days": [
+  {
+   "date": "2026-12-31",
+   "capstone": {
+    "listenOld": {
+     "id": "e-82eab6c294",
+     "kind": "episode",
+     "title": "Introducing Season 4 of Foresight Africa podcast",
+     "url": "https://www.brookings.edu/tags/foresight-africa-podcast/",
+     "date": "2025-01-22",
+     "summary": "With 2030 on the horizon—the looming deadline for the Sustainable Development Goals, now is a critical time to assess the progress, gaps, and road ahead for the top policy and development priorities for Africa, U.S.-Africa relations, and…",
+     "tags": [
+      "investment"
+     ],
+     "tracks": [
+      "capstone"
+     ],
+     "show": "Foresight Africa",
+     "minutes": 4
+    },
+    "read": [
+     {
+      "id": "a-65cbfc1b6d",
+      "kind": "article",
+      "title": "Hospitals Must Heal, Not Kill Poor Nigerians — Adebayo",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VOVFPeVRtWnJGeXBmdU9WQXREVTJwcm9GMEloSkFJVjlsbkxNOHJpOGgzRmdiV3RXU1M2ZTNDRVhpRnZkaEdYUEh2Y1dwT3RYam12dk1RUXZCYm51VWFFU3FlUURyMEZlX2ppSmFONWJHek93VG5iZjQtaWVKeWc?oc=5",
+      "date": "2026-12-31",
+      "tags": [
+       "nigeria-system"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Leadership.ng"
+     },
+     {
+      "id": "a-8463192ca1",
+      "kind": "article",
+      "title": "CBN Projects $58.49bn Reserves, $27.4bn Diaspora Remittances In 2027",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdW9jMUdVb2hyQ3hPUE0xb1BON1A3MGZxcllxRmRhRHdGeE1YSmRLZnlKcG9jT3d4dU02NW54STRBaHpFVnIyaWhDbk5VYzNqMzRBYzJnaFdjOE9DRWlib25XY0FlX1QtUUdTczllVThsZlNtTFJ3Y01mUHlWdU12ZHMtelhEOGptR0ZVYUlscFZpQQ?oc=5",
+      "date": "2026-12-31",
+      "tags": [
+       "remittances"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Leadership.ng"
+     },
+     {
+      "id": "a-93933e3a11",
+      "kind": "article",
+      "title": "Police Confirm Killing Of Medical Doctor In Benue Hospital Attack",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcEFQeVpqX1N4Z3VfR2R3UElwTTUtVW5kdmg0Y2NpcndIV3pibTd4UGVnUFZ6bWVjd1ZFZ215dXdOX2EtQUNMbC11V1JpWmRHcnc4YnRhOWpyaDdSMXlXSDJfMEJlOWRMMEF1OFdNWmU3b0R4QkZ2QTdXejFBMnJTNFNaZWtzaV9UZ3pEVTVEN3ZSZw?oc=5",
+      "date": "2026-12-30",
+      "tags": [
+       "workforce"
+      ],
+      "tracks": [
+       "capstone"
+      ],
+      "source": "Leadership.ng"
+     }
+    ]
+   },
+   "career": {
+    "listenNew": {
+     "id": "e-cc438204f1",
+     "kind": "episode",
+     "title": "As States and CDC Split on Vaccines, What's Next?",
+     "url": "https://tradeoffs.org/2026/02/19/as-states-and-cdc-split-on-vaccines-whats-next",
+     "date": "2026-12-31",
+     "summary": "Half of states have rejected federal vaccine guidance on childhood vaccines after controversial changes by the CDC. Public health experts say the split is sowing confusion and increasing the risk of outbreaks. Guests: Michelle Fiscus ,…",
+     "tags": [
+      "us-health-care",
+      "life-sciences"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Tradeoffs",
+     "minutes": 21
+    },
+    "listenOld": {
+     "id": "e-7ac30d1e6e",
+     "kind": "episode",
+     "title": "Medicare Director Meena Seshamani on CMS' New Drug Pricing Powers",
+     "url": "https://tradeoffs.org/2023/02/16/medicare-meena-seshamani-drug-prices",
+     "date": "2023-02-16",
+     "summary": "Medicare’s historic plan to slow prescription drug spending is taking shape. Last Thursday federal health officials began detailing how one of two major drug price reforms contained in the Inflation Reduction Act will work and who it will…",
+     "tags": [
+      "us-health-care",
+      "life-sciences"
+     ],
+     "tracks": [
+      "career"
+     ],
+     "show": "Tradeoffs",
+     "minutes": 16
+    },
+    "read": [
+     {
+      "id": "a-5c640b7ffa",
+      "kind": "article",
+      "title": "3 trends to watch in trust in science",
+      "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss",
+      "date": "2026-12-31",
+      "summary": "The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off",
+      "tags": [
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     },
+     {
+      "id": "a-dad1e06674",
+      "kind": "article",
+      "title": "2026 Healthcare Predictions Part 2",
+      "url": "https://www.outofpocket.health/p/2026-healthcare-predictions-part-2",
+      "date": "2026-12-11",
+      "summary": "wearable regulation, AI scribes vs. agents, biotech boost",
+      "tags": [
+       "life-sciences"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "Out-Of-Pocket"
+     },
+     {
+      "id": "a-bb0be95f6f",
+      "kind": "article",
+      "title": "Opinion: How the U.S. medical school association thinks about AI",
+      "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss",
+      "date": "2026-12-30",
+      "summary": "“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders.",
+      "tags": [
+       "us-health-care"
+      ],
+      "tracks": [
+       "career"
+      ],
+      "source": "STAT"
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-30",
    "capstone": {
@@ -8300,152 +8448,6 @@
      }
     ]
    }
-  },
-  {
-   "date": "2026-10-30",
-   "capstone": {
-    "listenOld": {
-     "id": "e-3f4154b68d",
-     "kind": "episode",
-     "title": "Creative destruction in global health",
-     "date": "2025-10-14",
-     "summary": "This episode launches Season 5 of Global Health Matters , which will explore the future of global health. In a time of turbulence, transition and transformation, we need diverse voices to help shape what comes next. In this episode, host…",
-     "tags": [
-      "aid-dependency"
-     ],
-     "tracks": [
-      "capstone"
-     ],
-     "show": "Global Health Matters",
-     "minutes": 41
-    },
-    "read": [
-     {
-      "id": "a-09c28d3a56",
-      "kind": "article",
-      "title": "Devex Newswire: Inside the changes a major European donor is making",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa1E4NTczZ0t5TjVYaWQ1cVBXZEs4dkhQQmFFMmtwUU8tci1Eem5UV1FydjMtN2MtTXlENkNlM2doX2prTDRLSGw2VGpVa0duZ0dHQ2ZkRGlvY0doRHZ1QWRqVGp6ZDFseFM4cHcwZXl4eXg1Z0pRU3FNOUtmRWVFVHMyTXVNWTc0MkV3amN3dXJpOXFiUU9LeXU2YnJGMi16WjJiN0dIaw?oc=5",
-      "date": "2026-10-30",
-      "tags": [
-       "aid-dependency"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Devex"
-     },
-     {
-      "id": "a-9e4ebf8968",
-      "kind": "article",
-      "title": "Ododo Renames Kogi Specialist Hospital After Ex-Gov Ibrahim Idris",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZHdoWmZBTlFobEZDS0VmRkx2YnlkSEZ1ZVZ1SVROcnZMY043Wi1lZVFrNnE2QzJSMVBUaGVjWUFhSndLMmszaXZmdDRRdGVpd3g5ZHAwSm94YkNXcjlQemlXT01JaDBHdkE5OGFtUWt0RHFWSXVDdHNlXzFQZ2hjSHVpY1I3dzBaTE54SExMdlYyQQ?oc=5",
-      "date": "2026-10-30",
-      "tags": [
-       "investment"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Leadership.ng"
-     },
-     {
-      "id": "a-c7d971c997",
-      "kind": "article",
-      "title": "Abuja Ministerial Meeting Offers Governments a Chance to Recommit to Fighting AMR",
-      "url": "https://healthpolicy-watch.news/governments-asked-to-recommit-to-fighting-antimicrobial-resistance-at-ministerial-meeting/",
-      "date": "2026-10-29",
-      "summary": "Action is lagging far behind the milestone commitments of the 2024 UN High Level Declaration on Antimicrobial Resistance (AMR). But a Ministerial Meeting scheduled for 6-8 December in Abuja offers an opportunity to pick up the baton. Ahead…",
-      "tags": [
-       "nigeria-system"
-      ],
-      "tracks": [
-       "capstone"
-      ],
-      "source": "Health Policy Watch"
-     }
-    ]
-   },
-   "career": {
-    "listenNew": {
-     "id": "e-3bab8fca13",
-     "kind": "episode",
-     "title": "419: Assessing Merck and Moderna's mRNA cancer vaccine",
-     "date": "2026-10-30",
-     "summary": "What is Adam doing in Spain? How did doctors react to detailed data on Merck and Moderna's mRNA cancer vaccine? And what are the next big advances in oncology? On this week's episode of “The Readout LOUD,” STAT's biotech podcast, we bring…",
-     "tags": [
-      "life-sciences"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "The Readout LOUD",
-     "minutes": 20
-    },
-    "listenOld": {
-     "id": "e-63a3d97a56",
-     "kind": "episode",
-     "title": "Why Employers Are Turning to Primary Care as Health Care Costs Soar",
-     "url": "https://tradeoffs.org/2024/10/10/employers-primary-care",
-     "date": "2024-10-10",
-     "summary": "U.S. companies spend more than $1 trillion annually on health care for their employees. To get this budget-busting figure under control, some companies are experimenting with cutting out insurers, and investing in primary care clinics at…",
-     "tags": [
-      "us-health-care",
-      "health-systems"
-     ],
-     "tracks": [
-      "career"
-     ],
-     "show": "Tradeoffs",
-     "minutes": 21
-    },
-    "read": [
-     {
-      "id": "a-d884ccf48e",
-      "kind": "article",
-      "title": "Assessing Merck and Moderna’s mRNA cancer vaccine",
-      "url": "https://www.statnews.com/2026/10/30/readout-loud-podcast-oncology-cancer-vaccine-moderna-merck-amgen-roche/?utm_campaign=rss",
-      "date": "2026-10-30",
-      "summary": "On this week's “The Readout LOUD,” we discuss the latest cancer data presented at the annual meeting of the European Society for Medical Oncology.",
-      "tags": [
-       "life-sciences"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     },
-     {
-      "id": "a-e1e9f5be96",
-      "kind": "article",
-      "title": "Still Crossing The Quality Chasm: A Setback For Childhood Immunization Measurement",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODBMV0tDWGRkckVzYjNDc3I3Nkd4dzFjeWtLbmpTU3l3YjZlb2M2S1d2MEx6M1AtX1RWRjUycFl6RmZEVUYzazdSejFRZFl4OEpTQlBrdVV2eWZscUhZQm5oQTViZ2xodmFhdk1SQjVGaHk1M1B4NTJLd1c4b2JESXVpdzhscGJtS180UWVGb3QzTmRzVmFHaTRIelVUbmNOekNZVFZ1NURfdTNIRGF6MTF3T0FLQXMtNjcw?oc=5",
-      "date": "2026-10-29",
-      "tags": [
-       "us-health-care",
-       "health-systems"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "Health Affairs Forefront"
-     },
-     {
-      "id": "a-7041e80d06",
-      "kind": "article",
-      "title": "The persisting paradox of men’s health",
-      "url": "https://www.statnews.com/2026/10/30/health-news-the-paradox-of-men-health/?utm_campaign=rss",
-      "date": "2026-10-30",
-      "summary": "A new series in The Lancet argues for the need to investigate a paradox of men’s health: why men experience worse health outcomes than women, even though they hold undeniable…",
-      "tags": [
-       "us-health-care"
-      ],
-      "tracks": [
-       "career"
-      ],
-      "source": "STAT"
-     }
-    ]
-   }
   }
  ],
  "radar": {
@@ -8636,7 +8638,7 @@
    "id": "giin",
    "name": "GIIN",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "ifc",
@@ -8660,7 +8662,7 @@
    "id": "leadership",
    "name": "Leadership.ng",
    "ok": true,
-   "count": 18
+   "count": 21
   },
   {
    "id": "nairametrics",
@@ -8690,7 +8692,7 @@
    "id": "haf",
    "name": "Health Affairs Forefront",
    "ok": true,
-   "count": 6
+   "count": 2
   },
   {
    "id": "cure",
